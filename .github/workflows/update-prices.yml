@@ -1,8 +1,8 @@
 name: Update Prices from Yahoo Finance
 
 on:
-  schedule:
-    - cron: "0 22 * * 1-5"
+  #schedule:
+    #- cron: "0 22 * * 1-5"
   workflow_dispatch:
 
 permissions:
