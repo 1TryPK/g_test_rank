@@ -5,6 +5,7 @@ const CANONICAL_ROWS = [
   "Receivables",
   "Inventory",
   "Intangibles",
+  "Goodwill",
   "Total assets (Without Intangibles)",
   "Total assets",
   "Current Liabilities",
@@ -23,11 +24,16 @@ const CANONICAL_ROWS = [
   "Gross Profit",
   "Operating Income",
   "Net income",
-  "Insiders",
+  "Total Pref Equity",
+  "Total Minority Interest",
   "Long Term Investments",
   "LTM dividend",
-  "Total Pref Equity",
-  "Total Minority Interest"
+  "Dividend Yield",
+  "Insiders",
+  "Institutions",
+  "Securities",
+  "Bonds",
+  "Real Estate for Investment"
 ];
 
 function normalizeLabel(raw) {
@@ -43,6 +49,9 @@ function normalizeLabel(raw) {
     "description": "Description",
     "descripcion": "Description",
     "descripción": "Description",
+    "public since": "Public since",
+    "incorporated": "Incorporated",
+    "company id": "Company ID",
     "cash & st investments": "Cash & ST Investments",
     "current assets": "Current assets",
     "receivables": "Receivables",
@@ -72,7 +81,13 @@ function normalizeLabel(raw) {
     "long term investments": "Long Term Investments",
     "ltm dividend": "LTM dividend",
     "total pref equity": "Total Pref Equity",
-    "total minority interest": "Total Minority Interest"
+    "total minority interest": "Total Minority Interest",
+    "goodwill": "Goodwill",
+    "dividend yield": "Dividend Yield",
+    "institutions": "Institutions",
+    "securities": "Securities",
+    "bonds": "Bonds",
+    "real estate for investment": "Real Estate for Investment"
   };
   return map[clean] || raw.trim();
 }
@@ -181,7 +196,7 @@ function mergeCompanyData(existingCompany, incoming) {
   const base = existingCompany ? JSON.parse(JSON.stringify(existingCompany)) : {
     ticker: incoming.ticker,
     name: incoming.name || incoming.ticker,
-    currency: incoming.currency || "USD",
+    currency: incoming.currency || "JPY",
     unitMultiplier: 1000000,
     price: null,
     priceDate: null,
