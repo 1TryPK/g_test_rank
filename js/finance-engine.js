@@ -141,6 +141,9 @@ function parseCompanyCSV(csvText) {
   let currency = null;
   let website = null;
   let description = null;
+  let publicSince = null;
+  let incorporated = null;
+  let companyId = null;
 
   const firstNonEmpty = (arr) => arr.map(v => String(v || "").trim()).find(v => v !== "") || null;
 
@@ -169,11 +172,26 @@ function parseCompanyCSV(csvText) {
       if (found) description = found;
       continue;
     }
+    if (label === "Public since") {
+      const found = firstNonEmpty(matrix[r].slice(1));
+      if (found) publicSince = found;
+      continue;
+    }
+    if (label === "Incorporated") {
+      const found = firstNonEmpty(matrix[r].slice(1));
+      if (found) incorporated = found;
+      continue;
+    }
+    if (label === "Company ID") {
+      const found = firstNonEmpty(matrix[r].slice(1));
+      if (found) companyId = found;
+      continue;
+    }
 
     rows[label] = periods.map((_, idx) => parseCellValue(label, matrix[r][idx + 1]));
   }
 
-  return { ticker, name, currency, website, description, periods, rows };
+  return { ticker, name, currency, website, description, publicSince, incorporated, companyId, periods, rows };
 }
 
 function sortPeriods(periodList) {
@@ -202,6 +220,9 @@ function mergeCompanyData(existingCompany, incoming) {
     priceDate: null,
     website: incoming.website || "",
     description: incoming.description || "",
+    publicSince: incoming.publicSince || "",
+    incorporated: incoming.incorporated || "",
+    companyId: incoming.companyId || "",
     lastUpdated: today,
     periods: [],
     rows: {}
@@ -211,6 +232,9 @@ function mergeCompanyData(existingCompany, incoming) {
   if (incoming.currency) base.currency = incoming.currency.toUpperCase();
   if (incoming.website) base.website = incoming.website;
   if (incoming.description) base.description = incoming.description;
+  if (incoming.publicSince) base.publicSince = incoming.publicSince;
+  if (incoming.incorporated) base.incorporated = incoming.incorporated;
+  if (incoming.companyId) base.companyId = incoming.companyId;
 
   const periodMap = {};
   base.periods.forEach((p, idx) => {
