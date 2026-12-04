@@ -231,6 +231,9 @@
         <div class="info-list">
           <div class="info-row"><span class="info-label">Ticker</span><span class="info-val">${c.ticker}</span></div>
           <div class="info-row"><span class="info-label">Empresa</span><span class="info-val">${c.name || c.ticker}</span></div>
+          <div class="info-row"><span class="info-label">Company ID</span><span class="info-val">${c.companyId || "-"}</span></div>
+          <div class="info-row"><span class="info-label">Incorporated</span><span class="info-val">${c.incorporated || "-"}</span></div>
+          <div class="info-row"><span class="info-label">Public since</span><span class="info-val">${c.publicSince || "-"}</span></div>
           <div class="info-row"><span class="info-label">Última carga</span><span class="info-val">${c.lastUpdated || "-"}</span></div>
           <div class="info-row"><span class="info-label">Precio</span><span class="info-val">${priceVal !== null ? fmtNum(priceVal) + " " + (c.currency || "") : "N/A"}</span></div>
           <div class="info-row"><span class="info-label">Fecha precio</span><span class="info-val">${c.priceDate || "-"}</span></div>
