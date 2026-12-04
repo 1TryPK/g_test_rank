@@ -284,6 +284,7 @@
         const cells = vals.map(v => {
           if (rowName === "Date") return `<td>${v}</td>`;
           if (rowName === "Insiders") return `<td>${(Number(v) * 100).toFixed(2)}%</td>`;
+          if (rowName === "Institutions") return `<td>${(Number(v) * 100).toFixed(2)}%</td>`;
           const num = Number(v);
           return `<td class="${num < 0 ? "neg" : ""}">${fmtInt(num)}</td>`;
         }).join("");
