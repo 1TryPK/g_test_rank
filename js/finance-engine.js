@@ -52,6 +52,9 @@ function normalizeLabel(raw) {
     "public since": "Public since",
     "incorporated": "Incorporated",
     "company id": "Company ID",
+    "filling currency": "Filling currency",
+    "position total": "Position total",
+    "position market": "Position market",
     "cash & st investments": "Cash & ST Investments",
     "current assets": "Current assets",
     "receivables": "Receivables",
@@ -144,6 +147,9 @@ function parseCompanyCSV(csvText) {
   let publicSince = null;
   let incorporated = null;
   let companyId = null;
+  let fillCurr = null;
+  let posTotal = null;
+  let posMarket = null;
 
   const firstNonEmpty = (arr) => arr.map(v => String(v || "").trim()).find(v => v !== "") || null;
 
@@ -187,11 +193,26 @@ function parseCompanyCSV(csvText) {
       if (found) companyId = found;
       continue;
     }
+    if (label === "Filling currency") {
+      const found = firstNonEmpty(matrix[r].slice(1));
+      if (found) fillCurr = found;
+      continue;
+    }
+    if (label === "Position total") {
+      const found = firstNonEmpty(matrix[r].slice(1));
+      if (found) posTotal = found;
+      continue;
+    }
+    if (label === "Position market") {
+      const found = firstNonEmpty(matrix[r].slice(1));
+      if (found) posMarket = found;
+      continue;
+    }
 
     rows[label] = periods.map((_, idx) => parseCellValue(label, matrix[r][idx + 1]));
   }
 
-  return { ticker, name, currency, website, description, publicSince, incorporated, companyId, periods, rows };
+  return { ticker, name, currency, website, description, publicSince, incorporated, companyId, fillCurr, posMarket, posTotal, periods, rows };
 }
 
 function sortPeriods(periodList) {
@@ -223,6 +244,9 @@ function mergeCompanyData(existingCompany, incoming) {
     publicSince: incoming.publicSince || "",
     incorporated: incoming.incorporated || "",
     companyId: incoming.companyId || "",
+    fillCurr: incoming.fillCurr || "",
+    posTotal: incoming.posTotal || "",
+    posMarket: incoming.posMarket || "",
     lastUpdated: today,
     periods: [],
     rows: {}
@@ -235,6 +259,9 @@ function mergeCompanyData(existingCompany, incoming) {
   if (incoming.publicSince) base.publicSince = incoming.publicSince;
   if (incoming.incorporated) base.incorporated = incoming.incorporated;
   if (incoming.companyId) base.companyId = incoming.companyId;
+  if (incoming.fillCurr) base.fillCurr = incoming.fillCurr;
+  if (incoming.posTotal) base.posTotal = incoming.posTotal;
+  if (incoming.posMarket) base.posMarket = incoming.posMarket;
 
   const periodMap = {};
   base.periods.forEach((p, idx) => {
@@ -299,6 +326,12 @@ function calculateMetrics(company, sharePrice) {
   const prefEq = getVal("Total Pref Equity", 0);
   const retainedEarnings = getVal("Retained earnings", 0);
   const minInt = Math.max(0, getVal("Total Minority Interest", 0));
+  const totDebt = getVal("Total debt", 0);
+  const totEq = getVal("Total equity", 0);
+  const securities = getVal("Securities", 0);
+  const bonds = getVal("Bonds", 0);
+  const ltInv = getVal("Long Term Investments", 0);
+  const ltmDividendVal = getVal("LTM dividend", 0);
   
 
   // Shares outstanding de la columna más reciente (col 0)
@@ -309,6 +342,16 @@ function calculateMetrics(company, sharePrice) {
   const ncav = currAssets - totLiab - prefEq - minInt;
   const nnwc = (cash + 0.75 * receivables + 0.5 * inventory) - totLiab - prefEq - minInt;
   const netCash = cash - totLiab - prefEq - minInt;
+  const secBonds = securities + bonds;
+  const netCashSecBonds = netCash + secBonds;
+  const ncavSecBonds = ncav + secBonds;
+  const nnwcSecBonds = nnwc + secBonds;
+  const netCashLongTerm = netCash + ltInv;
+  const ncavLongTerm = ncav + ltInv;
+  const nnwcLongTerm = nnwc + ltInv;
+
+  // si totEq es cero, minPref será 0
+  const minPref = totEq !== 0 ? (minInt + prefEq) / totEq : 0;
 
   // Market Cap en millones (si shares viene en acciones exactas y mult = 1,000,000)
   const mult = company.unitMultiplier || 1000000;
@@ -404,6 +447,40 @@ function calculateMetrics(company, sharePrice) {
     ? computePiotroski(0, fyIndices[0], fyIndices[1])
     : null;
 
+
+      // Revisar los dividendos
+  const dividendLtm = ltmDividendVal > 0 ? "Y" : "N";
+
+  // Revisart si el cash flow es positivo
+  let fcfEvalVal = null;
+  let fcfSourcePeriod = null;
+
+  if (cfo0 === 0 && capex0 === 0) {
+    if (fyIndices.length > 0) {
+      const latestFyIdx = fyIndices[0];
+      fcfEvalVal = getVal("Cash from operating activities", latestFyIdx) + getVal("Capital expenditures", latestFyIdx);
+      fcfSourcePeriod = periods[latestFyIdx] || "FY";
+    }
+  } else {
+    fcfEvalVal = cfo0 + capex0;
+    fcfSourcePeriod = periods[0] || "LTM";
+  }
+
+  const positiveFcf = fcfEvalVal !== null ? (fcfEvalVal > 0 ? "Y" : "N") : null;
+
+  // variacion de shares 5 años
+  let shareVar5 = null;
+  let shareMult5 = null;
+
+  if (fyIndices.length >= 5) {
+    const sharesNow5 = getSharesValue(r, fyIndices[0]);
+    const sharesOld5 = getSharesValue(r, fyIndices[4]);
+    if (sharesOld5 !== 0) {
+      shareVar5 = (sharesNow5 - sharesOld5) / sharesOld5; // en decimal: ej. 0.05 = +5%
+      shareMult5 = sharesNow5 / sharesOld5;               // múltiplo: ej. 1.05x
+    }
+  }
+  
   return {
     sharePrice,
     shares,
@@ -413,14 +490,32 @@ function calculateMetrics(company, sharePrice) {
     fScoreLtm,
     tbv,
     ncav,
+    ncavSecBonds,
+    ncavLongTerm,
     nnwc,
+    nnwcSecBonds,
+    nnwcLongTerm,
     netCash,
+    netCashSecBonds,
+    netCashLongTerm,
     retainedEarnings,
     fcfTTM,
+    dividendLtm,
+    ltmDividendVal,
+    positiveFcf,
+    fcfEvalVal,
+    fcfSourcePeriod,
+    minPref,
     p_tbv: safeDiv(marketCap, tbv),
     p_ncav: safeDiv(marketCap, ncav),
+    p_ncavSec: safeDiv(marketCap, ncavSecBonds),
+    p_ncavLT: safeDiv(marketCap, ncavLongTerm),
     p_nnwc: safeDiv(marketCap, nnwc),
+    p_nnwcSec: safeDiv(marketCap, nnwcSecBonds),
+    p_nnwcLT: safeDiv(marketCap, nnwcLongTerm),
     p_netcash: safeDiv(marketCap, netCash),
+    p_netcashSec: safeDiv(marketCap, netCashSecBonds),
+    p_netcashLT: safeDiv(marketCap, netCashLongTerm),
     p_ettm: safeDiv(marketCap, eTTM),
     p_fcfttm: safeDiv(marketCap, fcfTTM),
     p_e5: safeDiv(marketCap, e5),
@@ -428,7 +523,10 @@ function calculateMetrics(company, sharePrice) {
     p_e6: safeDiv(marketCap, e6),
     p_fcf6: safeDiv(marketCap, fcf6),
     p_e10: safeDiv(marketCap, e10),
-    p_fcf10: safeDiv(marketCap, fcf10)
+    p_fcf10: safeDiv(marketCap, fcf10),
+    d_e: safeDiv(totDebt, totEq),
+    shareVar5,
+    shareMult5
   };
 }
 
