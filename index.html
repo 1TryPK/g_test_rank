@@ -92,12 +92,18 @@
     const COLUMNS = [
       { key: "name", label: "Nombre", type: "string", sticky: true },
       { key: "ticker", label: "Ticker", type: "string" },
+      { key: "ltmDate", label: "LTM date", type: "string" },
+      { key: "ltmDate", label: "FY date", type: "string" },
+      { key: "posTotal", label: "% Position Total", type: "number", decimals: 0 },
+      { key: "posMarket", label: "% Position Market", type: "number", decimals: 0 },
+      { key: "currency", label: "Currency", type: "string" },
+      { key: "fillCurr", label: "Filling Currency", type: "string" },
       { key: "shares", label: "Shares Outstanding", type: "number", decimals: 0 },
       { key: "sharePrice", label: "Share Price", type: "number", decimals: 2 },
       { key: "marketCap", label: "Market Cap", type: "number", decimals: 2 },
-      { key: "currency", label: "Moneda", type: "string" },
       { key: "retainedEarnings", label: "Retained Earnings", type: "number", decimals: 2 },
       { key: "fScore", label: "F-Score FY", type: "number", decimals: 0 },
+      { key: "minPref", label: "Minority Int + Pref EQ", type: "number", decimals: 2, suffix: "%" },
       { key: "fScoreLtm", label: "F-Score LTM", type: "number", decimals: 0 },
       { key: "p_tbv", label: "P/TBV", type: "number", decimals: 2, suffix: "x" },
       { key: "p_ncav", label: "P/NCAV", type: "number", decimals: 2, suffix: "x" },
@@ -115,7 +121,8 @@
       { key: "p_fcf6", label: "P/FCF (6A)", type: "number", decimals: 2, suffix: "x" },
       { key: "p_e10", label: "P/E (10A)", type: "number", decimals: 2, suffix: "x" },
       { key: "p_fcf10", label: "P/FCF (10A)", type: "number", decimals: 2, suffix: "x" },
-      { key: "insidersPct", label: "Insiders %", type: "number", decimals: 2, suffix: "%" }
+      { key: "insidersPct", label: "Insiders %", type: "number", decimals: 2, suffix: "%" },
+      { key: "shareVar5Pct", label: "Var. Shares 5A", type: "number", decimals: 2, suffix: "%" }
     ];
 
     function showHomeStatus(msg, isError = false) {
@@ -189,7 +196,14 @@
         p_fcf6: m.p_fcf6,
         p_e10: m.p_e10,
         p_fcf10: m.p_fcf10,
-        insidersPct: m.insiders !== undefined && m.insiders !== null ? Number(m.insiders) * 100 : 0
+        insidersPct: m.insiders !== undefined && m.insiders !== null ? Number(m.insiders) * 100 : 0,
+        shareVar5Pct: m.shareVar5 !== null ? m.shareVar5 * 100 : null,
+        ltmDate: company.rows["Date"][0],
+        fyDate: company.rows["Date"][1],
+        posTotal: company.posTotal,
+        posMarket: company.posMarket,
+        fillCurr: company.fillCurr,
+        minPref: m.minPref*100
       };
     }
 
