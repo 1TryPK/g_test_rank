@@ -1271,5 +1271,8 @@
     ]
   },
   "incorporated": "1966",
-  "companyId": "4243473"
+  "companyId": "4243473",
+  "fillCurr": "JPY",
+  "posTotal": "0.05",
+  "posMarket": "0.04"
 }
