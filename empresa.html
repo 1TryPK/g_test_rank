@@ -238,6 +238,9 @@
           <div class="info-row"><span class="info-label">Precio</span><span class="info-val">${priceVal !== null ? fmtNum(priceVal) + " " + (c.currency || "") : "N/A"}</span></div>
           <div class="info-row"><span class="info-label">Fecha precio</span><span class="info-val">${c.priceDate || "-"}</span></div>
           <div class="info-row"><span class="info-label">Shares out.</span><span class="info-val">${m.shares ? fmtInt(m.shares) : "0"}</span></div>
+          <div class="info-row"><span class="info-label">Filling Curency</span><span class="info-val">${c.fillCurr || "-"}</span></div>
+          <div class="info-row"><span class="info-label">Position Total</span><span class="info-val">${c.posTotal || "-"}</span></div>
+          <div class="info-row"><span class="info-label">Position Market</span><span class="info-val">${c.posMarket || "-"}</span></div>
           <div class="info-row"><span class="info-label">Market Cap</span><span class="info-val">${m.marketCap !== null ? fmtNum(m.marketCap) + " mm" : "N/A"}</span></div>
         </div>
         <div style="font-size:11px; color:var(--muted); margin-top:6px;">${mcapSub}</div>
@@ -257,7 +260,13 @@
         box("NCAV", fmtNum(m.ncav), `P/NCAV: ${m.p_ncav !== null ? fmtNum(m.p_ncav) + "x" : "-"}`),
         box("TBV", fmtNum(m.tbv), `P/TBV: ${m.p_tbv !== null ? fmtNum(m.p_tbv) + "x" : "-"}`),
         box("NNWC", fmtNum(m.nnwc), `P/NNWC: ${m.p_nnwc !== null ? fmtNum(m.p_nnwc) + "x" : "-"}`),
-        box("Net Cash", fmtNum(m.netCash), `P/NetCash: ${m.p_netcash !== null ? fmtNum(m.p_netcash) + "x" : "-"}`)
+        box("Net Cash", fmtNum(m.netCash), `P/NetCash: ${m.p_netcash !== null ? fmtNum(m.p_netcash) + "x" : "-"}`),
+        box("NCAV+Securities+Bonds", fmtNum(m.ncavSecBonds), `P/NCAV+Sec: ${m.p_ncavSec !== null ? fmtNum(m.p_ncavSec) + "x" : "-"}`),
+        box("NNWC+Securities+Bonds", fmtNum(m.nnwcSecBonds), `P/NNWC+Sec: ${m.p_nnwcSec !== null ? fmtNum(m.p_nnwcSec) + "x" : "-"}`),
+        box("Net Cash+Securities+Bonds", fmtNum(m.netCashSecBonds), `P/NetCash: ${m.p_netcashSec !== null ? fmtNum(m.p_netcashSec) + "x" : "-"}`),
+        box("NCAV+Long term investments", fmtNum(m.ncavLongTerm), `P/NCAV+LT: ${m.p_ncavLT !== null ? fmtNum(m.p_ncavLT) + "x" : "-"}`),
+        box("NNWC+Long term investments", fmtNum(m.nnwcLongTerm), `P/NNWC+LT: ${m.p_nnwcLT !== null ? fmtNum(m.p_nnwcLT) + "x" : "-"}`),
+        box("Total Debt / Equity",  m.d_e !== null ? fmtNum(m.d_e * 100) + "%" : "-")
       ].join("");
 
       document.getElementById("col3-metrics").innerHTML = [
@@ -269,7 +278,11 @@
         box("P / E (TTM)", m.p_ettm !== null ? fmtNum(m.p_ettm) + "x" : "-", `P / FCF (TTM): ${m.p_fcfttm !== null ? fmtNum(m.p_fcfttm) + "x" : "-"}`),
         box("P / E (5A / 10A)", `${m.p_e5 !== null ? fmtNum(m.p_e5) + "x" : "-"} / ${m.p_e10 !== null ? fmtNum(m.p_e10) + "x" : "-"}`, "Promedios anuales"),
         box("P / FCF (5A / 10A)", `${m.p_fcf5 !== null ? fmtNum(m.p_fcf5) + "x" : "-"} / ${m.p_fcf10 !== null ? fmtNum(m.p_fcf10) + "x" : "-"}`, "Promedios anuales"),
-        box("P / E | P / FCF (6A)", `${m.p_e6 !== null ? fmtNum(m.p_e6) + "x" : "-"} / ${m.p_fcf6 !== null ? fmtNum(m.p_fcf6) + "x" : "-"}`, "Promedios anuales")
+        box("P / E | P / FCF (6A)", `${m.p_e6 !== null ? fmtNum(m.p_e6) + "x" : "-"} / ${m.p_fcf6 !== null ? fmtNum(m.p_fcf6) + "x" : "-"}`, "Promedios anuales"),
+        box("Dividend LTM", m.dividendLtm || "N", `LTM div: ${fmtNum(m.ltmDividendVal)}`),
+        box("Positive FCF", m.positiveFcf || "-", m.fcfSourcePeriod ? `Base ${m.fcfSourcePeriod}: ${fmtNum(m.fcfEvalVal)}` : "Sin datos FCF"),
+        box("Min Int + Pref EQ vs Total EQ", m.minPref !== null ? fmtNum(m.minPref * 100) + "%" : "-"),
+        box("Var. Shares (5A)", m.shareVar5 !== null ? (m.shareVar5 >= 0 ? "+" : "") + fmtNum(m.shareVar5 * 100) + "%" : "-", m.shareMult5 !== null ? `Múltiplo: ${fmtNum(m.shareMult5)}x` : "Requiere 5 años FY")
       ].join("");
 
       const thead = document.querySelector("#financials-table thead");
