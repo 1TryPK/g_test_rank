@@ -5,6 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dashboard de Empresas - Fundamental Screener</title>
   <link rel="stylesheet" href="css/style.css" />
+<style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    .container {
+      max-width: 100%;
+      width: 100%;
+      padding: 0 14px;
+    }
+    .card {
+      padding: 14px;
+    }
+    .table-wrapper {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+    }
+    #dashboard-table {
+      width: max-content;
+      min-width: 100%;
+      font-size: 12px;
+    }
+    #dashboard-table th,
+    #dashboard-table td {
+      padding: 6px 8px;
+    }
+  </style>
 </head>
 <body>
   <header>
@@ -94,34 +121,48 @@
       { key: "ticker", label: "Ticker", type: "string" },
       { key: "ltmDate", label: "LTM date", type: "string" },
       { key: "ltmDate", label: "FY date", type: "string" },
-      { key: "posTotal", label: "% Position Total", type: "number", decimals: 0 },
-      { key: "posMarket", label: "% Position Market", type: "number", decimals: 0 },
+      { key: "posTotal", label: "% Position Total", type: "number", decimals: 2 },
+      { key: "posMarket", label: "% Position Market", type: "number", decimals: 2 },
       { key: "currency", label: "Currency", type: "string" },
       { key: "fillCurr", label: "Filling Currency", type: "string" },
       { key: "shares", label: "Shares Outstanding", type: "number", decimals: 0 },
       { key: "sharePrice", label: "Share Price", type: "number", decimals: 2 },
       { key: "marketCap", label: "Market Cap", type: "number", decimals: 2 },
+      { key: "sharePriceUSD", label: "Share Price USD", type: "number", decimals: 2 },
+      { key: "marketCapUSD", label: "Market Cap USD", type: "number", decimals: 2 },
       { key: "retainedEarnings", label: "Retained Earnings", type: "number", decimals: 2 },
       { key: "fScore", label: "F-Score FY", type: "number", decimals: 0 },
-      { key: "minPref", label: "Minority Int + Pref EQ", type: "number", decimals: 2, suffix: "%" },
       { key: "fScoreLtm", label: "F-Score LTM", type: "number", decimals: 0 },
+      { key: "minPref", label: "Minority Int + Pref EQ", type: "number", decimals: 2, suffix: "%" },
       { key: "p_tbv", label: "P/TBV", type: "number", decimals: 2, suffix: "x" },
       { key: "p_ncav", label: "P/NCAV", type: "number", decimals: 2, suffix: "x" },
       { key: "p_nnwc", label: "P/NNWC", type: "number", decimals: 2, suffix: "x" },
       { key: "p_netcash", label: "P/NetCash", type: "number", decimals: 2, suffix: "x" },
+      { key: "securities", label: "Securities", type: "number", decimals: 2 },
+      { key: "bonds", label: "Bonds", type: "number", decimals: 2 },
+      { key: "realEstate", label: "Real Estate", type: "number", decimals: 2 },
+      { key: "p_ncavSec", label: "P/NCAV + Sec", type: "number", decimals: 2, suffix: "x" },
+      { key: "p_nnwcSec", label: "P/NNWC + Sec", type: "number", decimals: 2, suffix: "x" },
+      { key: "p_netcashSec", label: "P/NetCash + Sec", type: "number", decimals: 2, suffix: "x" },
+      { key: "p_nnwcLT", label: "P/NNWC + LT", type: "number", decimals: 2, suffix: "x" },
       { key: "p_ettm", label: "P/E (TTM)", type: "number", decimals: 2, suffix: "x" },
       { key: "p_fcfttm", label: "P/FCF (TTM)", type: "number", decimals: 2, suffix: "x" },
-      { key: "tbv", label: "TBV", type: "number", decimals: 2 },
-      { key: "ncav", label: "NCAV", type: "number", decimals: 2 },
-      { key: "nnwc", label: "NNWC", type: "number", decimals: 2 },
-      { key: "netCash", label: "Net Cash", type: "number", decimals: 2 },
+      //{ key: "tbv", label: "TBV", type: "number", decimals: 2 },
+      //{ key: "ncav", label: "NCAV", type: "number", decimals: 2 },
+      //{ key: "nnwc", label: "NNWC", type: "number", decimals: 2 },
+      //{ key: "netCash", label: "Net Cash", type: "number", decimals: 2 },
       { key: "p_e5", label: "P/E (5A)", type: "number", decimals: 2, suffix: "x" },
       { key: "p_fcf5", label: "P/FCF (5A)", type: "number", decimals: 2, suffix: "x" },
       { key: "p_e6", label: "P/E (6A)", type: "number", decimals: 2, suffix: "x" },
       { key: "p_fcf6", label: "P/FCF (6A)", type: "number", decimals: 2, suffix: "x" },
       { key: "p_e10", label: "P/E (10A)", type: "number", decimals: 2, suffix: "x" },
       { key: "p_fcf10", label: "P/FCF (10A)", type: "number", decimals: 2, suffix: "x" },
+      { key: "d_e", label: "Debt / Equity", type: "number", decimals: 2},
       { key: "insidersPct", label: "Insiders %", type: "number", decimals: 2, suffix: "%" },
+      { key: "institutionsPct", label: "Institutions %", type: "number", decimals: 2, suffix: "%" },
+      { key: "dividendLtm", label: "Div. Payed LTM", type: "string" },
+      { key: "positiveFcf", label: "Positive FCF", type: "string" },
+      { key: "divYield", label: "Div Yield", type: "number", decimals: 2 },
       { key: "shareVar5Pct", label: "Var. Shares 5A", type: "number", decimals: 2, suffix: "%" }
     ];
 
@@ -197,13 +238,25 @@
         p_e10: m.p_e10,
         p_fcf10: m.p_fcf10,
         insidersPct: m.insiders !== undefined && m.insiders !== null ? Number(m.insiders) * 100 : 0,
+        institutionsPct: m.institutions !== undefined && m.institutions !== null ? Number(m.institutions) * 100 : 0,
         shareVar5Pct: m.shareVar5 !== null ? m.shareVar5 * 100 : null,
         ltmDate: company.rows["Date"][0],
         fyDate: company.rows["Date"][1],
         posTotal: company.posTotal,
         posMarket: company.posMarket,
         fillCurr: company.fillCurr,
-        minPref: m.minPref*100
+        minPref: m.minPref !== undefined && m.minPref !== null ? Number(m.minPref) * 100 : 0,
+        securities: m.securities,
+        bonds: m.bonds,
+        realEstate: m.realEstate,
+        p_ncavSec: m.p_ncavSec,
+        p_nnwcSec: m.p_nnwcSec,
+        p_netcashSec: m.p_netcashSec,
+        p_nnwcLT: m.p_nnwcLT,
+        d_e: m.d_e,
+        dividendLtm: m.dividendLtm,
+        positiveFcf: m.positiveFcf,
+        divYield: m.divYield
       };
     }
 
