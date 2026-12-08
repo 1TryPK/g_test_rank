@@ -332,11 +332,16 @@ function calculateMetrics(company, sharePrice) {
   const bonds = getVal("Bonds", 0);
   const ltInv = getVal("Long Term Investments", 0);
   const ltmDividendVal = getVal("LTM dividend", 0);
+  const realEstate = getVal("Real Estate for Investment", 0);
+  const divYield = getVal("Dividend Yield", 0);
   
 
   // Shares outstanding de la columna más reciente (col 0)
   const shares = getSharesValue(r, 0);
+
+
   const insiders = getVal("Insiders", 0);
+  const institutions = getVal("Institutions", 0);
 
   const tbv = assetsNoInt - totLiab - prefEq - minInt;
   const ncav = currAssets - totLiab - prefEq - minInt;
@@ -486,6 +491,7 @@ function calculateMetrics(company, sharePrice) {
     shares,
     marketCap,
     insiders,
+    institutions,
     fScore,
     fScoreLtm,
     tbv,
@@ -526,7 +532,11 @@ function calculateMetrics(company, sharePrice) {
     p_fcf10: safeDiv(marketCap, fcf10),
     d_e: safeDiv(totDebt, totEq),
     shareVar5,
-    shareMult5
+    shareMult5,
+    realEstate,
+    securities,
+    bonds,
+    divYield
   };
 }
 
