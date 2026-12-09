@@ -7,6 +7,25 @@ ROOT = Path(__file__).resolve().parent.parent
 INDEX_PATH = ROOT / "data" / "index.json"
 
 
+def _extract_last_price(symbol: str) -> float | None:
+    try:
+        t = yf.Ticker(symbol)
+        price = None
+        try:
+            price = t.fast_info.get("last_price")
+        except Exception:
+            pass
+
+        if price is None:
+            hist = t.history(period="1d")
+            if not hist.empty:
+                price = float(hist["Close"].iloc[-1])
+
+        return float(price) if price is not None else None
+    except Exception:
+        return None
+
+
 def get_yahoo_price(symbol: str) -> tuple[float | None, str | None]:
     try:
         t = yf.Ticker(symbol)
@@ -27,6 +46,62 @@ def get_yahoo_price(symbol: str) -> tuple[float | None, str | None]:
     except Exception as e:
         print(f"Error consultando {symbol}: {e}")
         return None, None
+
+
+def get_usd_rate(curr: str | None) -> float | None:
+    """Devuelve cuántos USD equivale 1 unidad de `curr`."""
+    if not curr:
+        return None
+    c = curr.strip()
+    upper = c.upper()
+    if upper == "USD":
+        return 1.0
+
+    # Caso especial peniques británicos (GBp -> GBP)
+    pence_factor = 1.0
+    base_curr = upper
+    if c == "GBp" or upper == "GBP_PENCE":
+        pence_factor = 0.01
+        base_curr = "GBP"
+
+    direct = _extract_last_price(f"{base_curr}USD=X")
+    if direct is not None and direct > 0:
+        return direct * pence_factor
+
+    inverse = _extract_last_price(f"USD{base_curr}=X")
+    if inverse is not None and inverse > 0:
+        return (1.0 / inverse) * pence_factor
+
+    return None
+
+
+def compute_fx_to_fill(price_curr: str | None, fill_curr: str | None, fx_to_usd: float | None) -> float | None:
+    """Devuelve cuántos `fill_curr` equivale 1 unidad de `price_curr`."""
+    if not price_curr:
+        return None
+    p_up = price_curr.strip().upper()
+    f_up = (fill_curr or p_up).strip().upper()
+
+    if p_up == f_up:
+        return 1.0
+    if f_up == "USD":
+        return fx_to_usd
+
+    usd_per_price = fx_to_usd if fx_to_usd is not None else get_usd_rate(price_curr)
+    usd_per_fill = get_usd_rate(f_up)
+
+    if usd_per_price is not None and usd_per_fill is not None and usd_per_fill > 0:
+        return usd_per_price / usd_per_fill
+
+    direct_pair = _extract_last_price(f"{p_up}{f_up}=X")
+    if direct_pair is not None and direct_pair > 0:
+        return direct_pair
+
+    inv_pair = _extract_last_price(f"{f_up}{p_up}=X")
+    if inv_pair is not None and inv_pair > 0:
+        return 1.0 / inv_pair
+
+    return None
 
 
 def main() -> None:
@@ -51,8 +126,24 @@ def main() -> None:
             company["priceDate"] = today
             if currency and not company.get("currency"):
                 company["currency"] = currency
+
+            active_curr = company.get("currency") or currency
+            fill_curr = company.get("fillCurr") or active_curr
+
+            fx_to_usd = get_usd_rate(active_curr)
+            fx_curr_to_fill = compute_fx_to_fill(active_curr, fill_curr, fx_to_usd)
+
+            if fx_to_usd is not None:
+                company["fxToUsd"] = fx_to_usd
+            if fx_curr_to_fill is not None:
+                company["fxCurrToFill"] = fx_curr_to_fill
+            company["fxUpdated"] = today
+
             company_path.write_text(json.dumps(company, indent=2, ensure_ascii=False), encoding="utf-8")
-            print(f"Actualizado {ticker}: {price} {company.get('currency', '')}")
+            print(
+                f"Actualizado {ticker}: {price} {active_curr or ''} | "
+                f"fxToUsd={company.get('fxToUsd')} | fxToFill({fill_curr})={company.get('fxCurrToFill')}"
+            )
         else:
             print(f"Sin precio disponible para {ticker}")
 
