@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dashboard de Empresas - Fundamental Screener</title>
   <link rel="stylesheet" href="css/style.css" />
-<style>
+  <style>
+    /* Estilos para la tabla principal */
     *, *::before, *::after {
       box-sizing: border-box;
     }
@@ -30,6 +31,27 @@
     #dashboard-table th,
     #dashboard-table td {
       padding: 6px 8px;
+    }
+    /* Estilos para las metricas */
+    .cf-alert-red {
+      background: #fee2e2 !important;
+      color: #991b1b !important;
+      font-weight: 600;
+    }
+    .cf-alert-yellow {
+      background: #fee2e2 !important;
+      color: #91991b !important;
+      font-weight: 600;
+    }
+    .cf-mcap-strong {
+      background: #15803d !important;
+      color: #ffffff !important;
+      font-weight: 600;
+    }
+    .cf-mcap-light {
+      background: #dcfce7 !important;
+      color: #166534 !important;
+      font-weight: 600;
     }
   </style>
 </head>
@@ -78,6 +100,10 @@
           <input type="text" id="f-search" placeholder="Ej. 7442.T o Nakayamafuku" />
         </div>
         <div class="filter-item">
+          <label for="f-wixCurrency">Currency</label>
+          <input type="text" id="f-wixCurrency" placeholder="Ej. JPY" />
+        </div>
+        <div class="filter-item">
           <label for="f-max-pncav">P/NCAV máx.</label>
           <input type="number" id="f-max-pncav" step="any" placeholder="Ej. 1.0" />
         </div>
@@ -120,7 +146,7 @@
       { key: "name", label: "Nombre", type: "string", sticky: true },
       { key: "ticker", label: "Ticker", type: "string" },
       { key: "ltmDate", label: "LTM date", type: "string" },
-      { key: "ltmDate", label: "FY date", type: "string" },
+      { key: "fyDate", label: "FY date", type: "string" },
       { key: "posTotal", label: "% Position Total", type: "number", decimals: 2 },
       { key: "posMarket", label: "% Position Market", type: "number", decimals: 2 },
       { key: "currency", label: "Currency", type: "string" },
@@ -256,7 +282,9 @@
         d_e: m.d_e,
         dividendLtm: m.dividendLtm,
         positiveFcf: m.positiveFcf,
-        divYield: m.divYield
+        divYield: m.divYield,
+        sharePriceUSD: m.sharePriceUSD,
+        marketCapUSD: m.marketCapUSD,
       };
     }
 
@@ -291,6 +319,7 @@
       }
     }
 
+    // Filtros
     function getFilteredAndSortedRows() {
       const q = (document.getElementById("f-search").value || "").trim().toLowerCase();
       const maxPncav = parseFloat(document.getElementById("f-max-pncav").value);
@@ -298,12 +327,17 @@
       const minFscoreFy = parseFloat(document.getElementById("f-min-fscore-fy").value);
       const minFscoreLtm = parseFloat(document.getElementById("f-min-fscore-ltm").value);
       const minMcap = parseFloat(document.getElementById("f-min-mcap").value);
+      const wixCurrency = (document.getElementById("f-wixCurrency").value || "").trim().toLowerCase();
 
       const filtered = rowsData.filter(r => {
         if (q) {
           const matchTicker = String(r.ticker || "").toLowerCase().includes(q);
           const matchName = String(r.name || "").toLowerCase().includes(q);
           if (!matchTicker && !matchName) return false;
+        }
+        if (wixCurrency) {
+          const matchCurrency = String(r.currency || "").toLowerCase().includes(wixCurrency);
+          if (!matchCurrency) return false;
         }
         if (!isNaN(maxPncav)) {
           if (r.p_ncav === null || r.p_ncav === undefined || Number(r.p_ncav) > maxPncav) return false;
@@ -378,31 +412,70 @@
         tbody.innerHTML = `<tr><td colspan="${COLUMNS.length}" style="text-align:left;">No hay empresas que coincidan con los filtros o no hay datos cargados.</td></tr>`;
         return;
       }
+      //modificado funciones para colores en metricas
+      const instStats = getMinMidMax(list.map(item => item.institutionsPct));
 
       tbody.innerHTML = list.map(r => {
         const href = `empresa.html?ticker=${encodeURIComponent(r.ticker)}`;
         return `<tr>${COLUMNS.map(col => {
           const val = r[col.key];
           const text = fmtCell(val, col);
-          const isNeg = col.type === "number" && val !== null && val !== undefined && Number(val) < 0;
+          const num = Number(val);
+          const hasNum = col.type === "number" && val !== null && val !== undefined && val !== "" && !isNaN(num);
           const alignStyle = col.type === "string" ? "text-align:left;" : "text-align:right;";
-          const cls = isNeg ? 'class="neg"' : "";
 
+          let extraClass = hasNum && num < 0 ? "neg" : "";
+          let inlineStyle = alignStyle;
+
+          if (col.key === "ltmDate" && isOlderThanMonths(val, 4)) {
+            extraClass = "cf-alert-red";
+          } else if (col.key === "fyDate" && isOlderThanMonths(val, 12)) {
+            extraClass = "cf-alert-red";
+          } else if (col.key === "shares" && hasNum && num > 100000000) {
+            extraClass = "cf-alert-red";
+          } else if (col.key === "marketCapUSD" && hasNum) {
+            if (num < 25) extraClass = "cf-mcap-strong";
+            else if (num <= 50) extraClass = "cf-mcap-light";
+          } else if (col.key === "fScore" && hasNum) {
+            if (num > 6) extraClass = "cf-mcap-strong";
+            else if (num >= 5 && num <= 6) extraClass = "cf-mcap-light";
+          } else if (col.key === "fScoreLtm" && hasNum) {
+            if (num > 6) extraClass = "cf-mcap-strong";
+            else if (num >= 5 && num <= 6) extraClass = "cf-mcap-light";
+          } else if (col.key === "minPref" && hasNum) {
+            if (num >= 0.04) extraClass = "cf-alert-red";
+            else if (num < 0) extraClass = "cf-alert-yellow";
+          } else if (col.key === "p_nnwcSec" && hasNum) {
+            if (num >= 0 && num <= 1) extraClass = "cf-mcap-strong";
+          } else if (col.key === "p_nnwcLT" && hasNum) {
+            if (num >= 0 && num <= 1) extraClass = "cf-mcap-strong";
+          } else if (col.key === "p_netcashSec" && hasNum) {
+            if (num >= 0 && num <= 1) extraClass = "cf-mcap-strong";
+          } else if (col.key === "p_ettm" && hasNum) {
+            if (num >= 0 && num <= 5) extraClass = "cf-mcap-strong";
+          } else if (col.key === "insidersPct" && hasNum) {
+            if (num > 20) extraClass = "cf-mcap-strong";
+            else if (num >= 10 && num <= 20) extraClass = "cf-mcap-light";
+          } else if (col.key === "institutionsPct" && hasNum && instStats) {
+            inlineStyle = `${alignStyle} ${getLowGreenHighRedStyle(num, instStats)}`;
+          }
+
+          const clsAttr = extraClass ? `class="${extraClass}"` : "";
           if (col.key === "name" || col.key === "ticker") {
             return `<td style="${alignStyle}"><a class="company-link" href="${href}">${text}</a></td>`;
           }
-          return `<td ${cls} style="${alignStyle}">${text}</td>`;
+          return `<td ${clsAttr} style="${inlineStyle}">${text}</td>`;
         }).join("")}</tr>`;
       }).join("");
     }
 
     // Filtros
-    ["f-search", "f-max-pncav", "f-max-ptbv", "f-min-fscore-fy", "f-min-fscore-ltm", "f-min-mcap"].forEach(id => {
+    ["f-search", "f-wixCurrency", "f-max-pncav", "f-max-ptbv", "f-min-fscore-fy", "f-min-fscore-ltm", "f-min-mcap"].forEach(id => {
       document.getElementById(id).addEventListener("input", renderTable);
     });
 
     document.getElementById("btn-reset-filters").addEventListener("click", () => {
-      ["f-search", "f-max-pncav", "f-max-ptbv", "f-min-fscore-fy", "f-min-fscore-ltm", "f-min-mcap"].forEach(id => {
+      ["f-search", "f-wixCurrency", "f-max-pncav", "f-max-ptbv", "f-min-fscore-fy", "f-min-fscore-ltm", "f-min-mcap"].forEach(id => {
         document.getElementById(id).value = "";
       });
       renderTable();
@@ -524,6 +597,72 @@
     });
 
     loadDashboardData();
+
+    //funciones auxiliares para colores en metricas
+    function parseFlexibleDate(raw) {
+      if (!raw || raw === "-") return null;
+      const s = String(raw).trim();
+      const isoMatch = s.match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})$/);
+      if (isoMatch) {
+        return new Date(Number(isoMatch[1]), Number(isoMatch[2]) - 1, Number(isoMatch[3]));
+      }
+      const dmyMatch = s.match(/^(\d{1,2})[-/](\d{1,2})[-/](\d{4})$/);
+      if (dmyMatch) {
+        return new Date(Number(dmyMatch[3]), Number(dmyMatch[2]) - 1, Number(dmyMatch[1]));
+      }
+      const parsed = new Date(s);
+      return isNaN(parsed.getTime()) ? null : parsed;
+    }
+
+    function isOlderThanMonths(dateVal, months) {
+      const d = parseFlexibleDate(dateVal);
+      if (!d) return false;
+      const cutoff = new Date();
+      cutoff.setMonth(cutoff.getMonth() - months);
+      return d < cutoff;
+    }
+
+    function getMinMidMax(values) {
+      const nums = values
+        .map(v => Number(v))
+        .filter(n => !isNaN(n) && isFinite(n))
+        .sort((a, b) => a - b);
+
+      if (!nums.length) return null;
+      const min = nums[0];
+      const max = nums[nums.length - 1];
+      const midIdx = Math.floor((nums.length - 1) * 0.5);
+      const p50 = nums.length % 2 === 1
+        ? nums[midIdx]
+        : (nums[midIdx] + nums[midIdx + 1]) / 2;
+
+      return { min, p50, max };
+    }
+
+    // Escala gradual: min -> verde (low), p50 -> amarillo (mid), max -> rojo (high)
+    function getLowGreenHighRedStyle(val, stats) {
+      if (!stats || val === null || val === undefined || val === "" || isNaN(Number(val))) return "";
+      const x = Number(val);
+      const { min, p50, max } = stats;
+      if (max === min) return "background-color: rgb(254, 240, 138); color: #0f172a;";
+
+      let c1, c2, t;
+      if (x <= p50) {
+        c1 = [34, 197, 94];    // verde
+        c2 = [250, 204, 21];   // amarillo
+        t = p50 === min ? 0 : Math.max(0, Math.min(1, (x - min) / (p50 - min)));
+      } else {
+        c1 = [250, 204, 21];   // amarillo
+        c2 = [239, 68, 68];    // rojo
+        t = max === p50 ? 1 : Math.max(0, Math.min(1, (x - p50) / (max - p50)));
+      }
+
+      const r = Math.round(c1[0] + (c2[0] - c1[0]) * t);
+      const g = Math.round(c1[1] + (c2[1] - c1[1]) * t);
+      const b = Math.round(c1[2] + (c2[2] - c1[2]) * t);
+      const textColor = (r * 0.299 + g * 0.587 + b * 0.114) > 145 ? "#0f172a" : "#ffffff";
+      return `background-color: rgb(${r}, ${g}, ${b}); color: ${textColor};`;
+    }
   </script>
 </body>
 </html>
