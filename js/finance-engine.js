@@ -334,11 +334,9 @@ function calculateMetrics(company, sharePrice) {
   const ltmDividendVal = getVal("LTM dividend", 0);
   const realEstate = getVal("Real Estate for Investment", 0);
   const divYield = getVal("Dividend Yield", 0);
-  
 
   // Shares outstanding de la columna más reciente (col 0)
   const shares = getSharesValue(r, 0);
-
 
   const insiders = getVal("Insiders", 0);
   const institutions = getVal("Institutions", 0);
@@ -358,11 +356,40 @@ function calculateMetrics(company, sharePrice) {
   // si totEq es cero, minPref será 0
   const minPref = totEq !== 0 ? (minInt + prefEq) / totEq : 0;
 
+  // Tipos de cambio (USD y Filling Currency)
+  const priceCurr = (company.currency || "").trim().toUpperCase();
+  const fillCurr = (company.fillCurr || company.currency || "").trim().toUpperCase();
+
+  let fxToUsd = (company.fxToUsd !== null && company.fxToUsd !== undefined && !isNaN(Number(company.fxToUsd)))
+    ? Number(company.fxToUsd)
+    : (priceCurr === "USD" ? 1 : null);
+
+  let fxCurrToFill = (company.fxCurrToFill !== null && company.fxCurrToFill !== undefined && !isNaN(Number(company.fxCurrToFill)))
+    ? Number(company.fxCurrToFill)
+    : (priceCurr && fillCurr && priceCurr === fillCurr ? 1 : (fillCurr === "USD" ? fxToUsd : null));
+
+  const hasPrice = sharePrice !== null && sharePrice !== undefined && !isNaN(Number(sharePrice));
+  const numPrice = hasPrice ? Number(sharePrice) : null;
+
+  const sharePriceUSD = (numPrice !== null && fxToUsd !== null) ? (numPrice * fxToUsd) : null;
+  const sharePriceFill = (numPrice !== null && fxCurrToFill !== null) ? (numPrice * fxCurrToFill) : null;
+
   // Market Cap en millones (si shares viene en acciones exactas y mult = 1,000,000)
   const mult = company.unitMultiplier || 1000000;
-  const marketCap = (sharePrice !== null && sharePrice !== undefined && !isNaN(sharePrice) && shares > 0)
-    ? (Number(sharePrice) * shares) / mult
+  const marketCap = (numPrice !== null && shares > 0)
+    ? (numPrice * shares) / mult
     : null;
+
+  const marketCapUSD = (sharePriceUSD !== null && shares > 0)
+    ? (sharePriceUSD * shares) / mult
+    : null;
+
+  const marketCapFill = (sharePriceFill !== null && shares > 0)
+    ? (sharePriceFill * shares) / mult
+    : null;
+
+  // Todos los múltiplos usan Market Cap en Filling Currency para mantener coherencia con los estados financieros
+  const valuationCap = marketCapFill !== null ? marketCapFill : marketCap;
 
   const safeDiv = (num, den) => (num !== null && den && den !== 0) ? (num / den) : null;
 
@@ -452,11 +479,10 @@ function calculateMetrics(company, sharePrice) {
     ? computePiotroski(0, fyIndices[0], fyIndices[1])
     : null;
 
-
-      // Revisar los dividendos
+  // Revisar los dividendos
   const dividendLtm = ltmDividendVal > 0 ? "Y" : "N";
 
-  // Revisart si el cash flow es positivo
+  // Revisar si el cash flow es positivo
   let fcfEvalVal = null;
   let fcfSourcePeriod = null;
 
@@ -485,11 +511,18 @@ function calculateMetrics(company, sharePrice) {
       shareMult5 = sharesNow5 / sharesOld5;               // múltiplo: ej. 1.05x
     }
   }
-  
+
   return {
-    sharePrice,
+    sharePrice: numPrice,
+    sharePriceUSD,
+    sharePriceFill,
+    fxToUsd,
+    fxCurrToFill,
+    fillCurr: fillCurr || c.currency || "",
     shares,
     marketCap,
+    marketCapUSD,
+    marketCapFill,
     insiders,
     institutions,
     fScore,
@@ -512,24 +545,24 @@ function calculateMetrics(company, sharePrice) {
     fcfEvalVal,
     fcfSourcePeriod,
     minPref,
-    p_tbv: safeDiv(marketCap, tbv),
-    p_ncav: safeDiv(marketCap, ncav),
-    p_ncavSec: safeDiv(marketCap, ncavSecBonds),
-    p_ncavLT: safeDiv(marketCap, ncavLongTerm),
-    p_nnwc: safeDiv(marketCap, nnwc),
-    p_nnwcSec: safeDiv(marketCap, nnwcSecBonds),
-    p_nnwcLT: safeDiv(marketCap, nnwcLongTerm),
-    p_netcash: safeDiv(marketCap, netCash),
-    p_netcashSec: safeDiv(marketCap, netCashSecBonds),
-    p_netcashLT: safeDiv(marketCap, netCashLongTerm),
-    p_ettm: safeDiv(marketCap, eTTM),
-    p_fcfttm: safeDiv(marketCap, fcfTTM),
-    p_e5: safeDiv(marketCap, e5),
-    p_fcf5: safeDiv(marketCap, fcf5),
-    p_e6: safeDiv(marketCap, e6),
-    p_fcf6: safeDiv(marketCap, fcf6),
-    p_e10: safeDiv(marketCap, e10),
-    p_fcf10: safeDiv(marketCap, fcf10),
+    p_tbv: safeDiv(valuationCap, tbv),
+    p_ncav: safeDiv(valuationCap, ncav),
+    p_ncavSec: safeDiv(valuationCap, ncavSecBonds),
+    p_ncavLT: safeDiv(valuationCap, ncavLongTerm),
+    p_nnwc: safeDiv(valuationCap, nnwc),
+    p_nnwcSec: safeDiv(valuationCap, nnwcSecBonds),
+    p_nnwcLT: safeDiv(valuationCap, nnwcLongTerm),
+    p_netcash: safeDiv(valuationCap, netCash),
+    p_netcashSec: safeDiv(valuationCap, netCashSecBonds),
+    p_netcashLT: safeDiv(valuationCap, netCashLongTerm),
+    p_ettm: safeDiv(valuationCap, eTTM),
+    p_fcfttm: safeDiv(valuationCap, fcfTTM),
+    p_e5: safeDiv(valuationCap, e5),
+    p_fcf5: safeDiv(valuationCap, fcf5),
+    p_e6: safeDiv(valuationCap, e6),
+    p_fcf6: safeDiv(valuationCap, fcf6),
+    p_e10: safeDiv(valuationCap, e10),
+    p_fcf10: safeDiv(valuationCap, fcf10),
     d_e: safeDiv(totDebt, totEq),
     shareVar5,
     shareMult5,
