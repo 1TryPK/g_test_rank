@@ -3,8 +3,8 @@
   "name": "Nadex Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 1237.0,
+  "priceDate": "2026-12-09",
   "website": "",
   "description": "Nadex Co., Ltd. engages in the development, manufacturing, sales, and installation of joining equipment and factory automation systems in Japan, North America, China, Southeast Asia, and internationally. The company offers automation and labor-saving equipment for automotive parts production, electronics production equipment, inspection & measurement equipment, resistance welding equipment, arc welding equipment, laser welding equipment, other welding equipment, injection molding equipment, industrial robots, logistics system, cleaning equipment, vision camera, and clamps/cylinders; electronic components; and spot welding solutions, including resistance welding, plasma welding, welding rods and welding wire, industrial robots, NC processing machine, hemming equipment, crane, factory equipment, chemical products, and others products. It also provides laser and logistics solutions; press and welding process, painting and assembly process, and inventory management and on-site transport management solutions; EV charger, energy storage system, solar power generation, and energy management system. In addition, the company is involved in the planning, development, design, sales, maintenance, and consulting of information network systems; and sales of joining materials and electronic control equipment. Nadex Co., Ltd. was incorporated in 1950 and is headquartered in Nagoya, Japan.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.006199628114700317,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-09"
 }

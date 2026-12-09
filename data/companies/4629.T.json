@@ -3,8 +3,8 @@
   "name": "Daishin Chemical Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 2147.0,
+  "priceDate": "2026-12-09",
   "website": "",
   "description": "Daishin Chemical Co.,Ltd. manufactures and sells various paints and chemicals in Japan. The company’s products include lacquer, melamine, acrylic resin, urethane resin, epoxy resin, plastic, and paint thinners; printing ink solvents, cleaning solvents, and industrial organic solvents; and paint removers, salt-reducing agents, as well as ethanol and other products. It also offers reagents to support various tests, basic research, analysis, and environment, as well as product development, including pharmaceutical, textile, food, and electric products development. It sells its products to paint manufacture, printing inks, industrial chemicals, and other industrial sectors through a network of sales agents. Daishin Chemical Co.,Ltd. was founded in 1952 and is headquartered in Minato, Japan.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.006200819741934538,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-09"
 }

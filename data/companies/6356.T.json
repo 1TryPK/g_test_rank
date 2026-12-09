@@ -3,8 +3,8 @@
   "name": "Nippon Gear Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 1137.0,
+  "priceDate": "2026-12-09",
   "website": "",
   "description": "Nippon Gear Co., Ltd. provides manufacturing and selling of various types of gears and related maintenance services Japan and internationally. The company offers electric and manual valve actuators under Nippon Gear and Flowserve Limitorque brand names; trapezoidal and ball screw jacks, and other jacks; vertical and horizontal mixers; cylindrical gears; speed-up gears; straight and spiral bevel gears; hypoid gears; gear measurement equipment; encoders; digital controllers; and fan drives. It is also involved in designing, manufacturing, and sale of measuring instruments, data transmission instruments, control equipment, and software; installation, maintenance, repair, and inspection of valve actuators, reduction gears, speed-up gears, mixers, jacks, measuring instruments, data transmission instruments, and control equipment. In addition, the company designs, supervise, and implement machinery and equipment installation and electrical works. The company was incorporated in 1938 and is headquartered in Tokyo, Japan.",
   "publicSince": "",
@@ -519,5 +519,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.006199628114700317,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-09"
 }

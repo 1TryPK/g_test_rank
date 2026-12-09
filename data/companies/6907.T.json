@@ -3,8 +3,8 @@
   "name": "GEOMATEC Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 696.0,
+  "priceDate": "2026-12-09",
   "website": "",
   "description": "GEOMATEC Co., Ltd. manufactures and sells thin film products in Japan. The company offers anti-reflection and anti-glare, including g.moth, cover panels, and anti-reflective (AR) coatings; optical reflection, transmission, separation and synthesis, such as two-way mirrors, electrode films for electrochromic mirrors, metallic mirrors and high reflectivity coatings, UV cut-off filters and cold mirrors, beam splitters, and dichroic filters (mirrors) and band-pass filters; light shielding products; and laser mirrors, laser beam expanders, and f-theta lenses. It also provides inorganic high-resistance transparent conductive films, and electromagnetic wave shield coatings; transparent conducting electrodes; metal electrodes; and fine-circuit formation and patterning. In addition, the company offers transparent heaters, and metallic flexible thin-film heaters; thin-film flow sensors, and capacitive proximity sensors; water and oil repellents; chemical-resistant, corrosion-resistant and high-hardness; metallization; and decorative films. It operates through online store. It serves devices, displays and touch screens; semiconductors, electronics, and IOT; railway, aviation, and marine; automotive; public spaces, and transportation infrastructure; stores, offices, and houses; museums and exhibitions; decorations and watches; and medical and healthcare industries. GEOMATEC Co., Ltd. was incorporated in 1953 and is headquartered in Yokohama, Japan.",
   "publicSince": "",
@@ -951,5 +951,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.006199628114700317,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-09"
 }

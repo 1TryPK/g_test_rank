@@ -3,8 +3,8 @@
   "name": "AOI Electronics Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 2186.0,
+  "priceDate": "2026-12-09",
   "website": "",
   "description": "AOI Electronics Co., Ltd. manufactures and sells electrical and electronic components in Japan, Asia, America, Europe, and internationally. The company offers integrated circuits, optical sensors, wafer-level packages, LEDs, thickfilm thermal printheads, sensors, MEMS devices, and semiconductor packages. AOI Electronics Co., Ltd. was incorporated in 1947 and is headquartered in Takamatsu, Japan.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.006201050244271755,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-09"
 }

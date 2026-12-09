@@ -3,8 +3,8 @@
   "name": "Ohmoriya Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 874.0,
+  "priceDate": "2026-12-09",
   "website": "",
   "description": "Ohmoriya Co.,Ltd. manufactures and sells seaweed and other seaweed-derived products in Japan. It offers seasoned powders, dried seasonings for green tea over cooked rice, dried seasonings for soups, and others. The company was founded in 1927 and is headquartered in Osaka, Japan.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.006201011594384909,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-09"
 }

@@ -3,8 +3,8 @@
   "name": "NISSHIN GROUP HOLDINGS Company, Limited",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 605.0,
+  "priceDate": "2026-12-09",
   "website": "",
   "description": "NISSHIN GROUP HOLDINGS Company, Limited plans, develops, constructs, manages, and sells condominiums in Japan. It is involved in the rental of real estate businesses; building management, management of rental properties, and other related services; and civil engineering works. The company also engages in the brokerage, rental brokerage, and renovation activities; real estate stock and securitization businesses; and purchase, resale, and renovation business of condominiums. In addition, it offers mortgage guarantees and housing loans to condominium buyers; plans, develops, and sells detached houses; and constructs apartment buildings. NISSHIN GROUP HOLDINGS Company, Limited was incorporated in 1975 and is headquartered in Shinjuku, Japan.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.006201511714607477,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-09"
 }

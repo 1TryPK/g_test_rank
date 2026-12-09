@@ -3,8 +3,8 @@
   "name": "Mitsuboshi Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 720.0,
+  "priceDate": "2026-12-09",
   "website": "",
   "description": "Mitsuboshi Co., Ltd. manufactures and sells electric wires and synthetic resin products in Japan. The company offers electric wires, such as rubber flexible cables, welding cables, vinyl flexible cables, Star MIC cable series, flexible cords, and high-performance tubes, including thermoflon, blacktrack, rumflon series, transformer master series, popurex series tubes that are applied in physical and chemical equipment, analytical equipment, semiconductor processing, electronic industry, food machinery, general industry, and other applications. It also provides heating wires used in home appliances, industrial and food furnaces, fittings, heaters, hair dryers, industrial equipment, industrial robots and automotive applications. In addition, the company develops and sells energy-saving products, including Retro fit LED Lamps for creation, conservation, and storage of energy. The company was formerly known as Mitsuboshi Trading Co., Ltd. and changed its name to Mitsuboshi Co., Ltd. in 1971. Mitsuboshi Co., Ltd. was founded in 1919 and is headquartered in Osaka, Japan.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.006201511714607477,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-09"
 }

@@ -3,8 +3,8 @@
   "name": "Sonocom Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 1043.0,
+  "priceDate": "2026-12-09",
   "website": "",
   "description": "Sonocom Co.,Ltd. manufactures and sells screen printing materials and equipment in Japan. The company offers screen printing masks, screen masks, metal masks, and photo masks, as well as screen printing equipment, including printers, mask washers, squeegees, and tension gauges; and solutions based on electroforming technology. It serves electronic components, semiconductors, solar cells, and displays fields. The company was formerly known as Sono Kogyo Co.,Ltd. and changed its name to Sonocom Co.,Ltd. in April 1990. Sonocom Co.,Ltd. was incorporated in 1962 and is headquartered in Meguro, Japan.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.006201011594384909,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-09"
 }

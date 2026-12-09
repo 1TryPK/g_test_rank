@@ -3,8 +3,8 @@
   "name": "Marufuji Sheet Piling Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 910.0,
+  "priceDate": "2026-12-09",
   "website": "",
   "description": "Marufuji Sheet Piling Co.,Ltd., together with its subsidiaries, engages in the sale, rental, and repair processing of temporary materials for construction work in Japan. The company offers steel sheet piles, corner piles, lightweight steel sheet piles, H shaped steel, shaped steel, and covering plates; retaining walls, platform, and pier-related products; temporary bridges and piers; wireless axial force monitoring systems; and marifuji clip, guardrail, and PC-ATM products. It also provides temporary stairs, shield machine back truss, shield machine support, tower crane support stand, iron troughs, rooftop steel frames, sieve for separating aggregates, stud dowel welding, and friction reducing material coating. In addition, the company offers RG methods; driving and extraction works; and underground obstruction removal works. The company was formerly known as Marufuji Shoten Corporation and changed its name to Marufuji Sheet Piling Co.,Ltd. in March 1963. Marufuji Sheet Piling Co.,Ltd. was founded in 1926 and is headquartered in Tokyo, Japan.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.006201550364494324,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-09"
 }

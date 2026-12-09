@@ -3,8 +3,8 @@
   "name": "Sanyo Industries, Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 4500.0,
+  "priceDate": "2026-12-09",
   "website": "",
   "description": "Sanyo Industries, Ltd. engages in the manufacture and sale of metallic building materials in Japan. The company is involved in the manufacture, sale, and contract work of metallic building materials, and internal and external materials; design and manufacture of air-conditioning and ventilation systems, and associated equipment; sale and contract work of solar energy equipment; and export and import of other related products and materials. It also offers aluminum products, including handrails, copings, louvers, and spandrail; system floors, such as multipurpose, magic, deck, and condominium floors; and forced and natural ventilation products; and metal frame, natural lighting, system ceiling, filler, and wire and metal products. Sanyo Industries, Ltd. was incorporated in 1947 and is based in Sumida, Japan.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.006200819741934538,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-09"
 }

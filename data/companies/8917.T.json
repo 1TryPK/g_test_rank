@@ -3,8 +3,8 @@
   "name": "First Juken Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 990.0,
+  "priceDate": "2026-12-09",
   "website": "",
   "description": "First Juken Co., Ltd., together with its subsidiaries, engages in the construction and sale of single-family homes in Japan. It operates through Detached House Business; and Condominium Business, etc. segments. The company is also involved in the sale of renovated, refurbished, and second-hand condominiums; and provision of real estate rental services for condominiums and other properties. In addition, it engages in custom-built housing business; real estate sales, brokerage, placement, rental, and management; and non-life insurance agency and life insurance solicitation. Further, the company provides architectural and civil engineering design; construction supervision; construction; and consulting services. First Juken Co., Ltd. was incorporated in 1999 and is headquartered in Amagasaki, Japan.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.006199628114700317,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-09"
 }

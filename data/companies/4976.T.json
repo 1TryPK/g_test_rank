@@ -3,8 +3,8 @@
   "name": "Toyo Drilube Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 1564.0,
+  "priceDate": "2026-12-09",
   "website": "",
   "description": "Toyo Drilube Co., Ltd. engages in the research and development, manufacture, coating processing, and sale of solid film lubricants and functional film coating agents in Japan and internationally. Its solid film lubricants are formulated with solid lubricants, such as molybdenum disulfide, fluorine resin, or graphite; and dispersed in binders. The company serves industries related to automobiles, electric home appliances and electronics, and optical instruments. Toyo Drilube Co., Ltd. was incorporated in 1962 and is headquartered in Tokyo, Japan.",
   "publicSince": "13/02/2008",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.006201511714607477,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-09"
 }

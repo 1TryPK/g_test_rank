@@ -3,8 +3,8 @@
   "name": "Solekia Limited",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 7700.0,
+  "priceDate": "2026-12-09",
   "website": "",
   "description": "Solekia Limited provides electronic devices, semiconductors, component/device solutions, system integration, and other IT solutions in Japan and internationally. The company sells semiconductor and component products, embedded devices, monitors, and storage equipment. It also engages in software development, system integration, and network solution services, as well as consulting, construction, operation, and maintenance; and IT infrastructure design, construction, system monitoring, help desk, BCP drafting, and disaster recovery program. In addition, the company is involved in the IT Solution business activities such as ERP, BCP, environment, and energy-saving, corresponding to the needs of government municipal offices and local government authorities, manufacturing, distribution, agricultural cooperatives, consumers' cooperative association, financial operations, and healthcare industries. The company was formerly known as Kobayashi Denshi Sangyo Co., Ltd. and changed its name to Solekia Limited in April 2002. Solekia Limited was incorporated in 1958 and is headquartered in Tokyo, Japan.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.006201011594384909,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-09"
 }

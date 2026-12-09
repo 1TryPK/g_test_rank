@@ -3,8 +3,8 @@
   "name": "Taihei Machinery Works, Limited",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 2840.0,
+  "priceDate": "2026-12-09",
   "website": "",
   "description": "Taihei Machinery Works, Limited engages in the manufacture and sale of plywood machinery, woodworking machinery, and building materials for home applications in Japan. It operates through three segments: Plywood Machinery Business, Woodworking Machinery Business, and Housing Materials Business. The company offers artesa, dryer, and horizontal hot press products, including Knife Grinder ARTESA I V94-AC and Knife Honer ARTESA II V95-AC; Roll Jet Dryer/SRJ-125; Type VF-5(4) Vacuum Pre-feeder; Horizontal Hot Press/P25-AB; and Automatic Infeed Device IRETARO/P91-AB. It also provides T-Scanner DX, which measures the condition of wood by scanning it with a laser camera, and extracts defects, such as its shape, knots, and insect damage; and finger jointing system. In addition, the company manufactures underfeed chipper, repier, and shaker. Further, it sells and renovates custom-built house; and sells wooden building materials for construction. Taihei Machinery Works, Limited was incorporated in 1925 and is headquartered in Komaki, Japan.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.006200819741934538,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-09"
 }

@@ -3,8 +3,8 @@
   "name": "Canare Electric Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 1662.0,
+  "priceDate": "2026-12-09",
   "website": "",
   "description": "Canare Electric Co., Ltd. manufactures and sells broadcasting and communication cables, harnesses, connectors, equipment, and related accessories in Japan, the United States, South Korea, China, Taiwan, Singapore, India, Europe, the Middle East, and internationally. It offers optical transmission systems, connectors, cables, connection cables, patch and connector panels, multi-cable systems, cable reels, tools, other transmission devices, open price items, and high-power optical fiber related products, as well as AV and console solutions and digital network products. The company exports its products. It sells its products to broadcasting stations, communication companies, equipment construction companies, broadcasting and communication equipment manufacturers, and others. Canare Electric Co., Ltd. was founded in 1970 and is headquartered in Nisshin, Japan.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.006199628114700317,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-09"
 }

@@ -3,8 +3,8 @@
   "name": "Wedge Holdings CO.,LTD.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 13.0,
+  "priceDate": "2026-12-09",
   "website": "",
   "description": "Wedge Holdings CO.,LTD., together with its subsidiaries, engages in the finance and content businesses in Japan and South-East Asia. The company offers financing services for the purchase of motorcycles. It also engages in the publication editing activities; planning and development of card games; created and published many games, books and comics; and production and distribution of company owned contents and music labels. The company was incorporated in 2001 and is headquartered in Tokyo, Japan. Wedge Holdings CO.,LTD. operates as a subsidiary of Showa Holdings Co., Ltd.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.006201511714607477,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-09"
 }
