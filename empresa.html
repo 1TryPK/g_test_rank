@@ -223,9 +223,19 @@
         c.website ? `<a href="${c.website}" target="_blank" rel="noopener">Sitio oficial ↗</a>` : ""
       ].filter(Boolean).join("");
 
+const activeFillCurr = c.fillCurr || c.currency || "";
+
       const mcapSub = (priceVal !== null && m.shares > 0)
-        ? `${fmtNum(priceVal)} × ${fmtInt(m.shares)} shares`
+        ? `${fmtNum(priceVal)} ${c.currency || ""} × ${fmtInt(m.shares)} shares -> Original`
         : "Requiere precio y Shares outstanding";
+
+      const mcapUsdSub = (m.sharePriceUSD !== null && m.shares > 0)
+        ? `${fmtNum(m.sharePriceUSD)} USD × ${fmtInt(m.shares)} shares -> USD`
+        : "Requiere precio y FX USD";
+
+      const mcapFillSub = (m.sharePriceFill !== null && m.shares > 0)
+        ? `${fmtNum(m.sharePriceFill)} ${activeFillCurr} × ${fmtInt(m.shares)} shares -> Filling`
+        : "Requiere precio y FX Filling Currency";
 
       document.getElementById("col1-info").innerHTML = `
         <div class="info-list">
@@ -236,14 +246,21 @@
           <div class="info-row"><span class="info-label">Public since</span><span class="info-val">${c.publicSince || "-"}</span></div>
           <div class="info-row"><span class="info-label">Última carga</span><span class="info-val">${c.lastUpdated || "-"}</span></div>
           <div class="info-row"><span class="info-label">Precio</span><span class="info-val">${priceVal !== null ? fmtNum(priceVal) + " " + (c.currency || "") : "N/A"}</span></div>
+          <div class="info-row"><span class="info-label">Share price in USD</span><span class="info-val">${m.sharePriceUSD !== null ? fmtNum(m.sharePriceUSD) + " USD" : "N/A"}</span></div>
           <div class="info-row"><span class="info-label">Fecha precio</span><span class="info-val">${c.priceDate || "-"}</span></div>
           <div class="info-row"><span class="info-label">Shares out.</span><span class="info-val">${m.shares ? fmtInt(m.shares) : "0"}</span></div>
-          <div class="info-row"><span class="info-label">Filling Curency</span><span class="info-val">${c.fillCurr || "-"}</span></div>
+          <div class="info-row"><span class="info-label">Filling Currency</span><span class="info-val">${c.fillCurr || "-"}</span></div>
           <div class="info-row"><span class="info-label">Position Total</span><span class="info-val">${c.posTotal || "-"}</span></div>
           <div class="info-row"><span class="info-label">Position Market</span><span class="info-val">${c.posMarket || "-"}</span></div>
-          <div class="info-row"><span class="info-label">Market Cap</span><span class="info-val">${m.marketCap !== null ? fmtNum(m.marketCap) + " mm" : "N/A"}</span></div>
+          <div class="info-row"><span class="info-label">Market Cap</span><span class="info-val">${m.marketCap !== null ? fmtNum(m.marketCap) + " mm " + (c.currency || "") : "N/A"}</span></div>
+          <div class="info-row"><span class="info-label">Market Cap in USD</span><span class="info-val">${m.marketCapUSD !== null ? fmtNum(m.marketCapUSD) + " mm USD" : "N/A"}</span></div>
+          <div class="info-row"><span class="info-label">Market Cap Filling Currency</span><span class="info-val">${m.marketCapFill !== null ? fmtNum(m.marketCapFill) + " mm " + activeFillCurr : "N/A"}</span></div>
         </div>
-        <div style="font-size:11px; color:var(--muted); margin-top:6px;">${mcapSub}</div>
+        <div style="font-size:11px; color:var(--muted); margin-top:6px;">
+          <div>${mcapSub}</div>
+          <div>${mcapUsdSub}</div>
+          <div>${mcapFillSub}</div>
+        </div>
         ${c.description ? `<div class="desc-box">${c.description}</div>` : `<div class="desc-box" style="color:var(--muted);">Sin descripción registrada. Usa "✎ Info / Enlaces" para agregarla.</div>`}
         <div class="links-box">${linksHtml}</div>
       `;
@@ -292,14 +309,20 @@
 
       const highlightRows = new Set(["Total assets", "Total liabilities", "Total equity", "Shares outstanding", "Revenue", "Operating Income", "Net income", "Cash from operating activities"]);
       const rowKeys = Object.keys(c.rows || {});
+      //modificado para colores en metricas
       tbody.innerHTML = rowKeys.map(rowName => {
         const vals = c.rows[rowName] || [];
         const isHl = highlightRows.has(rowName);
+        const rowStats = gradedFinancialRows.has(rowName) ? getRowStats(vals) : null;
+
         const cells = vals.map(v => {
           if (rowName === "Date") return `<td>${v}</td>`;
           if (rowName === "Insiders") return `<td>${(Number(v) * 100).toFixed(2)}%</td>`;
           if (rowName === "Institutions") return `<td>${(Number(v) * 100).toFixed(2)}%</td>`;
           const num = Number(v);
+          if (rowStats && !isNaN(num)) {
+            return `<td style="${getRedToGreenStyle(num, rowStats)}">${fmtInt(num)}</td>`;
+          }
           return `<td class="${num < 0 ? "neg" : ""}">${fmtInt(num)}</td>`;
         }).join("");
         return `<tr class="${isHl ? "row-highlight" : ""}"><td>${rowName}</td>${cells}</tr>`;
@@ -426,6 +449,53 @@
     });
 
     init();
+
+    // funciones para colores en metricas
+
+    const gradedFinancialRows = new Set(["Total assets", "Total liabilities", "Net income"]);
+
+    function getRowStats(vals) {
+      const nums = (vals || [])
+        .map(v => Number(v))
+        .filter(n => !isNaN(n) && isFinite(n))
+        .sort((a, b) => a - b);
+
+      if (!nums.length) return null;
+      const min = nums[0];
+      const max = nums[nums.length - 1];
+      const midIdx = Math.floor((nums.length - 1) * 0.5);
+      const p50 = nums.length % 2 === 1
+        ? nums[midIdx]
+        : (nums[midIdx] + nums[midIdx + 1]) / 2;
+
+      return { min, p50, max };
+    }
+
+    // Escala gradual: min -> rojo (low), p50 -> amarillo (mid), max -> verde (high)
+    function getRedToGreenStyle(val, stats) {
+      if (!stats || val === null || val === undefined || isNaN(Number(val))) return "";
+      const x = Number(val);
+      const { min, p50, max } = stats;
+      if (max === min) return "background-color: rgb(254, 240, 138); color: #0f172a;";
+
+      let c1, c2, t;
+      if (x <= p50) {
+        c1 = [239, 68, 68];    // rojo
+        c2 = [250, 204, 21];   // amarillo
+        t = p50 === min ? 0 : Math.max(0, Math.min(1, (x - min) / (p50 - min)));
+      } else {
+        c1 = [250, 204, 21];   // amarillo
+        c2 = [34, 197, 94];    // verde
+        t = max === p50 ? 1 : Math.max(0, Math.min(1, (x - p50) / (max - p50)));
+      }
+
+      const r = Math.round(c1[0] + (c2[0] - c1[0]) * t);
+      const g = Math.round(c1[1] + (c2[1] - c1[1]) * t);
+      const b = Math.round(c1[2] + (c2[2] - c1[2]) * t);
+      const textColor = (r * 0.299 + g * 0.587 + b * 0.114) > 145 ? "#0f172a" : "#ffffff";
+      return `background-color: rgb(${r}, ${g}, ${b}); color: ${textColor};`;
+    }
+
   </script>
 </body>
 </html>
