@@ -2,9 +2,9 @@
   "companies": [
     {
       "ticker": "7877.T",
-      "name": "empresa 9",
+      "name": "Eidai Kako Co.,Ltd.",
       "file": "data/companies/7877.T.json",
-      "lastUpdated": "2026-11-27"
+      "lastUpdated": "2026-12-09"
     },
     {
       "ticker": "7297.T",
@@ -16,6 +16,924 @@
       "ticker": "6730.T",
       "name": "AXELL Corporation",
       "file": "data/companies/6730.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7501.T",
+      "name": "Tiemco Ltd.",
+      "file": "data/companies/7501.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "1897.T",
+      "name": "The Kaneshita Construction Co.,Ltd.",
+      "file": "data/companies/1897.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6121.T",
+      "name": "Takisawa Machine Tool Co., Ltd.",
+      "file": "data/companies/6121.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6319.T",
+      "name": "SNT Corporation",
+      "file": "data/companies/6319.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "9755.T",
+      "name": "OYO Corporation",
+      "file": "data/companies/9755.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5816.T",
+      "name": "Onamba Co., Ltd.",
+      "file": "data/companies/5816.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "1793.T",
+      "name": "Ohmoto Gumi Co., Ltd.",
+      "file": "data/companies/1793.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5753.T",
+      "name": "Nippon Shindo Co., Ltd.",
+      "file": "data/companies/5753.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5476.T",
+      "name": "Nippon Koshuha Steel Co.,Ltd.",
+      "file": "data/companies/5476.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6356.T",
+      "name": "Nippon Gear Co., Ltd.",
+      "file": "data/companies/6356.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6930.T",
+      "name": "Nippon Antenna Co.,Ltd.",
+      "file": "data/companies/6930.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "4627.T",
+      "name": "Natoco Co., Ltd.",
+      "file": "data/companies/4627.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6715.T",
+      "name": "Nakayo, Inc.",
+      "file": "data/companies/6715.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "2773.T",
+      "name": "Mutual Corporation",
+      "file": "data/companies/2773.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "8732.T",
+      "name": "Money Partners Group Co.,Ltd.",
+      "file": "data/companies/8732.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "2408.T",
+      "name": "KG Intelligence CO., LTD.",
+      "file": "data/companies/2408.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7891.T",
+      "name": "Japan U-Pica Company,Ltd.",
+      "file": "data/companies/7891.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6916.T",
+      "name": "I-O Data Device, Inc.",
+      "file": "data/companies/6916.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "9995.T",
+      "name": "GLOSEL Co., Ltd.",
+      "file": "data/companies/9995.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7559.T",
+      "name": "Global Food Creators Co., Ltd.",
+      "file": "data/companies/7559.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6907.T",
+      "name": "GEOMATEC Co., Ltd.",
+      "file": "data/companies/6907.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "8917.T",
+      "name": "First Juken Co., Ltd.",
+      "file": "data/companies/8917.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7841.T",
+      "name": "Endo Manufacturing Co., Ltd.",
+      "file": "data/companies/7841.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6048.T",
+      "name": "DesignOne Japan, Inc.",
+      "file": "data/companies/6048.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "9852.T",
+      "name": "CB GROUP MANAGEMENT Co., Ltd.",
+      "file": "data/companies/9852.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5819.T",
+      "name": "Canare Electric Co., Ltd.",
+      "file": "data/companies/5819.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "2982.T",
+      "name": "A.D.Works Group Co.,Ltd.",
+      "file": "data/companies/2982.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6750.T",
+      "name": "Elecom Co., Ltd.",
+      "file": "data/companies/6750.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6867.T",
+      "name": "Leader Electronics Corporation",
+      "file": "data/companies/6867.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7435.T",
+      "name": "Nadex Co., Ltd.",
+      "file": "data/companies/7435.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7219.T",
+      "name": "HKS Co., Ltd.",
+      "file": "data/companies/7219.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7624.T",
+      "name": "Naito & Co., Ltd.",
+      "file": "data/companies/7624.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7122.T",
+      "name": "The Kinki Sharyo Co., Ltd.",
+      "file": "data/companies/7122.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7885.T",
+      "name": "Takano Co.,Ltd.",
+      "file": "data/companies/7885.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "4629.T",
+      "name": "Daishin Chemical Co.,Ltd.",
+      "file": "data/companies/4629.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "4360.T",
+      "name": "MANAC Chemical Partners Co.,Ltd",
+      "file": "data/companies/4360.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "1850.T",
+      "name": "Nankai Tatsumura Construction Co., Ltd.",
+      "file": "data/companies/1850.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6335.T",
+      "name": "Tokyo Kikai Seisakusho, Ltd.",
+      "file": "data/companies/6335.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "8935.T",
+      "name": "FJ Next Holdings Co., Ltd.",
+      "file": "data/companies/8935.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5078.T",
+      "name": "CEL Corporation",
+      "file": "data/companies/5078.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "2385.T",
+      "name": "Soiken Holdings Inc.",
+      "file": "data/companies/2385.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6262.T",
+      "name": "Pegasus Co., Ltd.",
+      "file": "data/companies/6262.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7615.T",
+      "name": "KYOTO KIMONO YUZEN HOLDINGS Co., Ltd.",
+      "file": "data/companies/7615.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6044.T",
+      "name": "Sanki Service Corporation",
+      "file": "data/companies/6044.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7292.T",
+      "name": "Murakami Corporation",
+      "file": "data/companies/7292.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6834.T",
+      "name": "SEIKOH GIKEN Co., Ltd.",
+      "file": "data/companies/6834.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5282.T",
+      "name": "GEOSTR Corporation",
+      "file": "data/companies/5282.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7689.T",
+      "name": "Copa Corporation Inc.",
+      "file": "data/companies/7689.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "2814.T",
+      "name": "Sato Foods Industries Co., Ltd.",
+      "file": "data/companies/2814.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "1826.T",
+      "name": "Sata Construction Co., Ltd.",
+      "file": "data/companies/1826.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6342.T",
+      "name": "Taihei Machinery Works, Limited",
+      "file": "data/companies/6342.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7940.T",
+      "name": "Wavelock Holdings Co., Ltd.",
+      "file": "data/companies/7940.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7999.T",
+      "name": "Mutoh Holdings Co., Ltd.",
+      "file": "data/companies/7999.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6155.T",
+      "name": "Takamatsu Machinery Co., Ltd.",
+      "file": "data/companies/6155.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "3529.T",
+      "name": "Atsugi Co., Ltd.",
+      "file": "data/companies/3529.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5658.T",
+      "name": "Nichia Steel Works, Ltd.",
+      "file": "data/companies/5658.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5958.T",
+      "name": "Sanyo Industries, Ltd.",
+      "file": "data/companies/5958.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6467.T",
+      "name": "Nichidai Corporation",
+      "file": "data/companies/6467.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7256.T",
+      "name": "Kasai Kogyo Co., Ltd.",
+      "file": "data/companies/7256.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5363.T",
+      "name": "TYK Corporation",
+      "file": "data/companies/5363.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7287.T",
+      "name": "Nippon Seiki Co., Ltd.",
+      "file": "data/companies/7287.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6463.T",
+      "name": "TPR Co., Ltd.",
+      "file": "data/companies/6463.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "8219.T",
+      "name": "Aoyama Trading Co., Ltd.",
+      "file": "data/companies/8219.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "4116.T",
+      "name": "Dainichiseika Color & Chemicals Mfg. Co., Ltd.",
+      "file": "data/companies/4116.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6832.T",
+      "name": "AOI Electronics Co., Ltd.",
+      "file": "data/companies/6832.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6462.T",
+      "name": "NPR-Riken Corporation",
+      "file": "data/companies/6462.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6382.T",
+      "name": "Trinity Industrial Corporation",
+      "file": "data/companies/6382.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "4224.T",
+      "name": "Lonseal Corporation",
+      "file": "data/companies/4224.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "1879.T",
+      "name": "Shinnihon Corporation",
+      "file": "data/companies/1879.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7521.T",
+      "name": "Musashi Co., Ltd.",
+      "file": "data/companies/7521.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "1758.T",
+      "name": "Taiyo Kisokogyo Co.,Ltd.",
+      "file": "data/companies/1758.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "3388.T",
+      "name": "Meiji Electric Industries Co.,Ltd.",
+      "file": "data/companies/3388.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6898.T",
+      "name": "Tomita Electric Co.,Ltd.",
+      "file": "data/companies/6898.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5956.T",
+      "name": "Toso Company, Limited",
+      "file": "data/companies/5956.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7851.T",
+      "name": "Kawase Computer Supplies Co., Ltd.",
+      "file": "data/companies/7851.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "8123.T",
+      "name": "T.Kawabe & Co., Ltd.",
+      "file": "data/companies/8123.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "9854.T",
+      "name": "Aigan Co.,Ltd.",
+      "file": "data/companies/9854.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7014.T",
+      "name": "Namura Shipbuilding Co., Ltd.",
+      "file": "data/companies/7014.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6390.T",
+      "name": "Kato Works Co.,Ltd.",
+      "file": "data/companies/6390.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6927.T",
+      "name": "Helios Techno Holding Co., Ltd.",
+      "file": "data/companies/6927.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6804.T",
+      "name": "Hosiden Corporation",
+      "file": "data/companies/6804.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6794.T",
+      "name": "Foster Electric Company, Limited",
+      "file": "data/companies/6794.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7442.T",
+      "name": "Nakayamafuku Co.,Ltd.",
+      "file": "data/companies/7442.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6142.N",
+      "name": "Fuji Seiko Limited",
+      "file": "data/companies/6142.N.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7022.T",
+      "name": "Sanoyas Holdings Corporation",
+      "file": "data/companies/7022.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "2388.T",
+      "name": "Wedge Holdings CO.,LTD.",
+      "file": "data/companies/2388.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "1783.T",
+      "name": "Fantasista Co., Ltd.",
+      "file": "data/companies/1783.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7544.T",
+      "name": "Three F Co.,Ltd.",
+      "file": "data/companies/7544.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "3321.T",
+      "name": "Mitachi Co., Ltd.",
+      "file": "data/companies/3321.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5820.T",
+      "name": "Mitsuboshi Co., Ltd.",
+      "file": "data/companies/5820.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6986.T",
+      "name": "Futaba Corporation",
+      "file": "data/companies/6986.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "8011.T",
+      "name": "Sanyo Shokai Ltd.",
+      "file": "data/companies/8011.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "4231.T",
+      "name": "Tigers Polymer Corporation",
+      "file": "data/companies/4231.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7235.T",
+      "name": "Tokyo Radiator Mfg.Co.,Ltd.",
+      "file": "data/companies/7235.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "2714.T",
+      "name": "Pla Matels Corporation",
+      "file": "data/companies/2714.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "8881.T",
+      "name": "NISSHIN GROUP HOLDINGS Company, Limited",
+      "file": "data/companies/8881.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5408.T",
+      "name": "Nakayama Steel Works, Ltd.",
+      "file": "data/companies/5408.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "2767.T",
+      "name": "Tsuburaya Fields Holdings Inc.",
+      "file": "data/companies/2767.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7021.T",
+      "name": "Nitchitsu Co., Ltd.",
+      "file": "data/companies/7021.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "4987.T",
+      "name": "Teraoka Seisakusho Co., Ltd.",
+      "file": "data/companies/4987.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "9610.T",
+      "name": "Wilson Learning Worldwide Inc.",
+      "file": "data/companies/9610.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7937.T",
+      "name": "Tsutsumi Jewelry Co.,Ltd.",
+      "file": "data/companies/7937.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "4976.T",
+      "name": "Toyo Drilube Co., Ltd.",
+      "file": "data/companies/4976.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "9193.T",
+      "name": "Tokyo Kisen Co.,Ltd.",
+      "file": "data/companies/9193.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "2329.T",
+      "name": "Tohokushinsha Film Corporation",
+      "file": "data/companies/2329.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6466.T",
+      "name": "TVE Co., Ltd.",
+      "file": "data/companies/6466.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5918.T",
+      "name": "The Takigami Steel Construction Co., Ltd.",
+      "file": "data/companies/5918.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6637.T",
+      "name": "Terasaki Electric Co.,Ltd.",
+      "file": "data/companies/6637.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "1905.T",
+      "name": "Tenox Corporation",
+      "file": "data/companies/1905.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "8249.T",
+      "name": "TECHNO ASSOCIE Co., Ltd.",
+      "file": "data/companies/8249.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "4234.T",
+      "name": "Sun A.Kaken Company,Limited",
+      "file": "data/companies/4234.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7902.T",
+      "name": "Sonocom Co.,Ltd.",
+      "file": "data/companies/7902.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "8152.T",
+      "name": "SOMAR Corporation",
+      "file": "data/companies/8152.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "9867.T",
+      "name": "Solekia Limited",
+      "file": "data/companies/9867.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7758.T",
+      "name": "Sekonic Holdings Corporation",
+      "file": "data/companies/7758.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6303.T",
+      "name": "Sasakura Engineering Co., Ltd.",
+      "file": "data/companies/6303.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "8138.T",
+      "name": "Sankyo Kasei Corporation",
+      "file": "data/companies/8138.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7922.T",
+      "name": "Sanko Sangyo Co.,Ltd.",
+      "file": "data/companies/7922.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6964.T",
+      "name": "Sanko Co., Ltd.",
+      "file": "data/companies/6964.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7769.T",
+      "name": "Rhythm Co.,Ltd.",
+      "file": "data/companies/7769.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "2917.T",
+      "name": "Ohmoriya Co.,Ltd.",
+      "file": "data/companies/2917.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7628.T",
+      "name": "Ohashi Technica Inc.",
+      "file": "data/companies/7628.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6943.T",
+      "name": "NKK Switches Co., Ltd.",
+      "file": "data/companies/6943.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "3440.T",
+      "name": "NISSO GROUP Co.,Ltd.",
+      "file": "data/companies/3440.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "2055.T",
+      "name": "Nichiwa Sangyo Co., Ltd.",
+      "file": "data/companies/2055.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7887.T",
+      "name": "Nankai Plywood Co.,Ltd.",
+      "file": "data/companies/7887.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6496.T",
+      "name": "Nakakita Seisakusho Co., Ltd.",
+      "file": "data/companies/6496.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "8013.T",
+      "name": "Naigai Co.,Ltd.",
+      "file": "data/companies/8013.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "4365.T",
+      "name": "Matsumoto Yushi-Seiyaku Co., Ltd.",
+      "file": "data/companies/4365.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "8046.T",
+      "name": "Marufuji Sheet Piling Co.,Ltd.",
+      "file": "data/companies/8046.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7565.T",
+      "name": "Mansei Corporation",
+      "file": "data/companies/7565.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "8995.T",
+      "name": "Makoto Construction Co,Ltd",
+      "file": "data/companies/8995.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5971.T",
+      "name": "Kyowakogyosyo Co.,Ltd.",
+      "file": "data/companies/5971.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7908.T",
+      "name": "Kimoto Co., Ltd.",
+      "file": "data/companies/7908.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6346.T",
+      "name": "Kikukawa Enterprise, Inc.",
+      "file": "data/companies/6346.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7703.T",
+      "name": "Kawasumi Laboratories, Incorporated",
+      "file": "data/companies/7703.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5921.T",
+      "name": "Kawagishi Bridge Works Co., Ltd.",
+      "file": "data/companies/5921.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6416.T",
+      "name": "Katsuragawa Electric Co., Ltd.",
+      "file": "data/companies/6416.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "2221.T",
+      "name": "Iwatsuka Confectionery Co., Ltd.",
+      "file": "data/companies/2221.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6704.T",
+      "name": "Iwatsu Electric Co., Ltd.",
+      "file": "data/companies/6704.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5983.T",
+      "name": "Iwabuchi Corporation",
+      "file": "data/companies/5983.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "4624.T",
+      "name": "Isamu Paint Co., Ltd.",
+      "file": "data/companies/4624.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5446.T",
+      "name": "HOKUETSU METAL Co., Ltd.",
+      "file": "data/companies/5446.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "6249.T",
+      "name": "Gamecard Holdings, Inc.",
+      "file": "data/companies/6249.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "7871.T",
+      "name": "Fukuvi Chemical Industry Co.,Ltd.",
+      "file": "data/companies/7871.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "3600.T",
+      "name": "FUJIX Ltd.",
+      "file": "data/companies/3600.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "3396.T",
+      "name": "Felissimo Corporation",
+      "file": "data/companies/3396.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "8144.T",
+      "name": "Denkyo Group Holdings Co.,Ltd.",
+      "file": "data/companies/8144.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5951.T",
+      "name": "Dainichi Co., Ltd.",
+      "file": "data/companies/5951.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "5900.T",
+      "name": "Daiken Co.,Ltd.",
+      "file": "data/companies/5900.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "4705.T",
+      "name": "CLIP Corporation",
+      "file": "data/companies/4705.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "9476.T",
+      "name": "Chuokeizai-Sha Holdings, Inc.",
+      "file": "data/companies/9476.T.json",
+      "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "9885.T",
+      "name": "Charle Co.,Ltd.",
+      "file": "data/companies/9885.T.json",
       "lastUpdated": "2026-12-09"
     }
   ]
