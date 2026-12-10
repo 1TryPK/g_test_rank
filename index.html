@@ -104,6 +104,10 @@
           <input type="text" id="f-wixCurrency" placeholder="Ej. JPY" />
         </div>
         <div class="filter-item">
+          <label for="f-wixNOTCurrency">NOT Currency</label>
+          <input type="text" id="f-wixNOTCurrency" placeholder="Ej. JPY" />
+        </div>
+        <div class="filter-item">
           <label for="f-max-pncav">P/NCAV máx.</label>
           <input type="number" id="f-max-pncav" step="any" placeholder="Ej. 1.0" />
         </div>
@@ -328,6 +332,7 @@
       const minFscoreLtm = parseFloat(document.getElementById("f-min-fscore-ltm").value);
       const minMcap = parseFloat(document.getElementById("f-min-mcap").value);
       const wixCurrency = (document.getElementById("f-wixCurrency").value || "").trim().toLowerCase();
+      const wixNOTCurrency = (document.getElementById("f-wixNOTCurrency").value || "").trim().toLowerCase();
 
       const filtered = rowsData.filter(r => {
         if (q) {
@@ -338,6 +343,10 @@
         if (wixCurrency) {
           const matchCurrency = String(r.currency || "").toLowerCase().includes(wixCurrency);
           if (!matchCurrency) return false;
+        }
+        if (wixNOTCurrency) {
+          const matchCurrency = String(r.currency || "").toLowerCase().includes(wixNOTCurrency);
+          if (matchCurrency) return false;
         }
         if (!isNaN(maxPncav)) {
           if (r.p_ncav === null || r.p_ncav === undefined || Number(r.p_ncav) > maxPncav) return false;
@@ -470,12 +479,12 @@
     }
 
     // Filtros
-    ["f-search", "f-wixCurrency", "f-max-pncav", "f-max-ptbv", "f-min-fscore-fy", "f-min-fscore-ltm", "f-min-mcap"].forEach(id => {
+    ["f-search", "f-wixCurrency", "f-wixNOTCurrency", "f-max-pncav", "f-max-ptbv", "f-min-fscore-fy", "f-min-fscore-ltm", "f-min-mcap"].forEach(id => {
       document.getElementById(id).addEventListener("input", renderTable);
     });
 
     document.getElementById("btn-reset-filters").addEventListener("click", () => {
-      ["f-search", "f-wixCurrency", "f-max-pncav", "f-max-ptbv", "f-min-fscore-fy", "f-min-fscore-ltm", "f-min-mcap"].forEach(id => {
+      ["f-search", "f-wixCurrency", "f-wixNOTCurrency", "f-max-pncav", "f-max-ptbv", "f-min-fscore-fy", "f-min-fscore-ltm", "f-min-mcap"].forEach(id => {
         document.getElementById(id).value = "";
       });
       renderTable();
