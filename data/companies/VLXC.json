@@ -1,0 +1,379 @@
+{
+  "ticker": "VLXC",
+  "name": "Veltex Corporation",
+  "currency": "USD",
+  "unitMultiplier": 1000000,
+  "price": null,
+  "priceDate": null,
+  "website": "",
+  "description": "Veltex Corporation focuses on the development and acquisition of companies that have modalities in the areas of health, wellness, and addiction recovery. Its target markets include rehab and treatment centers. The company was founded in 1987 and is headquartered in Chicago, Illinois.",
+  "publicSince": "",
+  "incorporated": "1987",
+  "companyId": "4913716",
+  "fillCurr": "USD",
+  "posTotal": "",
+  "posMarket": "",
+  "lastUpdated": "2026-12-10",
+  "periods": [
+    "LTM",
+    "FY2006",
+    "FY2005",
+    "FY2004",
+    "FY2003",
+    "FY2002",
+    "FY2001",
+    "FY2000"
+  ],
+  "rows": {
+    "Date": [
+      "31/12/2006",
+      "31/12/2006",
+      "31/12/2005",
+      "31/12/2004",
+      0,
+      "31/12/2002",
+      "31/12/2001",
+      0
+    ],
+    "Cash & ST Investments": [
+      1.01,
+      1.01,
+      0.82,
+      0.59,
+      0,
+      2.06,
+      1.51,
+      0
+    ],
+    "Current assets": [
+      34.64,
+      34.64,
+      23.81,
+      13.99,
+      0,
+      6.4,
+      3.29,
+      0
+    ],
+    "Receivables": [
+      12.89,
+      12.89,
+      9.64,
+      10.45,
+      0,
+      2.74,
+      0.89,
+      0
+    ],
+    "Inventory": [
+      18.9,
+      18.9,
+      12.49,
+      2.71,
+      0,
+      1.56,
+      0.88,
+      0
+    ],
+    "Intangibles": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "Goodwill": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "Total assets (Without Intangibles)": [
+      53.47,
+      53.47,
+      45.74,
+      38.67,
+      0,
+      15.3,
+      11.11,
+      0
+    ],
+    "Total assets": [
+      53.47,
+      53.47,
+      45.74,
+      38.67,
+      0,
+      15.3,
+      11.11,
+      0
+    ],
+    "Current Liabilities": [
+      1.79,
+      1.79,
+      1.28,
+      1.72,
+      0,
+      0.47,
+      0.24,
+      0
+    ],
+    "Long-Term Debt": [
+      1.6,
+      1.6,
+      1.23,
+      0,
+      0,
+      3.54,
+      2.59,
+      0
+    ],
+    "Total liabilities": [
+      3.39,
+      3.39,
+      2.52,
+      8.71,
+      0,
+      4.01,
+      2.83,
+      0
+    ],
+    "Retained earnings": [
+      38.22,
+      38.22,
+      32.67,
+      0,
+      0,
+      6.04,
+      3.64,
+      0
+    ],
+    "Total equity": [
+      50.08,
+      50.08,
+      43.23,
+      29.97,
+      0,
+      11.29,
+      8.28,
+      0
+    ],
+    "Total debt": [
+      1.6,
+      1.6,
+      1.23,
+      0,
+      0,
+      3.61,
+      2.59,
+      0
+    ],
+    "Shares outstanding": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      463963,
+      0,
+      0
+    ],
+    "Issuance of stock": [
+      1.31,
+      1.31,
+      0,
+      0,
+      0,
+      0.4,
+      0,
+      0
+    ],
+    "Retirement of stock": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "Total cash dividend paid": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "Cash from operating activities": [
+      -1.1,
+      -1.1,
+      0,
+      0,
+      0,
+      1,
+      2.28,
+      0
+    ],
+    "Capital expenditures": [
+      -0.38,
+      -0.38,
+      0,
+      0,
+      0,
+      -1.89,
+      -1.35,
+      0
+    ],
+    "Revenue": [
+      70.13,
+      70.13,
+      68.78,
+      41.82,
+      0,
+      13.9,
+      8.74,
+      0
+    ],
+    "Gross Profit": [
+      18.82,
+      18.82,
+      24.33,
+      8.88,
+      0,
+      3.99,
+      3.22,
+      0
+    ],
+    "Operating Income": [
+      5.55,
+      5.55,
+      13.22,
+      0,
+      0,
+      2.47,
+      1.88,
+      0
+    ],
+    "Net income": [
+      5.55,
+      5.55,
+      13.22,
+      0,
+      0,
+      1.65,
+      1.31,
+      0
+    ],
+    "Total Pref Equity": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "Total Minority Interest": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "Long Term Investments": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "LTM dividend": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "Dividend Yield": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "Insiders": [
+      0.48,
+      0.48,
+      0.48,
+      0.48,
+      0.48,
+      0.48,
+      0.48,
+      0.48
+    ],
+    "Institutions": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "Securities": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "Bonds": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "Real Estate for Investment": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}
