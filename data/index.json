@@ -935,6 +935,2070 @@
       "name": "Charle Co.,Ltd.",
       "file": "data/companies/9885.T.json",
       "lastUpdated": "2026-12-09"
+    },
+    {
+      "ticker": "MMM",
+      "name": "3M Company",
+      "file": "data/companies/MMM.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1841.HK",
+      "name": "A.Plus Group Holdings Limited",
+      "file": "data/companies/1841.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ACWN.F",
+      "name": "A.S. Création Tapeten AG",
+      "file": "data/companies/ACWN.F.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ACAN.PA",
+      "name": "Acanthe Développement",
+      "file": "data/companies/ACAN.PA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "DRX.TO",
+      "name": "ADF Group Inc.",
+      "file": "data/companies/DRX.TO.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ADVN.SW",
+      "name": "Adval Tech Holding AG",
+      "file": "data/companies/ADVN.SW.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ADES",
+      "name": "Advanced Emissions Solutions, Inc.",
+      "file": "data/companies/ADES.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "BLZ.SI",
+      "name": "Advanced Holdings Ltd.",
+      "file": "data/companies/BLZ.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "43Q.SI",
+      "name": "Advancer Global Limited",
+      "file": "data/companies/43Q.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ASIX",
+      "name": "AdvanSix Inc.",
+      "file": "data/companies/ASIX.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "AWI.V",
+      "name": "Advent-AWI Holdings Inc.",
+      "file": "data/companies/AWI.V.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "AIFU",
+      "name": "AIFU Inc.",
+      "file": "data/companies/AIFU.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "AIM.TO",
+      "name": "Aimia Inc.",
+      "file": "data/companies/AIM.TO.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "AKW.PA",
+      "name": "Akwel SA",
+      "file": "data/companies/AKW.PA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Limited",
+      "file": "data/companies/BABA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ALJJ",
+      "name": "ALJ Regional Holdings, Inc.",
+      "file": "data/companies/ALJJ.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0684.HK",
+      "name": "Allan International Holdings Limited",
+      "file": "data/companies/0684.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ACMC",
+      "name": "American Church Mortgage Company",
+      "file": "data/companies/ACMC.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CRMT",
+      "name": "America's Car-Mart, Inc.",
+      "file": "data/companies/CRMT.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "AMC.WA",
+      "name": "Amica S.A.",
+      "file": "data/companies/AMC.WA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8545.HK",
+      "name": "Amuse Group Holding Limited",
+      "file": "data/companies/8545.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ANX.L",
+      "name": "Anexo Group Limited",
+      "file": "data/companies/ANX.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "5AU.SI",
+      "name": "AP Oil International Limited",
+      "file": "data/companies/5AU.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1104.HK",
+      "name": "APAC Resources Limited",
+      "file": "data/companies/1104.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ASCU.TO",
+      "name": "Arizona Sonoran Copper Company Inc.",
+      "file": "data/companies/ASCU.TO.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SFG1T.TL",
+      "name": "AS Silvano Fashion Group",
+      "file": "data/companies/SFG1T.TL.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "A55.SI",
+      "name": "Asia Enterprises Holding Limited",
+      "file": "data/companies/A55.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "APWC",
+      "name": "Asia Pacific Wire & Cable Corporation Limited",
+      "file": "data/companies/APWC.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "BTJ.SI",
+      "name": "A-Sonic Aerospace Limited",
+      "file": "data/companies/BTJ.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "575.SI",
+      "name": "ASTI Holdings Limited",
+      "file": "data/companies/575.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "AUD",
+      "name": "Audacy, Inc.",
+      "file": "data/companies/AUD.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8460.HK",
+      "name": "Basetrophy Group Holdings Limited",
+      "file": "data/companies/8460.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "BEGR.ST",
+      "name": "BE Group AB (publ)",
+      "file": "data/companies/BEGR.ST.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1850.HK",
+      "name": "Beautiful Life Group Holdings Limited",
+      "file": "data/companies/1850.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "BRK-B",
+      "name": "Berkshire Hathaway Inc.",
+      "file": "data/companies/BRK-B.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "BDT.DE",
+      "name": "Bertrandt Aktiengesellschaft",
+      "file": "data/companies/BDT.DE.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "BDT.AX",
+      "name": "BirdDog Technology Limited",
+      "file": "data/companies/BDT.AX.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "BNC",
+      "name": "BNB Standard Corporation",
+      "file": "data/companies/BNC.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8140.HK",
+      "name": "BOSA Technology Holdings Limited",
+      "file": "data/companies/8140.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "BSHI",
+      "name": "Boss Holdings, Inc.",
+      "file": "data/companies/BSHI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "BOW.WA",
+      "name": "Bowim S.A.",
+      "file": "data/companies/BOW.WA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "BAR.L",
+      "name": "Brand Architekts Group Limited",
+      "file": "data/companies/BAR.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "BRID",
+      "name": "Bridgford Foods Corporation",
+      "file": "data/companies/BRID.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "AWC.SI",
+      "name": "Brook Crompton Holdings Ltd.",
+      "file": "data/companies/AWC.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CLF.MI",
+      "name": "Caleffi S.p.A.",
+      "file": "data/companies/CLF.MI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CNNE",
+      "name": "Cannae Holdings, Inc.",
+      "file": "data/companies/CNNE.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "AWV.SI",
+      "name": "Captii Limited",
+      "file": "data/companies/AWV.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CARD.L",
+      "name": "Card Factory plc",
+      "file": "data/companies/CARD.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CAV.L",
+      "name": "Cavendish Securities plc",
+      "file": "data/companies/CAV.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CBAI",
+      "name": "CBA Florida, Inc.",
+      "file": "data/companies/CBAI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CCUR",
+      "name": "CCUR Holdings, Inc.",
+      "file": "data/companies/CCUR.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CLT.AX",
+      "name": "Cellnet Group Limited",
+      "file": "data/companies/CLT.AX.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CTHRQ",
+      "name": "Charles & Colvard, Ltd.",
+      "file": "data/companies/CTHRQ.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CTNT",
+      "name": "Cheetah Net Supply Chain Service Inc.",
+      "file": "data/companies/CTNT.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CVR",
+      "name": "Chicago Rivet & Machine Co.",
+      "file": "data/companies/CVR.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0380.HK",
+      "name": "China Pipe Group Limited",
+      "file": "data/companies/0380.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1123.HK",
+      "name": "China-Hongkong Photo Products Holdings Limited",
+      "file": "data/companies/1123.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "3728.HK",
+      "name": "Ching Lee Holdings Limited",
+      "file": "data/companies/3728.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0116.HK",
+      "name": "Chow Sang Sang Holdings International Limited",
+      "file": "data/companies/0116.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1420.HK",
+      "name": "Chuan Holdings Limited",
+      "file": "data/companies/1420.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8051.HK",
+      "name": "CircuTech International Holdings Limited",
+      "file": "data/companies/8051.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CSS.AX",
+      "name": "Clean Seas Seafood Limited",
+      "file": "data/companies/CSS.AX.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CLRO",
+      "name": "ClearOne, Inc.",
+      "file": "data/companies/CLRO.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CLW",
+      "name": "Clearwater Paper Corporation",
+      "file": "data/companies/CLW.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CLI.L",
+      "name": "CLS Holdings plc",
+      "file": "data/companies/CLI.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CODX",
+      "name": "Co-Diagnostics, Inc.",
+      "file": "data/companies/CODX.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ALCOF.PA",
+      "name": "Cofidur S.A.",
+      "file": "data/companies/ALCOF.PA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ALCOG.PA",
+      "name": "Cogra 48 Société Anonyme",
+      "file": "data/companies/ALCOG.PA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0320.HK",
+      "name": "Computime Group Limited",
+      "file": "data/companies/0320.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ARA.MX",
+      "name": "Consorcio ARA, S. A. B. de C. V.",
+      "file": "data/companies/ARA.MX.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8040.HK",
+      "name": "Coolpoint Innonism Holding Limited",
+      "file": "data/companies/8040.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CORE-A.ST",
+      "name": "Corem Property Group AB (publ)",
+      "file": "data/companies/CORE-A.ST.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0118.HK",
+      "name": "Cosmos Machinery Enterprises Limited",
+      "file": "data/companies/0118.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "B9S.SI",
+      "name": "CosmoSteel Holdings Limited",
+      "file": "data/companies/B9S.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CTX.TO",
+      "name": "Crescita Therapeutics Inc.",
+      "file": "data/companies/CTX.TO.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CRST.L",
+      "name": "Crest Nicholson Holdings plc",
+      "file": "data/companies/CRST.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CSP.MI",
+      "name": "CSP International Fashion Group S.p.A.",
+      "file": "data/companies/CSP.MI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "DALN",
+      "name": "DallasNews Corporation",
+      "file": "data/companies/DALN.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "DAR.DE",
+      "name": "DATRON AG",
+      "file": "data/companies/DAR.DE.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0889.HK",
+      "name": "Datronix Holdings Limited",
+      "file": "data/companies/0889.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "UUU",
+      "name": "DeFiCapital Markets, Inc.",
+      "file": "data/companies/UUU.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ALDEL.PA",
+      "name": "Delfingen Société Anonyme",
+      "file": "data/companies/ALDEL.PA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1545.HK",
+      "name": "Design Capital Limited",
+      "file": "data/companies/1545.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "DGA.WA",
+      "name": "DGA Spólka Akcyjna",
+      "file": "data/companies/DGA.WA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0113.HK",
+      "name": "Dickson Concepts (International) Limited",
+      "file": "data/companies/0113.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "DHC",
+      "name": "Diversified Healthcare Trust",
+      "file": "data/companies/DHC.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8210.HK",
+      "name": "DLC Asia Limited",
+      "file": "data/companies/8210.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "LPG",
+      "name": "Dorian LPG Ltd.",
+      "file": "data/companies/LPG.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "6829.HK",
+      "name": "Dragon Rise Group Holdings Limited",
+      "file": "data/companies/6829.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "DRD",
+      "name": "DRDGOLD Limited",
+      "file": "data/companies/DRD.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0599.HK",
+      "name": "E. Bon Holdings Limited",
+      "file": "data/companies/0599.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8169.HK",
+      "name": "Eco-Tek Holdings Limited",
+      "file": "data/companies/8169.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ELST",
+      "name": "Electronic Systems Technology, Inc.",
+      "file": "data/companies/ELST.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8635.HK",
+      "name": "Elephant Holdings Group Limited",
+      "file": "data/companies/8635.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "EHSI",
+      "name": "Elite Health Systems Inc.",
+      "file": "data/companies/EHSI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1388.HK",
+      "name": "Embry Holdings Limited",
+      "file": "data/companies/1388.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "MSN",
+      "name": "Emerson Radio Corp.",
+      "file": "data/companies/MSN.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0717.HK",
+      "name": "Emperor Capital Group Limited",
+      "file": "data/companies/0717.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0296.HK",
+      "name": "Emperor Entertainment Hotel Limited",
+      "file": "data/companies/0296.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0887.HK",
+      "name": "Emperor Watch & Jewellery Limited",
+      "file": "data/companies/0887.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ALDUB.PA",
+      "name": "Encres Dubuit",
+      "file": "data/companies/ALDUB.PA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CDLR",
+      "name": "Eneti Inc.",
+      "file": "data/companies/CDLR.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ENW.L",
+      "name": "Enwell Energy plc",
+      "file": "data/companies/ENW.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ENZN",
+      "name": "Enzon Pharmaceuticals, Inc.",
+      "file": "data/companies/ENZN.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ERMS",
+      "name": "eRoomSystem Technologies, Inc.",
+      "file": "data/companies/ERMS.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "EXE.PA",
+      "name": "EXEL Industries SA",
+      "file": "data/companies/EXE.PA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8347.HK",
+      "name": "F8 Enterprises (Holdings) Group Limited",
+      "file": "data/companies/8347.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "BDU.SI",
+      "name": "Federal International (2000) Ltd",
+      "file": "data/companies/BDU.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "FXPO.L",
+      "name": "Ferrexpo plc",
+      "file": "data/companies/FXPO.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "FNM.ST",
+      "name": "Ferronordic AB (publ)",
+      "file": "data/companies/FNM.ST.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "FONR",
+      "name": "FONAR Corporation",
+      "file": "data/companies/FONR.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "MHC.L",
+      "name": "Fortis Frontier PLC",
+      "file": "data/companies/MHC.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "FOSL",
+      "name": "Fossil Group, Inc.",
+      "file": "data/companies/FOSL.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0420.HK",
+      "name": "Fountain Set (Holdings) Limited",
+      "file": "data/companies/0420.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0465.HK",
+      "name": "Futong Technology Development Holdings Limited",
+      "file": "data/companies/0465.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "GNK",
+      "name": "Genco Shipping & Trading Limited",
+      "file": "data/companies/GNK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "VIN.WA",
+      "name": "Gielda Praw Majatkowych Vindexus Spolka Akcyjna",
+      "file": "data/companies/VIN.WA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "GIGM",
+      "name": "GigaMedia Limited",
+      "file": "data/companies/GIGM.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "QS9.SI",
+      "name": "Global Invacom Group Limited",
+      "file": "data/companies/QS9.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "2863.HK",
+      "name": "Golden Faith Group Holdings Limited",
+      "file": "data/companies/2863.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "GDL.TO",
+      "name": "Goodfellow Inc.",
+      "file": "data/companies/GDL.TO.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "GRVO.PA",
+      "name": "Graines Voltz S.A.",
+      "file": "data/companies/GRVO.PA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8372.HK",
+      "name": "Grand Brilliance Group Holdings Limited",
+      "file": "data/companies/8372.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1315.HK",
+      "name": "Green Economy Development Limited",
+      "file": "data/companies/1315.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1870.HK",
+      "name": "Green Power Group Limited",
+      "file": "data/companies/1870.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "GRF.DE",
+      "name": "Greiffenberger AG",
+      "file": "data/companies/GRF.DE.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "GBT.PA",
+      "name": "Guerbet SA",
+      "file": "data/companies/GBT.PA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1894.HK",
+      "name": "Hang Yick Holdings Company Limited",
+      "file": "data/companies/1894.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "HNFSA",
+      "name": "Hanover Foods Corporation",
+      "file": "data/companies/HNFSA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "HRBR",
+      "name": "Harbor Diversified, Inc.",
+      "file": "data/companies/HRBR.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "HEAD.L",
+      "name": "Headlam Group plc",
+      "file": "data/companies/HEAD.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "40B.SI",
+      "name": "HealthBank Holdings Limited",
+      "file": "data/companies/40B.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1891.HK",
+      "name": "Heng Hup Holdings Limited",
+      "file": "data/companies/1891.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "3389.HK",
+      "name": "Hengdeli Holdings Limited",
+      "file": "data/companies/3389.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "HNNA",
+      "name": "Hennessy Advisors, Inc.",
+      "file": "data/companies/HNNA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ALHF.PA",
+      "name": "HF Company SA",
+      "file": "data/companies/ALHF.PA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "AVX.SI",
+      "name": "HL Global Enterprises Limited",
+      "file": "data/companies/AVX.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8416.HK",
+      "name": "HM International Holdings Limited",
+      "file": "data/companies/8416.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "J2T.SI",
+      "name": "Hock Lian Seng Holdings Limited",
+      "file": "data/companies/J2T.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1955.HK",
+      "name": "Hong Kong Johnson Holdings Co., Ltd.",
+      "file": "data/companies/1955.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "HOFT",
+      "name": "Hooker Furnishings Corporation",
+      "file": "data/companies/HOFT.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0733.HK",
+      "name": "Hopefluent Group Holdings Limited",
+      "file": "data/companies/0733.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1742.HK",
+      "name": "HPC Holdings Limited",
+      "file": "data/companies/1742.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "504.SI",
+      "name": "HS Optimus Holdings Limited",
+      "file": "data/companies/504.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "HURC",
+      "name": "Hurco Companies, Inc.",
+      "file": "data/companies/HURC.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8512.HK",
+      "name": "Hyfusin Group Holdings Limited",
+      "file": "data/companies/8512.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "IBU.DE",
+      "name": "IBU-tec advanced materials AG",
+      "file": "data/companies/IBU.DE.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1460.HK",
+      "name": "ICO Group Limited",
+      "file": "data/companies/1460.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "IGR.L",
+      "name": "IG Design Group plc",
+      "file": "data/companies/IGR.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8136.HK",
+      "name": "IMS Group Holdings Limited",
+      "file": "data/companies/8136.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1500.HK",
+      "name": "In Construction Holdings Limited",
+      "file": "data/companies/1500.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8373.HK",
+      "name": "Indigo Star Holdings Limited",
+      "file": "data/companies/8373.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0929.HK",
+      "name": "IPE Group Limited",
+      "file": "data/companies/0929.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SMJ.L",
+      "name": "J. Smart & Co. (Contractors) PLC",
+      "file": "data/companies/SMJ.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "JCTC",
+      "name": "Jewett-Cameron Trading Company Ltd.",
+      "file": "data/companies/JCTC.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "JLMC",
+      "name": "JLM Couture, Inc.",
+      "file": "data/companies/JLMC.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "9689.HK",
+      "name": "JTF International Holdings Limited",
+      "file": "data/companies/9689.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "NHD.SI",
+      "name": "Jubilee Industries Holdings Ltd.",
+      "file": "data/companies/NHD.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1459.HK",
+      "name": "Jujiang Construction Group Co., Ltd.",
+      "file": "data/companies/1459.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0822.HK",
+      "name": "Ka Shui International Holdings Limited",
+      "file": "data/companies/0822.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1059.HK",
+      "name": "Kantone Holdings Limited",
+      "file": "data/companies/1059.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "K29.SI",
+      "name": "Karin Technology Holdings Limited",
+      "file": "data/companies/K29.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "KDM.WA",
+      "name": "KDM Shipping Public Limited",
+      "file": "data/companies/KDM.WA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0184.HK",
+      "name": "Keck Seng Investments (Hong Kong) Limited",
+      "file": "data/companies/0184.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "KTCC",
+      "name": "Key Tronic Corporation",
+      "file": "data/companies/KTCC.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "KFAST-B.ST",
+      "name": "K-Fast Holding AB (publ)",
+      "file": "data/companies/KFAST-B.ST.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "3816.HK",
+      "name": "KFM Kingdom Holdings Limited",
+      "file": "data/companies/3816.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1722.HK",
+      "name": "Kin Pang Holdings Limited",
+      "file": "data/companies/1722.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8065.HK",
+      "name": "KML Technology Group Limited",
+      "file": "data/companies/8065.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "KOM.WA",
+      "name": "Komputronik S.A.",
+      "file": "data/companies/KOM.WA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "5OC.SI",
+      "name": "Koyo International Limited",
+      "file": "data/companies/5OC.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "KCH.WA",
+      "name": "Krakchemia S.A.",
+      "file": "data/companies/KCH.WA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "2132.HK",
+      "name": "Landrich Holding Limited",
+      "file": "data/companies/2132.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0637.HK",
+      "name": "Lee Kee Holdings Limited",
+      "file": "data/companies/0637.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "LEN.WA",
+      "name": "Lena Lighting S.A.",
+      "file": "data/companies/LEN.WA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "LGIH",
+      "name": "LGI Homes, Inc.",
+      "file": "data/companies/LGIH.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "LGD.TO",
+      "name": "Liberty Gold Corp.",
+      "file": "data/companies/LGD.TO.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "BAZ.SI",
+      "name": "Lion Asiapac Limited",
+      "file": "data/companies/BAZ.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1127.HK",
+      "name": "Lion Rock Group Limited",
+      "file": "data/companies/1127.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "LITS",
+      "name": "Lite Strategy, Inc.",
+      "file": "data/companies/LITS.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1162.HK",
+      "name": "Lumina Group Limited",
+      "file": "data/companies/1162.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "MFD.WA",
+      "name": "M Food S.A.",
+      "file": "data/companies/MFD.WA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8152.HK",
+      "name": "M&L Holdings Group Limited",
+      "file": "data/companies/8152.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1408.HK",
+      "name": "Macau E&M Holding Limited",
+      "file": "data/companies/1408.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ALPOM.PA",
+      "name": "Maison Pommery & Associés",
+      "file": "data/companies/ALPOM.PA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "2193.HK",
+      "name": "Man King Holdings Limited",
+      "file": "data/companies/2193.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "MN",
+      "name": "Manning & Napier, Inc.",
+      "file": "data/companies/MN.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "MKTW",
+      "name": "MarketWise, Inc.",
+      "file": "data/companies/MKTW.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "MXC.WA",
+      "name": "Maxcom S.A.",
+      "file": "data/companies/MXC.WA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1957.HK",
+      "name": "MBV International Limited",
+      "file": "data/companies/1957.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0685.HK",
+      "name": "Media Chinese International Limited",
+      "file": "data/companies/0685.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "MERC",
+      "name": "Mercer International Inc.",
+      "file": "data/companies/MERC.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "MHI.AX",
+      "name": "Merchant House International Limited",
+      "file": "data/companies/MHI.AX.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "MCY",
+      "name": "Mercury General Corporation",
+      "file": "data/companies/MCY.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8621.HK",
+      "name": "Metropolis Capital Holdings Limited",
+      "file": "data/companies/8621.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "METSB.HE",
+      "name": "Metsä Board Oyj",
+      "file": "data/companies/METSB.HE.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ALMGI.PA",
+      "name": "MG International S.A.",
+      "file": "data/companies/ALMGI.PA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "MWY.AX",
+      "name": "Midway Limited",
+      "file": "data/companies/MWY.AX.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "MMM.V",
+      "name": "Minco Capital Corp.",
+      "file": "data/companies/MMM.V.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "MSV.TO",
+      "name": "Minco Silver Corporation",
+      "file": "data/companies/MSV.TO.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "3828.HK",
+      "name": "Ming Fai International Holdings Limited",
+      "file": "data/companies/3828.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0947.HK",
+      "name": "MOBI Development Co., Ltd.",
+      "file": "data/companies/0947.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1723.HK",
+      "name": "Moon Inc.",
+      "file": "data/companies/1723.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "G0I.SI",
+      "name": "Nam Lee Pressed Metal Industries Limited",
+      "file": "data/companies/G0I.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "NNDM",
+      "name": "Nano Dimension Ltd.",
+      "file": "data/companies/NNDM.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "NN6.DE",
+      "name": "NanoRepro AG",
+      "file": "data/companies/NN6.DE.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "NAII",
+      "name": "Natural Alternatives International, Inc.",
+      "file": "data/companies/NAII.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "NATR",
+      "name": "Nature's Sunshine Products, Inc.",
+      "file": "data/companies/NATR.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "NMM",
+      "name": "Navios Maritime Partners L.P.",
+      "file": "data/companies/NMM.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "NTGR",
+      "name": "NETGEAR, Inc.",
+      "file": "data/companies/NTGR.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "NTWK",
+      "name": "NetSol Technologies, Inc.",
+      "file": "data/companies/NTWK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "NTIP",
+      "name": "Network-1 Technologies, Inc.",
+      "file": "data/companies/NTIP.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0234.HK",
+      "name": "New Century Group Hong Kong Limited",
+      "file": "data/companies/0234.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "NXDT",
+      "name": "NexPoint Diversified Real Estate Trust",
+      "file": "data/companies/NXDT.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "N32.SI",
+      "name": "Nippecraft Limited",
+      "file": "data/companies/N32.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "543.SI",
+      "name": "Noel Gifts International Ltd",
+      "file": "data/companies/543.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "NORTHM.CO",
+      "name": "North Media A/S",
+      "file": "data/companies/NORTHM.CO.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "NAR.L",
+      "name": "Northamber plc",
+      "file": "data/companies/NAR.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "NTT.WA",
+      "name": "NTT System S.A.",
+      "file": "data/companies/NTT.WA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "NWL.JO",
+      "name": "Nu-World Holdings Limited",
+      "file": "data/companies/NWL.JO.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "OET.OL",
+      "name": "Okeanis Eco Tankers Corp.",
+      "file": "data/companies/OET.OL.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "5CF.SI",
+      "name": "OKP Holdings Limited",
+      "file": "data/companies/5CF.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8462.HK",
+      "name": "Omnibridge Holdings Limited",
+      "file": "data/companies/8462.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ONFO",
+      "name": "Onfolio Holdings, Inc.",
+      "file": "data/companies/ONFO.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0398.HK",
+      "name": "Oriental Watch Holdings Limited",
+      "file": "data/companies/0398.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "OCO.V",
+      "name": "Oroco Resource Corp.",
+      "file": "data/companies/OCO.V.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "NVA.WA",
+      "name": "P.A. Nova S.A.",
+      "file": "data/companies/NVA.WA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "PDER",
+      "name": "Pardee Resources Company",
+      "file": "data/companies/PDER.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ALPAS.PA",
+      "name": "Passat Société Anonyme",
+      "file": "data/companies/ALPAS.PA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "PDRX",
+      "name": "PD-Rx Pharmaceuticals, Inc.",
+      "file": "data/companies/PDRX.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "PTRO.L",
+      "name": "Pelatro Limited",
+      "file": "data/companies/PTRO.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "PRDO",
+      "name": "Perdoceo Education Corporation",
+      "file": "data/companies/PRDO.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "PEDU.SW",
+      "name": "Perrot Duval Holding S.A.",
+      "file": "data/companies/PEDU.SW.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "PSHZF",
+      "name": "Pershing Square Holdings, Ltd.",
+      "file": "data/companies/PSHZF.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "PEG.L",
+      "name": "Petards Group plc",
+      "file": "data/companies/PEG.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "FFP.F",
+      "name": "Peugeot Invest Société anonyme",
+      "file": "data/companies/FFP.F.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "PVL.PA",
+      "name": "Plastiques du Val de Loire",
+      "file": "data/companies/PVL.PA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0869.HK",
+      "name": "Playmates Toys Limited",
+      "file": "data/companies/0869.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "POLXF",
+      "name": "Polydex Pharmaceuticals Limited",
+      "file": "data/companies/POLXF.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "PYT.VI",
+      "name": "Polytec Holding AG",
+      "file": "data/companies/PYT.VI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "HDR.WA",
+      "name": "Przedsiebiorstwo Hydrauliki Silowej HYDROTOR S.A.",
+      "file": "data/companies/HDR.WA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "PC1.DE",
+      "name": "PV Crystalox Solar Plc",
+      "file": "data/companies/PC1.DE.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "BCV",
+      "name": "Qian Hu Corporation Limited",
+      "file": "data/companies/BCV.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1122.HK",
+      "name": "Qingling Motors Co., Ltd.",
+      "file": "data/companies/1122.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "RAD.MI",
+      "name": "Radici Pietro Industries & Brands S.p.A.",
+      "file": "data/companies/RAD.MI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1631.HK",
+      "name": "REF Holdings Limited",
+      "file": "data/companies/1631.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "RAFI",
+      "name": "Regency Affiliates, Inc.",
+      "file": "data/companies/RAFI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "RET.V",
+      "name": "Reitmans (Canada) Limited",
+      "file": "data/companies/RET.V.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1750.HK",
+      "name": "REM Group (Holdings) Limited",
+      "file": "data/companies/1750.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "RMK.WA",
+      "name": "Remak-Energomontaz S.A.",
+      "file": "data/companies/RMK.WA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "RHDGF",
+      "name": "Retail Holdings N.V.",
+      "file": "data/companies/RHDGF.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "RBN.L",
+      "name": "Robinson plc",
+      "file": "data/companies/RBN.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "3789.HK",
+      "name": "Royal Deluxe Holdings Limited",
+      "file": "data/companies/3789.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "RBCN",
+      "name": "Rubicon Technology, Inc.",
+      "file": "data/companies/RBCN.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "2288.HK",
+      "name": "Rykadan Capital Limited",
+      "file": "data/companies/2288.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SAGCV.HE",
+      "name": "Saga Furs Oyj",
+      "file": "data/companies/SAGCV.HE.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SKAS",
+      "name": "Saker Aviation Services, Inc.",
+      "file": "data/companies/SKAS.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "S56.SI",
+      "name": "Samudera Shipping Line Ltd",
+      "file": "data/companies/S56.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SDG.L",
+      "name": "Sanderson Design Group plc",
+      "file": "data/companies/SDG.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1472.HK",
+      "name": "Sang Hing Holdings (International) Limited",
+      "file": "data/companies/1472.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "580.SI",
+      "name": "Santak Holdings Limited",
+      "file": "data/companies/580.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SVIN",
+      "name": "Scheid Vineyards Inc.",
+      "file": "data/companies/SVIN.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SCHO.L",
+      "name": "Scholium Group Plc",
+      "file": "data/companies/SCHO.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SHIP",
+      "name": "Seanergy Maritime Holdings Corp.",
+      "file": "data/companies/SHIP.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SEC.TO",
+      "name": "Senvest Capital Inc.",
+      "file": "data/companies/SEC.TO.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SFR.L",
+      "name": "Severfield plc",
+      "file": "data/companies/SFR.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SYEV",
+      "name": "Seychelle Environmental Technologies, Inc.",
+      "file": "data/companies/SYEV.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1637.HK",
+      "name": "SH Group (Holdings) Limited",
+      "file": "data/companies/1637.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1F0.SI",
+      "name": "shopper360 Limited",
+      "file": "data/companies/1F0.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1591.HK",
+      "name": "Shun Wo Group Holdings Limited",
+      "file": "data/companies/1591.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SILC",
+      "name": "Silicom Ltd.",
+      "file": "data/companies/SILC.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "WAF.DE",
+      "name": "Siltronic AG",
+      "file": "data/companies/WAF.DE.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8076.HK",
+      "name": "Sing Lee Software (Group) Limited",
+      "file": "data/companies/8076.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1418.HK",
+      "name": "Sinomax Group Limited",
+      "file": "data/companies/1418.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1362.HK",
+      "name": "SiS Mobile Holdings Limited",
+      "file": "data/companies/1362.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1023.HK",
+      "name": "Sitoy Group Holdings Limited",
+      "file": "data/companies/1023.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1429.HK",
+      "name": "Skymission Group Holdings Limited",
+      "file": "data/companies/1429.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SND",
+      "name": "Smart Sand, Inc.",
+      "file": "data/companies/SND.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "S188.F",
+      "name": "SMT Scharf AG",
+      "file": "data/companies/S188.F.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SODI",
+      "name": "Solitron Devices, Inc.",
+      "file": "data/companies/SODI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "AWE.SI",
+      "name": "SP Corporation Limited",
+      "file": "data/companies/AWE.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SPE",
+      "name": "Special Opportunities Fund, Inc.",
+      "file": "data/companies/SPE.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "STP.WA",
+      "name": "Stalprodukt S.A.",
+      "file": "data/companies/STP.WA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "STF.WA",
+      "name": "Stalprofil S.A.",
+      "file": "data/companies/STF.WA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0403.HK",
+      "name": "Starlite Holdings Limited",
+      "file": "data/companies/0403.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SRT",
+      "name": "Startek, Inc.",
+      "file": "data/companies/SRT.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "GASS",
+      "name": "StealthGas Inc.",
+      "file": "data/companies/GASS.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0084.HK",
+      "name": "Stelux Holdings International Limited",
+      "file": "data/companies/0084.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SDIG&.TSRC",
+      "name": "Stronghold Digital Mining, Inc.",
+      "file": "data/companies/SDIG&.TSRC.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8631.HK",
+      "name": "Sun Kong Holdings Limited",
+      "file": "data/companies/8631.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SSY",
+      "name": "SunLink Health Systems, Inc.",
+      "file": "data/companies/SSY.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8616.HK",
+      "name": "Sunray Engineering Group Limited",
+      "file": "data/companies/8616.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8262.HK",
+      "name": "Super Strong Holdings Limited",
+      "file": "data/companies/8262.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SPRS",
+      "name": "Surge Components, Inc.",
+      "file": "data/companies/SPRS.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "SLP.L",
+      "name": "Sylvania Platinum Limited",
+      "file": "data/companies/SLP.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8321.HK",
+      "name": "Tai Kam Holdings Limited",
+      "file": "data/companies/8321.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "2102.HK",
+      "name": "Tak Lee Machinery Holdings Limited",
+      "file": "data/companies/2102.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "42L.SI",
+      "name": "Taka Jewellery Holdings Limited",
+      "file": "data/companies/42L.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8436.HK",
+      "name": "Takbo Group Holdings Limited",
+      "file": "data/companies/8436.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0693.HK",
+      "name": "Tan Chong International Limited",
+      "file": "data/companies/0693.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "TND.L",
+      "name": "Tandem Group plc",
+      "file": "data/companies/TND.L.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "TLF",
+      "name": "Tandy Leather Factory, Inc.",
+      "file": "data/companies/TLF.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "TCCO",
+      "name": "Technical Communications Corporation",
+      "file": "data/companies/TCCO.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "TPL",
+      "name": "Texas Pacific Land Corporation",
+      "file": "data/companies/TPL.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0032.HK",
+      "name": "The Cross-Harbour (Holdings) Limited",
+      "file": "data/companies/0032.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "KHC",
+      "name": "The Kraft Heinz Company",
+      "file": "data/companies/KHC.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "MTW",
+      "name": "The Manitowoc Company, Inc.",
+      "file": "data/companies/MTW.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "DIS",
+      "name": "The Walt Disney Company",
+      "file": "data/companies/DIS.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "2033.HK",
+      "name": "Time Watch Investments Limited",
+      "file": "data/companies/2033.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "TCNB",
+      "name": "Town Center Bank",
+      "file": "data/companies/TCNB.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "TPC.AX",
+      "name": "TPC Consolidated Limited",
+      "file": "data/companies/TPC.AX.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "TRE.OL",
+      "name": "Treasure ASA",
+      "file": "data/companies/TRE.OL.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "CYW.SI",
+      "name": "TrickleStar Limited",
+      "file": "data/companies/CYW.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ALTRI.PA",
+      "name": "Trilogiq S.A.",
+      "file": "data/companies/ALTRI.PA.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1710.HK",
+      "name": "Trio Industrial Electronics Group Limited",
+      "file": "data/companies/1710.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "TROX",
+      "name": "Tronox Holdings plc",
+      "file": "data/companies/TROX.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "TSRI",
+      "name": "TSR, Inc.",
+      "file": "data/companies/TSRI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "0518.HK",
+      "name": "Tungtex (Holdings) Company Limited",
+      "file": "data/companies/0518.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "VEEE",
+      "name": "Twin Vee Powercats Co.",
+      "file": "data/companies/VEEE.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "GROW",
+      "name": "U.S. Global Investors, Inc.",
+      "file": "data/companies/GROW.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8K7.SI",
+      "name": "UG Healthcare Corporation Limited",
+      "file": "data/companies/8K7.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "UFI",
+      "name": "Unifi, Inc.",
+      "file": "data/companies/UFI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "GRQ.SI",
+      "name": "UpHealth Group Limited",
+      "file": "data/companies/GRQ.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "VLXC",
+      "name": "Veltex Corporation",
+      "file": "data/companies/VLXC.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "3878.HK",
+      "name": "Vicon Holdings Limited",
+      "file": "data/companies/3878.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "VIDH.ST",
+      "name": "Vidhance AB (publ)",
+      "file": "data/companies/VIDH.ST.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "VXT.DE",
+      "name": "Vidinext AG",
+      "file": "data/companies/VXT.DE.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "V6C.DE",
+      "name": "Viscom SE",
+      "file": "data/companies/V6C.DE.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "9938.HK",
+      "name": "Wah Wo Holdings Group Limited",
+      "file": "data/companies/9938.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1793.HK",
+      "name": "Wecon Holdings Limited",
+      "file": "data/companies/1793.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "WFC",
+      "name": "Wells Fargo & Company",
+      "file": "data/companies/WFC.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "WSTL",
+      "name": "Westell Technologies, Inc.",
+      "file": "data/companies/WSTL.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "BDR.SI",
+      "name": "Willas-Array Electronics (Holdings) Limited",
+      "file": "data/companies/BDR.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "3322.HK",
+      "name": "Win Hanverky Holdings Limited",
+      "file": "data/companies/3322.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "6080.HK",
+      "name": "Wing Chi Holdings Limited",
+      "file": "data/companies/6080.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8526.HK",
+      "name": "Wing Fung Group Asia Limited",
+      "file": "data/companies/8526.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "6812.HK",
+      "name": "Winson Holdings Hong Kong Limited",
+      "file": "data/companies/6812.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1260.HK",
+      "name": "Wonderful Sky Financial Group Holdings Limited",
+      "file": "data/companies/1260.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "9929.HK",
+      "name": "Yaopop Holdings Limited",
+      "file": "data/companies/9929.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "BPF.SI",
+      "name": "YHI International Limited",
+      "file": "data/companies/BPF.SI.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "YOW.AX",
+      "name": "Yowie Group Limited",
+      "file": "data/companies/YOW.AX.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "1536.HK",
+      "name": "Yuk Wing Group Holdings Limited",
+      "file": "data/companies/1536.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "8313.HK",
+      "name": "ZACD Group Ltd.",
+      "file": "data/companies/8313.HK.json",
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "ticker": "ZWM.SW",
+      "name": "Zwahlen & Mayr SA",
+      "file": "data/companies/ZWM.SW.json",
+      "lastUpdated": "2026-12-10"
     }
   ]
 }
