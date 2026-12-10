@@ -304,12 +304,14 @@
             const path = item.file || `data/companies/${item.ticker}.json`;
             try {
               const cRes = await fetch(`${path}?t=${Date.now()}`);
-              if (!cRes.ok) return buildCompanySummary({ ticker: item.ticker, name: item.name, periods: [], rows: {} });
+              if (!cRes.ok) {
+                throw new Error(`HTTP ${cRes.status} en ${path} (${item.ticker})`);
+              }
               const companyJson = await cRes.json();
               if (!companyJson.name && item.name) companyJson.name = item.name;
               return buildCompanySummary(companyJson);
-            } catch (_) {
-              return buildCompanySummary({ ticker: item.ticker, name: item.name, periods: [], rows: {} });
+            } catch (err) {
+              throw new Error(`${item.ticker} (${path}): ${err.message}`);
             }
           })
         );
