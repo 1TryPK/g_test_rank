@@ -3,8 +3,8 @@
   "name": "Advancer Global Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.10499999672174454,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Advancer Global Limited, an investment holding company, provides workforce solutions and facilities management services in Singapore. It operates through three segments: Employment Services, Building Management Services, and Security Services. The Employment Services Business segment offers services for the sourcing, employment, and training of migrant domestic workers for households, as well as sourcing and employment of foreign workers to corporates and organizations. The Building Management Services segment provides integrated building facility management services, including property consultancy, property and facilities management, property valuation, investment sales, cleaning and stewarding, waste management, landscape, pest control, and fumigation services to hospitals, hotels, schools, residential, commercial, and industrial properties. The Security Services segment offers manpower and technology for security solutions and services to commercial, industrial, and residential properties, as well as remote surveillance and security consultancy services, such as crisis management. The company engages in business and management consultancy; letting of self-owned or leased real estate property; real estate development, management, and agency activities; provision of landscape planting, care, and maintenance services; wholesale of electronic components; data analytics, processing, and related activities; and other construction installation and chartered bus services. The company was founded in 1991 and is headquartered in Singapore, Singapore.",
   "publicSince": "08/07/2016",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7740656733512878,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "Enwell Energy plc",
   "currency": "GBP",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 12.25,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Enwell Energy plc engages in the exploration, development, and production of oil and gas properties in Ukraine. The company holds 100% interest in gas and condensate fields, including the Mekhediviska-Golotvshinska and Svyrydivske fields located in Poltava region covering an area of 253 square kilometers; the Vasyschevskoye field located in the Kharkiv region covering an area of 33.2 square kilometers; and the Svystunivsko-Chervonolutskyi filed located in Poltava region of north-eastern Ukraine covering an area of 97 square kilometers. It is also involved in the production of liquefied petroleum gas. The company was formerly known as Regal Petroleum plc and changed its name to Enwell Energy plc in May 2020. Enwell Energy plc was founded in 1996 and is headquartered in London, the United Kingdom. Enwell Energy plc is a subsidiary of Smart Energy (CY) Ltd.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.3038829565048218,
+  "fxCurrToFill": 1.3038829565048218,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "Eco-Tek Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.03099999949336052,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Eco-Tek Holdings Limited, together with its subsidiaries, engages in the research, development, marketing, sale, and servicing of environmental protection related products and services in Hong Kong and the People’s Republic of China. It operates in two segments, Environment-Friendly Products Business and Water Supply Plant Business. The company sells general and industrial environment-friendly products, components, and other related accessories; and owns and operates water supply plant, as well as supplies processed water. It is also involved in holding of intellectual properties. The company was incorporated in 2001 and is headquartered in Quarry Bay, Hong Kong. Eco-Tek Holdings Limited operates as a subsidiary of Team Drive Limited.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775813043117523,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "Fountain Set (Holdings) Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.6150000095367432,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Fountain Set (Holdings) Limited, an investment holding company, produces and sells knitted fabrics and garments, and dyed yarns in Hong Kong, the People’s Republic of China, Taiwan, Korea, Sri Lanka, the United States, Europe, Vietnam, and internationally. The company engages in knitting and dyeing, printing, finishing, and garment manufacturing activities. It also engages in trading yarns, dyestuffs, dyed fabrics, chemicals, and garments; and heating supply activities. Fountain Set (Holdings) Limited was founded in 1969 and is headquartered in Kwai Chung, Hong Kong.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775813043117523,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

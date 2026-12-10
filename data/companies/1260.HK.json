@@ -3,8 +3,8 @@
   "name": "Wonderful Sky Financial Group Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.3449999988079071,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Wonderful Sky Financial Group Holdings Limited, an investment holding company, provides financial public relations and international roadshow services in Hong Kong, the People’s Republic of China, and Singapore. It offers financial public relations services, including corporate positioning, media relations management, press release and speech composing, IPO advertising plan, design and production of corporate marketing brochures, and events coordination services. The company also provides investor relations services, such as daily stock price monitoring, investor database creation and maintenance, research report collection and analysis, stock price fluctuation report, and intelligent investor relations management system. In addition, it offers project management, logistical arrangements, roadshow desk support, and online roadshow services; and financial printing services comprising IPO prospectus, financial reports, corporate announcements, corporate brochures and marketing collaterals, compliance documentations, and corporate presentation materials, as well as translation, copywriting, editing, and typesetting services. Further, the company provides corporate branding services, including outdoor and LED neon billboard, public transportation promotion, print media and TV promotion, digital platform promotion, and pop-up ads/banners on mobile application, as well as 3D displays and mobile showrooms; ESG report services; IPO investment services, such as enterprise strategic investment advisory, facilitation of strategic collaboration between enterprises, and entrepreneurial growth strategy consultation; and employee group and individual high-end medical, directors and officers liability, and international roadshow officers life insurance products. Additionally, it invests in properties and securities; and holds properties and yachts. Wonderful Sky Financial Group Holdings Limited was founded in 1996 and is headquartered in Central, Hong Kong.",
   "publicSince": "29/03/2012",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775960564613342,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

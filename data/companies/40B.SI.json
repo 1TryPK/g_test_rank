@@ -3,8 +3,8 @@
   "name": "HealthBank Holdings Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.07999999821186066,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "HealthBank Holdings Limited, an investment holding company, engages in the property-related investment and management business in the People’s Republic of China, Singapore, and the Asia Pacific Region. It offers landscaping, property, consulting, and facilities management services. The company also provides consulting services as a property advisor. The company was formerly known as SMJ International Holdings Ltd. and changed its name to HealthBank Holdings Limited in April 2019. HealthBank Holdings Limited was incorporated in 2013 and is headquartered in Singapore.",
   "publicSince": "27/06/2014",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7740896940231323,
+  "fxCurrToFill": 5.165810094953617,
+  "fxUpdated": "2026-12-10"
 }

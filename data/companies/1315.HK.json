@@ -3,8 +3,8 @@
   "name": "Green Economy Development Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.09399999678134918,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Green Economy Development Limited, an investment holding company, engages in the construction and Supply Chain Management activities in Hong Kong and China. It undertakes building construction works; trades in iron ores; and provides property maintenance services for the public sector. The company also engages in transportation of materials and accessories, and sales and provision of materials. The company was founded in 1990 and is headquartered in Sai Wan, Hong Kong.",
   "publicSince": "17/01/2012",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277550458908081,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

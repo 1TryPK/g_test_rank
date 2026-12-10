@@ -3,8 +3,8 @@
   "name": "Nichia Steel Works, Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 394.0,
-  "priceDate": "2026-12-09",
+  "price": 397.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Nichia Steel Works, Ltd. manufactures and sells wire products in Japan. The company manufactures and sells ordinary and special wire products, including galvanized iron wire, alloy galvanized iron wire, colored coated galvanized iron wire, hard steel wire, piano wire, plated steel wire, galvanized steel wire, alloy galvanized steel wire, rolled flat steel wire, galvanized flat steel wire, colored steel wire, and processed wire products. It also offers spiral wire products, including torsion bolts, GN bolts, and high-strength bolts, as well as wildlife protection fences, barbed wire products, and other civil engineering and construction-related processed products. In addition, the company provides plating processing services, galvanizing and wire processing solutions, product development, technical innovation, customer-specific product design, construction and civil engineering solutions, by-products, and real estate leasing services. The company's products are used in construction, civil engineering, buildings, factories, warehouses, bridges, steel towers, agriculture, wildlife protection, aquaculture, paper manufacturing, and other industrial applications. Nichia Steel Works, Ltd. was founded in 1908 and is headquartered in Amagasaki, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006200819741934538,
+  "fxToUsd": 0.006207440048456192,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

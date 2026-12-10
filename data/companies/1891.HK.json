@@ -3,8 +3,8 @@
   "name": "Heng Hup Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.16599999368190765,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Heng Hup Holdings Limited, an investment holding company, engages in the trading of scrap ferrous metal primarily in Malaysia. The company also trades in used batteries, waste paper, iron ore, and other scraps. In addition, it is involved in rerolling, processing, and trading of scrap metal; dealing with recycle paper and its related products; and collecting plastic and paper waste, metal scrap, and recyclable materials. Further, the company engages in trading of minerals and metals; metallurgical processing of iron and steel; and provision of logistic services, as well as energy saving and management, and carbon management services. The company was founded in 1996 and is headquartered in Petaling Jaya, Malaysia. Heng Hup Holdings Limited is a subsidiary of 5S Holdings BVI Limited.",
   "publicSince": "14/03/2019",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277550458908081,
+  "fxCurrToFill": 0.5271173036518637,
+  "fxUpdated": "2026-12-10"
 }

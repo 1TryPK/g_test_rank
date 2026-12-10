@@ -3,8 +3,8 @@
   "name": "Saga Furs Oyj",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 14.800000190734863,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Saga Furs Oyj operates an auction house furs in Finland. The company provides finnraccoon, fox, and mink furs on a global scale. It serves fur breeders and suppliers, clothing designers, manufacturers, and fashion houses. The company was formerly known as Turkistuottajat Oyj and changed its name to Saga Furs Oyj in October 2011. Saga Furs Oyj was incorporated in 1938 and is headquartered in Vantaa, Finland.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0882576704025269,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

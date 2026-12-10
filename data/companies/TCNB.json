@@ -3,8 +3,8 @@
   "name": "Town Center Bank",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 7.449999809265137,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Town Center Bank provides various financial services to individuals and businesses in Illinois. The company offers a range of deposit products, such as checking accounts, sweep accounts, savings accounts, term certificate accounts, and certificates of deposit; and various lending products comprising commercial loans, consumer loans, home mortgage loans, home equity lines of credit, home equity loans, installment loans, working capital loans, secured or unsecured lines of credit, equipment loans, and asset and AR based loans, as well as commercial real estate loans for office buildings, industrial/warehouses, retail/apartments, mixed use, improved land, construction, and development. It also provides cash management, bill payment, remote deposit capture, Xpress deposit, and online and mobile banking services, as well as night depository, merchant card processing, and ACH and wire originations services. In addition, the company offers debit and credit cards; and additional services, such as coin counting and property tax payment services. It operates through its offices in Frankfort and New Lenox, Illinois. Town Center Bank is based in New Lenox, Illinois.",
   "publicSince": "",
@@ -915,5 +915,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

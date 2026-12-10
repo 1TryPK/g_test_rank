@@ -3,8 +3,8 @@
   "name": "Metsä Board Oyj",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 2.691999912261963,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Metsä Board Oyj engages in the folding boxboard, fresh fibre linerboard, and market pulp businesses in Finland and internationally. It also provides food service boards, white kraft liners, and lightweight fresh fibre paperboards. It offers its products to brand owners, packaging converters, manufacturers of corrugated products and merchants, and consumer and retail packaging industries. The company was formerly known as M-real Corporation and changed its name to Metsä Board Oyj in March 2012. Metsä Board Oyj was incorporated in 1986 and is headquartered in Espoo, Finland. Metsä Board Oyj operates as a subsidiary of Metsäliitto Cooperative.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0882576704025269,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

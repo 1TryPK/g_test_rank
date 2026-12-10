@@ -3,8 +3,8 @@
   "name": "HOKUETSU METAL Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 1009.0,
-  "priceDate": "2026-12-09",
+  "price": 1005.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "HOKUETSU METAL Co., Ltd. manufactures, processes, and sells iron and steel products in Japan. It offers steel bars for reinforced concrete; rolled steel materials for general structures; rolled steel bars for building structures; and mild steel wires bar-in coils, as well as shaped steel products, such as general and building structural shaped steel, and deformed shaped steel. The company also provides building and civil engineering materials, including UN, self-drilling, and steel pipe expansion type bolts; reinforced steel assembly; UHY hoops and U-CON rings; fab deck; mechanical anchoring hardware; turnbuckles; structural anchor bolts; TH pieces; automobile tire chains, and Beveled deformed steel bars, as well as bolt and fittings for various construction and civil engineering. In addition, the company is involved in the manufacture, processing, and sale of machinery; processing and sales of ceramic products, and civil engineering and construction materials; and collecting, transporting, processing, and selling of general and industrial wastes, and recycling products. Further, it engages in the warehousing, and truck and cargo transportation businesses. HOKUETSU METAL Co., Ltd. was incorporated in 1942 and is headquartered in Nagaoka, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006201550364494324,
+  "fxToUsd": 0.00620732456445694,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

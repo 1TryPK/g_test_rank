@@ -3,8 +3,8 @@
   "name": "ADF Group Inc.",
   "currency": "CAD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 24.1299991607666,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "ADF Group Inc. engages in the design and engineering of connections including industrial coatings in Canada and the United States. It also fabricates and installs complex steel structures; heavy steel built up components; and miscellaneous and architectural metalwork services. In addition, the company offers products and services for various segments of the non-residential construction industry, such as office towers and high-rises, commercial and recreational buildings, airport facilities, industrial complexes, and transport infrastructures and energy. Further, it operates in the field of machining, welding and industrial mechanics and offers design, fabrication, and installation of welded steel structures; and customized overhead crane solutions for heavy industry. It serves general contractors, project owners, engineering firms and project architects, structural steel erectors, and other steel structure fabricators. The company was formerly known as Les Entreprises El Drago Ltée and changed its name to ADF Group Inc. in August 1998. ADF Group Inc. was founded in 1956 and is headquartered in Terrebonne, Canada.",
   "publicSince": "07/07/1999",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.6995159387588501,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

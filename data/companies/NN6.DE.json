@@ -3,8 +3,8 @@
   "name": "NanoRepro AG",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 1.3300000429153442,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "NanoRepro AG engages in the development, manufacture, and distribution of rapid diagnostic tests and food supplements for home and professional use in Germany and internationally. The company offers products in the areas of family planning, preventive healthcare, intolerances, and infectious diseases. It also develops and commercializes immunochromatographic lateral flow tests; and point of care testing for hospitals and medical practices. NanoRepro AG was incorporated in 2007 and is headquartered in Marburg, Germany.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0882576704025269,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

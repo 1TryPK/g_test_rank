@@ -3,8 +3,8 @@
   "name": "Robinson plc",
   "currency": "GBP",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 125.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Robinson plc manufactures and sells plastic and paperboard packaging products in the United Kingdom, Poland, Denmark, Germany, Hungary, Belgium, and internationally. It offers plastic packaging, including PET, rPET, HDPE, rHDPE, PP, and LLDPE bottles; pots, tubs, and containers; caps, closures, and overcaps; jars, and custom plastic packaging. The company also provides paper packaging products, including shoulder boxes, boxes and lids, book jackets, clam packs, rigid trays and sleeves, and folding cartons. It serves the food and drink, personal care and beauty, luxury gifts, and homecare markets. The company was founded in 1839 and is based in Chesterfield, the United Kingdom.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.3039679527282715,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

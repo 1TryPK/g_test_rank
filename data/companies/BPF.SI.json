@@ -3,8 +3,8 @@
   "name": "YHI International Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.3499999940395355,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "YHI International Limited, an investment holding company, together with its subsidiaries, distributes automotive and industrial products in Singapore, Malaysia, China, Hong Kong, Australia, New Zealand, Germany, the United States, and internationally. It operates through three segments: Manufacturing, Distribution, and Rental. The company distributes automotive products, including tires and alloy wheels; buggies and utility vehicles; rechargeable batteries for commercial and industrial use; and other industrial products, such as solar panels, chargers, invertors, and uninterruptible power supply products, as well as lubricants. It also engages in the manufacture, marketing, and distribution of alloy wheels, as well as rental activities. The company was founded in 1948 and is headquartered in Singapore.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7742034792900085,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

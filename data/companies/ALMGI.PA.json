@@ -3,8 +3,8 @@
   "name": "MG International S.A.",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 1.9500000476837158,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "MG International S.A. manufactures and sells swimming pool safety and maintenance equipment in France, Europe, and internationally. It offers cleaning robots, pool covers, swimming pool alarms, pool cleaning, and spare parts, such as Maytronics, Précisio, Aqualarm, Aquasensor, Oxineo and Sysne, Aqua Life, and Espio alarms, as well as maintenance contracts like Dolphin Service. The company was founded in 1983 and is headquartered in La Ciotat, France. MG International S.A. is a subsidiary of Maytronics Ltd.",
   "publicSince": "23/06/2005",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0882576704025269,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

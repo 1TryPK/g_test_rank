@@ -3,8 +3,8 @@
   "name": "REM Group (Holdings) Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.12200000137090683,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "REM Group (Holdings) Limited, an investment holding company, engages in the manufacture and sale of low-voltage electrical power distribution and control devices in Hong Kong, Macau, and the Mainland China. The company’s products include low-voltage switchboards low-voltage distribution panel, motor control centers, local control panels for electric motors, electrical distribution board and control boxes, and electrical parts and replacements, as well as capacitor bank products. The company was founded in 1992 and is headquartered in Chai Wan, Hong Kong. REM Group (Holdings) Limited operates as a subsidiary of Unique Best Limited.",
   "publicSince": "10/05/2018",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775258719921112,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

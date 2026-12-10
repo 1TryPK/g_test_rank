@@ -3,8 +3,8 @@
   "name": "HL Global Enterprises Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.26499998569488525,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "HL Global Enterprises Limited, an investment holding company, engages in the hospitality and restaurant, and property development businesses in Singapore, Malaysia, and the People’s Republic of China. It operates in three segments: Investments and Others, Hospitality and Restaurant, and Property Development. The company operates and manages hotels and restaurants under the Copthorne Hotel Cameron Highlands and Hotel Equatorial Shanghai names. It is also involved in development, sale, and rental of property; and provision of development project management, property management, and consultancy services. The company was formerly known as HLG Enterprise Limited and changed its name to HL Global Enterprises Limited in April 2008. HL Global Enterprises Limited was incorporated in 1961 and is based in Singapore.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7740896940231323,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

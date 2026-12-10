@@ -3,8 +3,8 @@
   "name": "Lena Lighting S.A.",
   "currency": "PLN",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 1.7799999713897705,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Lena Lighting S.A. engages in the manufacture and sale of lighting systems and luminaires in Poland and internationally. It provides investment lighting products, including product novelties, architectural lighting, light-line systems, troffers, medical lighting and clean rooms, industrial lighting, quick assembly lines, floodlights, downlights, spotlights, wall and ceiling luminaires, street lighting, park and city lighting, and accent, emergency lighting, lighting control, and sale products used in warehouse and production halls, commercial premises, and underground car parks or residential construction. The company also offers lighting control solutions and Internet of Things components, as well as Clue Wireless, a lighting management system solution consisting of mobile app and compatible lighting control devices. In addition, it provides light therapy and UV-C disinfection devices, such as surfaces and ceiling disinfection devices; and professional and standard work lighting solutions comprising floodlights, general construction site lighting, portable LED ACCU lamps, machine and incandescent lamps, tripods, headlamps, cable hand lamps, workshop lamps, lamps for car wash, paint shops and auto detailing, electrical materials, and battery hand lamps. Its products are used in public and industrial facilities, office buildings, street lighting, commercial facilities, residential buildings, sport facilities, and HORECA facilities. Lena Lighting S.A. was founded in 1989 and is headquartered in Sroda Wielkopolska, Poland.",
   "publicSince": "31/05/2005",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.2448759526014328,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

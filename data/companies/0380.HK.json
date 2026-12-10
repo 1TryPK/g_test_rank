@@ -3,8 +3,8 @@
   "name": "China Pipe Group Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.10000000149011612,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "China Pipe Group Limited, an investment holding company, engages in the trading of construction materials in Hong Kong, Macau, and Mainland China. It engages in the wholesale and retail of copper tube, ductile iron, and steel pipe related products, as well as fittings. The company also provides warehousing and logistics services. It offers its products to contractors, designers, consultants, and government agencies. The company was formerly known as Softpower International Limited and changed its name to China Pipe Group Limited in June 2021. China Pipe Group Limited was founded in 1949 and is headquartered in Mong Kok, Hong Kong.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277710348367691,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

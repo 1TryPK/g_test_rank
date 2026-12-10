@@ -3,8 +3,8 @@
   "name": "Karin Technology Holdings Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.23999999463558197,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Karin Technology Holdings Limited, an investment holding company, engages in the distribution of electronic and industrial components in Hong Kong, Mainland China, and internationally. It operates through three segments: Components Distribution, IT Infrastructure, and Consumer Electronics Products. The company is involved in the distribution of computer and electronic components for various electronics industry segments, such as communications, computer, electrical appliances, and utility; provision of circuit application design, computing solutions, and outsourcing services; distribution and trading of IT infrastructure solutions. It also offers enterprise-grade products and services, including IT distribution and integrated solutions comprising network and cybersecurity, server, and storage infrastructure for cloud and on-premises environments, data and software applications, and AI platforms; computer data storage management, network, and cybersecurity solutions and services; application development and data platform solutions and services; and professional consulting services. In addition, the company engages in the distribution of audio-visual solutions for business. Karin Technology Holdings Limited was founded in 1977 and is headquartered in Kwun Tong, Hong Kong.",
   "publicSince": "01/03/2005",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7741256356239319,
+  "fxCurrToFill": 6.059081497467758,
+  "fxUpdated": "2026-12-10"
 }

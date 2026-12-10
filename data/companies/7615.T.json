@@ -3,8 +3,8 @@
   "name": "KYOTO KIMONO YUZEN HOLDINGS Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 81.0,
-  "priceDate": "2026-12-09",
+  "price": 82.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "KYOTO KIMONO YUZEN HOLDINGS Co., Ltd. engages in the sale of kimono and related jewelry products in Japan. It offers long-sleeved and formal kimonos, general Japanese accessories, jewelry, and other household items. The company also operates photography studio. It sells its products through stores and online stores. The company was formerly known as YU-WA Creation Holdings Co.,Ltd. and changed its name to KYOTO KIMONO YUZEN HOLDINGS Co., Ltd. in July 2024. KYOTO KIMONO YUZEN HOLDINGS Co., Ltd. was incorporated in 1971 and is headquartered in Chuo, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006200819741934538,
+  "fxToUsd": 0.006207440048456192,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

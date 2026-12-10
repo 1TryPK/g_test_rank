@@ -3,8 +3,8 @@
   "name": "Encres Dubuit",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 1.7999999523162842,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Encres Dubuit, together with subsidiaries, develops, manufactures, and markets technical inks in France and internationally. It offers UV digital, UV base, solvent-based, pad printing, and other inks. The company also provides technical support services, including customized diagnostics, training and consulting, on-site or remote technical support, and custom development; color matching - colorimetry; screen stretching, such as image processing studio and flashing and typon creation; and silicone pad production. Its products are used in industrial, graphic, cards, visual communication, consumer and printed electronics, label, front panel and small appliances, leisure, plastic and glass packaging, plastics, laboratory products, small surface, textile, and technical glass applications. The company was founded in 1968 and is headquartered in Mitry-Mory, France.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0882576704025269,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

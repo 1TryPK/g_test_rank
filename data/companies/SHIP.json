@@ -3,8 +3,8 @@
   "name": "Seanergy Maritime Holdings Corp.",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 16.329999923706055,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Seanergy Maritime Holdings Corp. operates as a Capesize shipping company and engages in the seaborne transportation of dry bulk commodities worldwide. The company operates nineteen vessels, including seventeen Capesize and two Newcastlemax dry bulk vessels, with an aggregate cargo-carrying capacity of approximately 3,463,843 deadweight tons. The company was formerly known as Seanergy Merger Corp. and changed its name to Seanergy Maritime Holdings Corp. in July 2008. Seanergy Maritime Holdings Corp. was incorporated in 2008 and is based in Glyfada, Greece.",
   "publicSince": "25/09/2007",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

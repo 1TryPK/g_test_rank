@@ -3,8 +3,8 @@
   "name": "UpHealth Group Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.12999999523162842,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "UpHealth Group Limited operates in the medical business in Russia. The company offers cancer diagnostics and treatment, and antitumor and palliative treatment services through oncology clinics under the Euroonco brand. The company was formerly known as Don Agro International Limited and changed its name to UpHealth Group Limited in January 2026. The company was incorporated in 2018 and is based in Singapore.",
   "publicSince": "12/02/2020",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7741855978965759,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

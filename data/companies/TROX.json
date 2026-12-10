@@ -3,8 +3,8 @@
   "name": "Tronox Holdings plc",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 2.0299999713897705,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Tronox Holdings plc operates as a manufacturer of TiO2 pigment in North America, South and Central America, Europe, the Middle East, Africa, and the Asia Pacific. The company operates titanium-bearing mineral sand mines; and engages in beneficiation and smelting operations. It offers TiO2 pigment; ultrafine specialty TiO2; zircon; high purity pig iron; monazite; feedstock; and titanium tetrachloride products. The company’s products are used for the manufacture of paints, coatings, plastics, and paper, as well as various other applications. Tronox Holdings plc was incorporated in 2018 and is based in Stamford, Connecticut.",
   "publicSince": "28/11/2005",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

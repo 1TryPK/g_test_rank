@@ -4,7 +4,7 @@
   "currency": "JPY",
   "unitMultiplier": 1000000,
   "price": 798.0,
-  "priceDate": "2026-12-09",
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Tokyo Kisen Co.,Ltd. engages in the tugboat business in Japan and internationally. It operates through Tugboat, Passenger Ship, and Maritime-related Business segments. The company provides harbor tug services; escort tug services; emergency support and disaster prevention services; domestic and international tugboat network; offshore wind power transport vessel business; and logistics support to maritime industry, as well as provides car ferry services and store and restaurant business. It is also involved in workboat services such as mooring vessels and patrol boats; and pilot boat operation, ship chartering business, and related businesses. The company was incorporated in 1947 and is headquartered in Yokohama-shi, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006201511714607477,
+  "fxToUsd": 0.006207016296684742,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

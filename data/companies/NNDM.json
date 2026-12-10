@@ -3,8 +3,8 @@
   "name": "Nano Dimension Ltd.",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 1.0199999809265137,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Nano Dimension Ltd., together with its subsidiaries, provides industrial manufacturing solutions for design-to-manufacturing of electronics and mechanical parts in the Americas, the Asia Pacific, Europe, the Middle East, and Africa. Its product groups include advanced hydraulic systems; resins; dental parts services; binder jetting products for metal and sandcasting; additively manufactured electronics; additive manufacturing digital light processing-based systems for industrial and health applications; additive manufacturing of electronics; additive manufacturing; surface-mount technology products; digital printing subcomponents hardware and software; and desktop and industrial fused filament fabrication solutions. The company sells its products to aerospace, defense, automotive, electronics, medical, research, and academia, as well as government organizations. Nano Dimension Ltd. is headquartered in Waltham, Massachusetts.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

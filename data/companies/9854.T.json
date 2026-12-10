@@ -4,7 +4,7 @@
   "currency": "JPY",
   "unitMultiplier": 1000000,
   "price": 255.0,
-  "priceDate": "2026-12-09",
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Aigan Co.,Ltd. develops and operates existing stores and a chain of eyewear specialty stores in Japan. The company offers eyeglasses, hearing aids, sunglasses, and other related products. Aigan Co.,Ltd. was founded in 1961 and is headquartered in Osaka, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006201050244271755,
+  "fxToUsd": 0.006207440048456192,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

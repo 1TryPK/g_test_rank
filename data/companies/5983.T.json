@@ -4,7 +4,7 @@
   "currency": "JPY",
   "unitMultiplier": 1000000,
   "price": 14010.0,
-  "priceDate": "2026-12-09",
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Iwabuchi Corporation manufactures and sells electrical overhead wire hardware for electric power, communication, signals, broadcasting, and railway industries in Japan. The company offers power transmission and distribution equipment parts; communication equipment; broadcasting and supporting equipment; synthetic resin electrical insulation materials; and other electrical connection equipment. It also undertakes construction, electrical, telecommunication, designing, supervision, and facility contracting works. In addition, the company provides distribution line, CATV/information communication, traffic lights and road signs, school physical education facility, and disaster prevention radio services. Further, it offers seismic technology, contract testing, and renewable energy related services, as well as services for EV charging stations. Iwabuchi Corporation was founded in 1950 and is headquartered in Matsudo, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006201550364494324,
+  "fxToUsd": 0.00620732456445694,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

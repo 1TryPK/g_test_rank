@@ -3,8 +3,8 @@
   "name": "ZACD Group Ltd.",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.023000000044703484,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "ZACD Group is a real estate investment firm. The firm seeks to invest in industrial properties, data centers, and high-end residential segment with a focus on discounted luxury homes in Singapore and student accommodation in Australia. It typically invests in the Asia Pacific. ZACD Group was founded in 2005 and is based in Singapore with an additional office in Hong Kong.",
   "publicSince": "15/01/2018",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775225937366486,
+  "fxCurrToFill": 0.1650112183567315,
+  "fxUpdated": "2026-12-10"
 }

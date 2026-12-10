@@ -3,8 +3,8 @@
   "name": "E. Bon Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.06800000369548798,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "E. Bon Holdings Limited, an investment holding company, imports, wholesales, retails, and installs architectural builders’ hardware, bathroom, kitchen collections, and furniture in Hong Kong and the People’s Republic of China. The company also provides interior design and fitting out works; project management; contract management services; and human resource planning and development services. In addition, it engages in the retail sale of bathroom accessories and decorative materials; property holding activities; and provision of consulting services for interior design and fitting out works. The company was founded in 1976 and is headquartered in Causeway Bay, Hong Kong.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775813043117523,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

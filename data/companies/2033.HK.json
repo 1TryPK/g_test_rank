@@ -3,8 +3,8 @@
   "name": "Time Watch Investments Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.2329999953508377,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Time Watch Investments Limited, an investment holding company, operates as a manufacturer, brand-owner, and retailer of watches in the People’s Republic of China. The company operates through three segments: Tian Wang Watch Business, Watch Movements Trading Business, and Other Brands (PRC) Business. It designs, manufactures, wholesales, and retails watches under the Tian Wang brand name. In addition, the company trades in watch movements to other watch manufacturers and distributors; and provides marketing and consulting services. Further, it is involved in the assembling of watches; and property investment business. The company was founded in 1988 and is headquartered in Kowloon, Hong Kong.",
   "publicSince": "04/02/2013",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775960564613342,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

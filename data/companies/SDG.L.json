@@ -3,8 +3,8 @@
   "name": "Sanderson Design Group plc",
   "currency": "GBP",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 69.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Sanderson Design Group plc, together with its subsidiaries, engages in the design, manufacture, marketing, and distribution of interior furnishings, fabrics, and wallpapers worldwide. The company operates in three segments: Brands, Licensing, and Manufacturing. The Brands segment designs, markets, sells, and distributes home accessories, wallcoverings, textiles, wooden printing blocks, bedlinen, paint, tableware, rugs, towels, tableware, bathroom accessories, trimmings, carpets, and furniture under the Morris & Co., Sanderson, Zoffany, Clarke & Clarke, Harlequin, and Scion brands. The Licensing segment engages in the licensing of Morris & Co., Sanderson, Zoffany, Clarke & Clarke, Harlequin, and Scion brands. The Manufacturing segment manufactures wallcoverings and printed fabrics. The company was formerly known as Walker Greenbank PLC and changed its name to Sanderson Design Group plc in November 2020. Sanderson Design Group plc was founded in 1860 and is headquartered in London, the United Kingdom.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.3039679527282715,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

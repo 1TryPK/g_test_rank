@@ -3,8 +3,8 @@
   "name": "Ferrexpo plc",
   "currency": "GBP",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 32.540000915527344,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Ferrexpo plc, together with its subsidiaries, mines for, develops, processes, produces, markets, exports, and sells iron ore pellets to the metallurgical industry. It operates two mines and a processing plant near Kremenchuk in Ukraine; a fleet of vessels operating on the Rhine and Danube waterways. The company is involved in mining and ore processing metallurgical beneficiation operation, as well as transportation and logistics, and marketing business. It has operation in Turkey, Czech Republic, Germany, rest of Europe, China, South East Asia, the Middle East, and North Africa. It serves premium steel mills. The company was incorporated in 2005 and is headquartered in Baar, Switzerland.",
   "publicSince": "15/06/2007",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.3038829565048218,
+  "fxCurrToFill": 1.3038829565048218,
+  "fxUpdated": "2026-12-10"
 }

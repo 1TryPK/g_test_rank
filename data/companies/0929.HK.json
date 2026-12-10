@@ -3,8 +3,8 @@
   "name": "IPE Group Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.4699999988079071,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "IPE Group Limited, an investment holding company, engages in the manufacture, sale, and trading of precision metal components and assembled parts for use in automotive parts, hydraulic equipment, electronic equipment components, CNC lathes, and other devices. The company also manufactures and trades in intelligent equipment. It serves multinational corporations in the information technology, fluid power, automotive, and electronic sectors. The company operates in Thailand, Malaysia, Mainland China, Macau, Hong Kong, North America, Europe, and internationally. The company was founded in 1990 and is headquartered in Guangzhou, China. IPE Group Limited is a subsidiary of Baoan Technology Company Limited.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12776286900043488,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

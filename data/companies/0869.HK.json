@@ -3,8 +3,8 @@
   "name": "Playmates Toys Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.4699999988079071,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Playmates Toys Limited, an investment holding company, engages in the design, development, marketing, and distribution of toys and family entertainment activity products. The company offers its products under the Animal Rescue, Mighty Morphin Power Rangers, Teenage Mutant Ninja Turtles, Mutant Mayhem, Tales Of The Teenage Mutant Ninja Turtles, Classic Teenage Mutant Ninja Turtles, Monsterverse, Miraculous Ladybug, and Winx Club brands. It has operations in Hong Kong, the United States, Europe, North America, Latin America and the Asia Pacific, including Australia, and internationally. The company was founded in 1966 and is based in Tsim Sha Tsui, Hong Kong. Playmates Toys Limited operates as a subsidiary of PIL Toys Limited.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775471806526184,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

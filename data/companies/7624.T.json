@@ -3,8 +3,8 @@
   "name": "Naito & Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 166.0,
-  "priceDate": "2026-12-09",
+  "price": 167.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Naito & Co., Ltd., a trading company, engages in sale of cutting tools, measuring instruments, industrial equipment, machine tools, and other products in Japan and internationally. The company’s cutting tools include carbide tools, special steel tools, abrasives, and diamond tools; and measurement equipment comprise 3D measuring machines, shape measuring devices, optical measurement devices, torque machines, various test equipment, foreign object detectors, and others, as well as vernier calipers, micrometers, dial gauges, and gauges. Its industrial devices consist of tooling products, complementary tools, pneumatic equipment, hydraulic equipment, environmental equipment, and working tools; and machine tools comprise lathes, milling machines, machining centers, grinding machines, electric discharge machines, robots, and CAD/CAM systems. Naito & Co., Ltd. was founded in 1945 and is headquartered in Kita, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006199628114700317,
+  "fxToUsd": 0.006207440048456192,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

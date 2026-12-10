@@ -3,8 +3,8 @@
   "name": "Passat Société Anonyme",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 4.78000020980835,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Passat Société Anonyme engages in the image-assisted sale of consumer products in France and internationally. The company provides household, kitchen, DIY, garden, beauty, leisure and fitness products. It also offers smart products designed to facilitate daily life, sourcing, marketing, and demonstration films for its customers. The company was incorporated in 1987 and is headquartered in Fourqueux, France.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0882576704025269,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

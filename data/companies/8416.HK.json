@@ -3,8 +3,8 @@
   "name": "HM International Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.10999999940395355,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "HM International Holdings Limited, an investment holding company, provides integrated printing services in Hong Kong. The company offers financial printing services, marketing collateral printing services, and other services. It also provides concept creation and artwork design, IT, and procurement services. In addition, the company offers financial disclosure and compliance solutions comprising regulatory compliance and corporate services, listing and transactional documents, investor relations services, and regulatory and marketing solutions for investment and insurance companies; marketing and creative solutions consisting of brand marketing, promotional campaigns, and customer engagement strategies; digital solutions, including websites and interactive applications, multimedia and digital marketing, social media management, and IT service management; and language solutions, such as translation, localization, transcription, subtitling, and voiceover. Further, it provides brand strategies, public relations, and digital experiences; and specialist corporate governance, company secretarial, and ESG solutions. The company serves corporate clients in the financial and capital markets, as well as fund houses and insurance companies. The company was founded in 2000 and is headquartered in Wan Chai, Hong Kong. HM International Holdings Limited operates as a subsidiary of Hm Ultimate Holdings Limited.",
   "publicSince": "10/01/2017",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277550458908081,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

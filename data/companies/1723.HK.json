@@ -3,8 +3,8 @@
   "name": "Moon Inc.",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.41999998688697815,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Moon Inc., an investment holding company, engages in the wholesale and retail sale of the pre-paid products in Hong Kong. It operates the Pre-paid SIM Cards and Pre-paid BTC Cards segments. It offers SIM cards and top-up vouchers for local and international voice and data services, as well as pre-paid Bitcoin cards through its self-managed retail shops, wholesale networks, and online platform. The company was formerly known as HK Asia Holdings Limited and changed its name to Moon Inc. in June 2025. Moon Inc. was incorporated in 2016 and is headquartered in Admiralty, Hong Kong.",
   "publicSince": "26/09/2018",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775488197803497,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "M Food S.A.",
   "currency": "PLN",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 2.380000114440918,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "M Food S.A. provides honey and bee products in Poland and internationally. It produces and sells raw materials and bee products, such as honey, meads, and apiculture products. The company was formerly known as M Development Spólka Akcyjna and changed its name to M Food S.A. in November 2014. The company was incorporated in 2010 and is headquartered in Lódz, Poland. M Food S.A. operates as a subsidiary of APJ TRUST Sp. z o.o.",
   "publicSince": "14/01/2011",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.2448759526014328,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

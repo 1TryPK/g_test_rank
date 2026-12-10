@@ -3,8 +3,8 @@
   "name": "Kimoto Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 230.0,
-  "priceDate": "2026-12-09",
+  "price": 232.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Kimoto Co., Ltd. engages in the manufacture and sale of various film and paper products in Japan and internationally. The company provides hard coat, optical, decorative, conductive, diffusion, reflection, adhesive, molding, display, transfer, antibacterial, antiviral, environmentally friendly, CAD inkjet, window, and functional liquid film products, as well as different-substrate products, high-performance liquid products, and other industrial materials. It also operates a digital twin business that provides digital image data processing, geographic information data creation, spatial information services, data acquisition, data editing and processing, data utilization services, software development, system development, digital twin solutions, and factory DX consulting and solution services. In addition, the company manufactures, sells, and distributes high-performance materials and digital twin products. Further, it is involved in the development and sale of software, production and sale of agricultural products, and consulting businesses. Kimoto Co., Ltd. was founded in 1949 and is headquartered in Inabe, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006201550364494324,
+  "fxToUsd": 0.00620732456445694,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

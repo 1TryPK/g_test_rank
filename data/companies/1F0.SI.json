@@ -3,8 +3,8 @@
   "name": "shopper360 Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.07000000029802322,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "shopper360 Limited, an investment holding company, provides shopper marketing services in the retail and consumer goods industries primarily in Malaysia. It operates in Advertising and Marketing, and Sales Execution and Distribution segments. The Advertising and Marketing segment provides digital and non-digital in-store advertising mediums in retail chain establishments; creative campaign development and mobile marketing services through its proprietary loyalty mobile application platform; in-store promoter services, such as sampling and events management for product launches, roadshows, seminars, and annual dinners; and marketing programs, marketing intelligence and analysis, and consumer relationship management services. The Sales Execution and Distribution segment offers merchandiser, sales force and supervisory, and talent management services. The company also engages in the provision of project and event management, manpower outsourcing, and digital marketing; and retail specialist in field operations management, subletting of property, and brand activation and promotion activities. shopper360 Limited was founded in 1986 and is based in Singapore.",
   "publicSince": "29/06/2017",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7741256356239319,
+  "fxCurrToFill": 3.1948163856782625,
+  "fxUpdated": "2026-12-10"
 }

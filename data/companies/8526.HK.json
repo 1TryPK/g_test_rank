@@ -3,8 +3,8 @@
   "name": "Wing Fung Group Asia Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.49000000953674316,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Wing Fung Group Asia Limited, an investment holding company, provides supply, installation, and fitting-out services of mechanical ventilation and air-conditioning systems for buildings in Hong Kong and Macau. The company engages in the trading of construction materials. It also serves contractors and subcontractors of various building projects, including infrastructural, commercial, and residential building projects. The company was formerly known as Wing Fung Capital Holdings Limited and changed its name to Wing Fung Group Asia Limited in December 2016. The company was founded in 1996 and is headquartered in Kowloon Bay, Hong Kong. Wing Fung Group Asia Limited is a subsidiary of Wing Fung Capital Limited.",
   "publicSince": "26/02/2018",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775960564613342,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

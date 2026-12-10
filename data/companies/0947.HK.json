@@ -3,8 +3,8 @@
   "name": "MOBI Development Co., Ltd.",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.16500000655651093,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "MOBI Development Co., Ltd., an investment holding company, provides wireless communication antennas and base station radio frequency subsystems in the People’s Republic of China, the rest of Asia, Europe, the Americas, and internationally. The company is involved in the design, manufacture, marketing, and sale of antennas, base station RF subsystems, and solutions for the components of mobile communication coverage systems, including wireless access systems, 2G, 3G, 4G, 5G, MIMO antennas, 5G-A, green antennas, satellite communication, and microwave transmission network under the MOBI brand; and trading of antennas and radio frequency subsystems. It serves wireless network solution providers. The company was founded in 1999 and is headquartered in Shenzhen, China.",
   "publicSince": "16/12/2009",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775488197803497,
+  "fxCurrToFill": 0.8525594179813732,
+  "fxUpdated": "2026-12-10"
 }

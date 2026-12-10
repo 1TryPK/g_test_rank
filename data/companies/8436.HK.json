@@ -3,8 +3,8 @@
   "name": "Takbo Group Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.25999999046325684,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Takbo Group Holdings Limited, an investment holding company, designs, develops, manufactures, and sells beauty products and beauty bags in the United States, People’s Republic of China, Mexico, Belgium, Canada, the United Kingdom, Ireland, Hong Kong, and internationally. The company offers color cosmetics; toiletries, including shower gels, body lotions, and misty sprays; perfumes; and beauty bags, including pouches, tote bags, packaging bags, cosmetics clutches, and cosmetics bag sets. It sells its beauty products and beauty bags under the Pink Viva, Secret Lace, and Gorgeous Girl Forever brands. The company serves retailers, beauty product brand owners, and trading companies. The company was incorporated in 1994 and is based in Kwun Tong, Hong Kong. Takbo Group Holdings Limited is a subsidiary of Classic Charm Investments Limited.",
   "publicSince": "26/10/2017",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277509480714798,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

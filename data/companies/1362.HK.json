@@ -3,8 +3,8 @@
   "name": "SiS Mobile Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.824999988079071,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "SiS Mobile Holdings Limited, an investment holding company, distributes and sells mobile phones and related products in Hong Kong. The company distributes mobile phones of various brands, including Samsung, Blackberry, Acer, Asus, Shure, TCL, Black Shark, Nothing, Alcatel One Touch, etc. to wholesale customers, telecommunications services operators, and chain retailers. It sells its products through distribution network. SiS Mobile Holdings Limited was incorporated in 2014 and is headquartered in Kwun Tong, Hong Kong. SiS Mobile Holdings Limited operates as a subsidiary of SiS International Holdings Limited.",
   "publicSince": "14/01/2015",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775258719921112,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

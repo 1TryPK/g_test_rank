@@ -3,8 +3,8 @@
   "name": "Takamatsu Machinery Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 550.0,
-  "priceDate": "2026-12-09",
+  "price": 559.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Takamatsu Machinery Co., Ltd. manufactures, sells, services, and maintenance machine tools. It offers CNC lathes, collet chucks, automobile part machines, IT-related manufacturing equipment, and food processing machines, etc. Takamatsu Machinery Co., Ltd. was founded in 1948 and is headquartered in Hakusan, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006200819741934538,
+  "fxToUsd": 0.006207440048456192,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

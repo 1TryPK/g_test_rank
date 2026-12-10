@@ -3,8 +3,8 @@
   "name": "Special Opportunities Fund, Inc.",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 11.670000076293945,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Special Opportunities Fund, Inc. is a close-ended balanced fund of funds launched and managed by Bulldog Investors, LLC. It invests in close-ended funds investing in public equity and fixed income markets. The fund employs a combination of value, opportunistic and special situations strategies to make its investments. It benchmarks the performance of its portfolio against the S&P 500 Index. The fund was previously known as Insured Municipal Income Fund, Inc. Special Opportunities Fund, Inc. was formed on February 18, 1993 and is domiciled in the United States.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

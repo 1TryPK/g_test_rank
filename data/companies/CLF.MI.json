@@ -3,8 +3,8 @@
   "name": "Caleffi S.p.A.",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.7260000109672546,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Caleffi S.p.A. manufactures and sells household linen products in Italy and internationally. The company offers quilts and bedspread, warmers and duvets, sheets and duvet covers, bed accessories, sponge collections, table and kitchen collections, and furnishing products. It sells its products through department stores, wholesale, large-scale distribution, business to business, shops and factory stores, and online shopping under the proprietary brands, such as Caleffi, Mirabello, and Carrara; and licensed brands, including Philipp Plein, Trussardi, Diesel. The company was founded in 1962 and is headquartered in Viadana, Italy. Caleffi S.p.A. operates as a subsidiary of Giuliana Caleffi S.R.L.",
   "publicSince": "08/11/2005",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.088139295578003,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

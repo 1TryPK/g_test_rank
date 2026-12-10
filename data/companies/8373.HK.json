@@ -3,8 +3,8 @@
   "name": "Indigo Star Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.8700000047683716,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Indigo Star Holdings Limited, an investment holding company, operates as a subcontractor for structural reinforced and concrete works in Singapore, Hong Kong, and the British Virgin Islands. It undertakes reinforced concrete works, including steel reinforced, formwork erection, labor supply for the construction industry, and concrete works of general building and civil engineering projects. The company undertakes general building projects, such as construction of hotels, hospitals, mixed development, and court buildings; and civil engineering works comprising construction of MRT stations, as well as is involved in building construction; trading of tiles, mobile phones, and accessories; and supply of building materials. The company was founded in 1996 and is headquartered in Singapore. Indigo Star Holdings Limited operates as a subsidiary of Splendor Investment Limited.",
   "publicSince": "15/11/2017",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12776286900043488,
+  "fxCurrToFill": 0.16504151667508105,
+  "fxUpdated": "2026-12-10"
 }

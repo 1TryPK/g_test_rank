@@ -3,8 +3,8 @@
   "name": "Przedsiebiorstwo Hydrauliki Silowej HYDROTOR S.A.",
   "currency": "PLN",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 7.420000076293945,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Przedsiebiorstwo Hydrauliki Silowej HYDROTOR S.A. engages in production and regeneration of power hydraulics elements in Poland, European Union countries, and internationally. The company offers hydraulic, oil, and hand and foot pumps/motors; cylinder products; and valve products, such as check valves, twin-wheel steering, splitters, cut-off, braking blocks, flow regulator, throttle-cut-off, twin, twin overflow valves, throttling/throttling-reverse, overflow valves, electrically operated, flow divider, 3-way rotary, switching circuit, to turn the plow, reversible distributors, controlled return, marker, and other valve products. It also provides power supply products; RRB, RR, and CETOP/NG PLATES splitter products; spare products; and pumping, flushing, and lubrication units. In addition, it provides regeneration, precision machining of large-size elements, measurement, construction, machining, regeneration and maintenance, and heat treatment services. The company was founded in 1945 and is headquartered in Tuchola, Poland.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.2448759526014328,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

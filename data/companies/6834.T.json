@@ -3,8 +3,8 @@
   "name": "SEIKOH GIKEN Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 4275.0,
-  "priceDate": "2026-12-09",
+  "price": 4385.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "SEIKOH GIKEN Co., Ltd. engages in design, manufacture, and sale of optical components and lens, and radio over fiber products in Japan and internationally. It offers precision and optical disc molds; injection molded components and precise manufacturing technology products; and optical communication components, such as connectors, ferrules, adaptors, jumper cables, optical packaging parts, attenuators, and crimping tools, as well as uniboot connectors. The company also provides optical manufacturing equipment, interferometers, endface cleaners, and field use equipment; lens; isotropic optical e-field sensor heads/optical probe heads, and optical probes for malfunction noise; and X-ray CT scanners, as well as non-destructive testing services. The company was incorporated in 1972 and is headquartered in Matsudo, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006200819741934538,
+  "fxToUsd": 0.006207440048456192,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

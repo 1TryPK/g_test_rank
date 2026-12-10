@@ -3,8 +3,8 @@
   "name": "Computime Group Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.33000001311302185,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Computime Group Limited, together with its subsidiaries, engages in the research, development, manufacturing, sale, and brand management of electronic control products in the Americas, Europe, Asia, and Oceania. It operates in two segments, Control Solutions and Branded Business. The company is involved in the provision of engineering services; distribution and trading of electronic control products; research and development support services; technical and marketing services; and installation of audio-visual projects and electric vehicle chargers. It serves appliance controls, HVAC and energy management, smart home and buildings, water and air, tools and power management, and industrial and medical industries. The company was founded in 1974 and is headquartered in Sha Tin, Hong Kong.",
   "publicSince": "06/10/2006",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277645081281662,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

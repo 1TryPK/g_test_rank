@@ -3,8 +3,8 @@
   "name": "Tigers Polymer Corporation",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 1151.0,
-  "priceDate": "2026-12-09",
+  "price": 1165.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Tigers Polymer Corporation, together with its subsidiaries, manufactures and sells rubber hoses, sheets, and molded products in Japan, Southeast Asia, the Americas, and China. It offers home appliance hoses for vacuum cleaners, washing machines, air conditioners, and hot water supply and room heating equipment; industrial hoses, suction/ delivery hoses, duct hoses, and coupling/cuff. The company also provides natural, synthetic, special, and polyurethane rubber sheets; and extrusion products such as silicone, MediL tube, and fluoro rubber stopper. In addition, it offers rubber molded products such as rubber injection, compression, transfer, mandrel, and liquid injection molding; and plastic molded products includes injection, direct and suction blow, continuous blow, and joint section parting lineless molding, as well as hot plate, vibration, and ultrasonic welding; and electrical facility materials. It serves automotive, home appliance, civil engineering and construction, air conditioning, industrial material and machine material industries. The company was formerly known as Tigers Rubber Inc. and changed its name to Tigers Polymer Corporation in June 1973. Tigers Polymer Corporation was founded in 1938 and is headquartered in Osaka, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006201511714607477,
+  "fxToUsd": 0.006207016296684742,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

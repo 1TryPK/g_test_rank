@@ -3,8 +3,8 @@
   "name": "Trinity Industrial Corporation",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 1130.0,
-  "priceDate": "2026-12-09",
+  "price": 1149.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Trinity Industrial Corporation designs, manufactures, and sells painting plants, painting equipment, and industrial machinery in Japan. The company engages in the planning, design, manufacture, installation, and after-sales service of painting systems, paint supply equipment, painting equipment, drying equipment, for fields of automobiles, steel parts, aluminum parts, resin parts, housing parts, and aircraft parts fields. It also provides pre-treatment system, electrodeposition coat system, painting booth/air make up system, drying oven/heat treatment furnace, painting system/paint equipment, IoT/digitalization, and environment/carbon neutrality. In addition, the company offers hydraulic transfer line, automatic painting line, hand spray painting line, and molding machines, as well as various evaluation systems and measuring instruments; and water transfer and painting services. Trinity Industrial Corporation was incorporated in 1946 and is headquartered in Toyota, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006201050244271755,
+  "fxToUsd": 0.006207440048456192,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

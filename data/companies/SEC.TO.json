@@ -3,8 +3,8 @@
   "name": "Senvest Capital Inc.",
   "currency": "CAD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 450.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Senvest Capital Inc. is a privately owned hedge fund sponsor. It was founded in 1968 and is headquartered in Montreal, Quebec, Canada.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.6995354890823364,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

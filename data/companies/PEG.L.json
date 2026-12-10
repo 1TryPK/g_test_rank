@@ -3,8 +3,8 @@
   "name": "Petards Group plc",
   "currency": "GBP",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 8.5,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Petards Group plc, together with its subsidiaries, engages in the development, supply, and maintenance of technologies used in advanced security, communications, surveillance, and ruggedised electronic applications in the United Kingdom, Continental Europe, and internationally. It offers rail technology solutions, such as eyeTrain, a solution for digital on-train CCTV systems; and RTS, a solution that provides safety for railway infrastructures by supporting rail companies and sub-contractors with resources, assets, safety, and failure management software. The company also provides automatic number plate recognition (ANPR) system to monitor situations in commercial premises; and Affini, a systems integrator of radio and wireless technologies to deliver communications projects and managed services. In addition, the company offers defense solutions and services, including communication systems, visual surveillance, in-service supports, Mk6 voltage detector and associated equipment, control systems, and real threat stimulators. It sells its products under the eyeTrain, ProVida, and QRO brands. Petards Group plc, was founded in 1992 and is headquartered in Guildford, the United Kingdom.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.3039679527282715,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

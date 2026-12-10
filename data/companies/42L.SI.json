@@ -3,8 +3,8 @@
   "name": "Taka Jewellery Holdings Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.17499999701976776,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Taka Jewellery Holdings Limited, an investment holding company, designs, manufactures, retails, and wholesales jewelry worldwide. The company operates through three segments: Wholesale and Exhibitions, Retail, and Financial Services. It engages in the retail of jewelry under the Taka Jewellry brand; jewelry exhibitions under the Taka Jewellery and The Diamond Garden brands; pawnbroking; and trading and retail of gold and pre-owned gold jewelry under the Top Cash brand. Taka Jewellery Holdings Limited was formerly known as TLV Holdings Limited. The company was founded in 1997 and is headquartered in Singapore.",
   "publicSince": "15/09/2015",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7741855978965759,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

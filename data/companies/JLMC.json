@@ -3,8 +3,8 @@
   "name": "JLM Couture, Inc.",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 2.9999999242136255e-05,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "JLM Couture, Inc., together with its subsidiaries, designs, manufactures, and distributes bridal wear and related accessories. The company offers bridal and bridesmaid gowns. Its bridal gown collections include Alvina Valenta, Hayley Paige, Blush by Hayley Paige, Jim Hjelm, Lazaro, Tara Keely, Ti Adora, Allison Webb, and Hayley Paige Athleisure; and bridesmaid collection comprise Hayley Paige Occasions and Hayley Paige Athleisure. The company sells its products to specialty bridal shops located in the continental United States and Europe, as well as has one retail location in California. JLM Couture, Inc. was incorporated in 1986 and is based in New York, New York.",
   "publicSince": "",
@@ -915,5 +915,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

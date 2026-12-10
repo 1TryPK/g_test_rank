@@ -3,8 +3,8 @@
   "name": "A.D.Works Group Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 386.0,
-  "priceDate": "2026-12-09",
+  "price": 393.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "A.D.Works Group Co.,Ltd., together with its subsidiaries, operates in the real estate and stock-based fee businesses in Japan and the United States. It operates in two segments, Income Real Estate Sales Business and Stock-Based Fee Business. The company is involved in buying and selling of real estate; property management; building management, and rental income collection, as well as provides fund support, real estate appraisal, due diligence, research, and consulting services. It also engages in income property, small-lot real estate investment products, overseas real estate, property management, development, and corporate venture capital business. The company was founded in 1886 and is based in Tokyo, Japan.",
   "publicSince": "",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006199628114700317,
+  "fxToUsd": 0.006207440048456192,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

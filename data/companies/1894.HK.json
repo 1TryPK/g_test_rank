@@ -3,8 +3,8 @@
   "name": "Hang Yick Holdings Company Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.5249999761581421,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Hang Yick Holdings Company Limited, a steel and metal engineering company, designs, manufactures, supplies, and installs steel and metal products for construction projects in Hong Kong and the People’s Republic of China. It offers steel and metal products, including metal gates, collapsible gates, fire-insulated shutters, rolling shutters, metal doors, and other steel and metal products, as well as installation work and after-sale services. The company also provides steel and metal engineering solutions on various contract forms, such as balustrades, rolling shutters, mailbox, handrails, cat ladders, and other products; roller shutters and metal doors for construction projects; and metal gate engineering services to the public and private sectors. Its portfolio of public and private sector building projects includes community and residential developments. In addition, the company designs, manufactures, supplies, and installs passive fire products, such as insulation and non-insulation fire rolling shutters and gates. Further, it offers structural design solutions. It serves construction and engineering companies. Hang Yick Holdings Company Limited was founded in 1993 and is headquartered in Yau Tong, Hong Kong.",
   "publicSince": "11/10/2018",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277550458908081,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

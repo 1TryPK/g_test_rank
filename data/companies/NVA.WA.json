@@ -3,8 +3,8 @@
   "name": "P.A. Nova S.A.",
   "currency": "PLN",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 17.450000762939453,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "P.A. Nova S.A. engages in the construction business in Poland. It is involved in the execution of general and industrial construction facilities; provision of design services; development activities; management of a portfolio of real estate; and delivery and implementation of computer systems, such as CAD/PDM/GIS, as well as training of engineers and designers. The company was founded in 1987 and is headquartered in Gliwice, Poland.",
   "publicSince": "19/07/2007",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.2448759526014328,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

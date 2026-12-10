@@ -3,8 +3,8 @@
   "name": "Siltronic AG",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 49.5,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Siltronic AG, together with its subsidiaries, develops, produces, markets, and sells hyperpure silicon wafers for the semiconductor industry in Germany, Rest of Europe, the United States, Taiwan, Mainland China, South Korea, Rest of Asia, and internationally. The company offers polished and epitaxial wafers. It also provides Ultimate Silicon for use in CMOS technologies, such as DRAM and NAND components and memory chips; Float zone/FZ wafer based on float zone method; and HIREF wafers for discrete applications. Its products are used in electrical applications comprising computers, smartphones, industrial equipment, wind turbines, and cars with and without electric drives. The company was formerly known as Wacker Siltronic AG and changed its name to Siltronic AG in 2004. Siltronic AG was founded in 1953 and is headquartered in Munich, Germany.",
   "publicSince": "10/06/2015",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0882576704025269,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

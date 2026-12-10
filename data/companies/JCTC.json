@@ -3,8 +3,8 @@
   "name": "Jewett-Cameron Trading Company Ltd.",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 2.799999952316284,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Jewett-Cameron Trading Company Ltd., through its subsidiaries, engages in the manufacturing and distribution of pet, fencing, and other products. The company operates through Pet, Fencing and Other; and Industrial Wood Products segments. It offers fencing products under the Adjust-A-Gate, Fit-Right, Lifetime Steel Post, Euro Fence, Perimeter Patrol, and Cedar Fencing brand names; and pet products under the Lucky Dog brand name. The company also provides sustainable and post-consumer recycled bag products, including compostable food and yard waste bags, bin liners, and pet poop bags under the MyEcoWorld brand name. In addition, it offers noise and vibration reduction panels for transit buses, motor coaches, light rail cars, and boats; acoustical panel under the dB-Ply brand name; and structural panels for a range of industrial applications, as well as jumbo concrete forms. Further, the company is involved in wholesale distribution to home centers, other retailers, on-line, and direct to end consumers. It operates in the United States, Canada, Mexico, Latin America, the Caribbean, Europe, and the Asia Pacific. The company was founded in 1953 and is headquartered in North Plains, Oregon.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

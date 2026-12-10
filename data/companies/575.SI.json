@@ -3,8 +3,8 @@
   "name": "ASTI Holdings Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.06700000166893005,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "ASTI Holdings Limited, an investment holding company, offers semiconductor manufacturing services for surface mount technology components in Singapore, China, Malaysia, the Philippines, the United Kingdom, rest of Europe, and internationally. It operates through two segments, Backend Equipment Solutions & Technologies; and Distribution & Services. The company provides tape and reel packaging, tape making, manpower, and integrated circuit programming services to renowned original equipment manufacturers, contract manufacturers, and component distributors. It is also involved in the production and distribution of products, parts, electronics, electrical machinery, and computer equipment; development of advanced chip packaging and related technologies; and trading and sale of industrial automation equipment and renewable energy systems, as well as provision of installation and technical service support. ASTI Holdings Limited was incorporated in 1999 and is based in Singapore.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7740656733512878,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

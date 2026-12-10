@@ -3,8 +3,8 @@
   "name": "Global Invacom Group Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.02199999988079071,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Global Invacom Group Limited, an investment holding company, engages in the research, development, design, and supply of satellite communications equipment in the United States, Europe, Asia, Middle East, and internationally. The company operates in Very Small Aperture Terminal (VSAT) and Non-VSAT segments. It offers low noise blocks and multicasting media content; very small aperture terminals; data over satellite electronics; antennas; feed assemblies; supporting structures mounts; direct to home TV low noise blocks; box splitter; gateway termination units; switches and multi-switches and related accessories; motorization, tracking, and transportable antenna systems, as well as mobile systems and controllers; repeater solutions; satellite communications products; hanger repeaters; compact solutions; and receivers. The company also provides attenuators, bends, couplers, filters and diplexers, flanges, horns, loads, and frequency converters, GPS modules, L band splitters and combiners, inserters, fibre optics and solutions, VSAT products, and cable assemblies. The company was founded in 1985 and is based in Singapore.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7740896940231323,
+  "fxCurrToFill": 0.7740896940231323,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "AS Silvano Fashion Group",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 1.0449999570846558,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "AS Silvano Fashion Group, together with its subsidiaries, engages in the design, manufacture, and distribution of women’s lingerie in Russia, Belarus, Ukraine, the Baltics, Kazakhstan, Moldova, and internationally. It operates through the Lingerie Wholesale and Lingerie Retail segments. The company offers its products under the Milavitsa, Alisee, Aveline, Lauma Lingerie, Laumelle, and Hidalgo brands. It sells its products through wholesale channels, franchised stores, and its own Milavitsa and Lauma Lingerie retail stores. AS Silvano Fashion Group was incorporated in 1996 and is based in Tallinn, Estonia.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.088139295578003,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "Samudera Shipping Line Ltd",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.8050000071525574,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Samudera Shipping Line Ltd owns and operates ocean-going ships in Southeast Asia, the Indian Sub-continent, the Far East, the Middle East, and internationally. It operates through three segments: Container Shipping, Bulk and Tanker, and Logistics. The company provides feeder services between its hub ports and other spoke ports to main line operators; and liner services to traders and freight forwarders. It also offers transportation solutions for commodity producers and end-users, across the petrochemical, petroleum, and mining industries; agency services; freight and logistics, and other land-based cargo management services; and containerized feeder shipping services. The company was incorporated in 1993 and is headquartered in Singapore. Samudera Shipping Line Ltd is a subsidiary of PT Samudera Indonesia Tbk.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7741256356239319,
+  "fxCurrToFill": 0.7741256356239319,
+  "fxUpdated": "2026-12-10"
 }

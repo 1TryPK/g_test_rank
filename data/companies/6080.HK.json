@@ -3,8 +3,8 @@
   "name": "Wing Chi Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.1340000033378601,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Wing Chi Holdings Limited, an investment holding company, provides foundation and site formation works in Hong Kong. The company offers excavation and lateral support, pile cap construction, and site formation works, as well as leasing services for excavators and other machinery. It also provides repair and vehicle rental services. The company serves contractors and subcontractors of various types of civil and building works in public and private construction projects. The company was founded in 2001 and is headquartered in Tsuen Wan, Hong Kong.",
   "publicSince": "19/10/2017",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775960564613342,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "The Kinki Sharyo Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 2102.0,
-  "priceDate": "2026-12-09",
+  "price": 2107.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "The Kinki Sharyo Co., Ltd. manufactures and sells rolling stock in Japan, the United States, Hong Kong, the Philippines, Arab Republic of Egypt, State of Qatar, the United Arab Emirates, Taiwan, and internationally. The company operates through two segments Railway Vehicle Related Business and Real Estate Leasing segments. It offers bogies, bullet, limited express, and commuter/suburban/subway trains; and light rail vehicles, as well as offers construction services. The company also engages in the real estate leasing activities. The company was formerly known as Tanaka Rolling Stock Co., Ltd. and changed its name to The Kinki Sharyo Co., Ltd. in 1945. The Kinki Sharyo Co., Ltd. was founded in 1920 and is headquartered in Osaka, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006199628114700317,
+  "fxToUsd": 0.006207440048456192,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

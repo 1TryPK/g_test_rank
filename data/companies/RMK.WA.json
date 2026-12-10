@@ -3,8 +3,8 @@
   "name": "Remak-Energomontaz S.A.",
   "currency": "PLN",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 19.350000381469727,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Remak-Energomontaz S.A. engages in the repair and modernization of steam and water boilers in Poland. It is also involved in the power equipment, flue gas desulphurisation, electrostatic precipitators, industrial, and pipelines installation operations, as well as operates as a general contractor. In addition, the company engages in the construction, modernization, and regeneration of power boilers; construction of multi-generation systems combining gas cogeneration with other sources and types of fuels and renewable energy, such as biomass, geothermal energy or heat pumps, biogas, and biomethane plants; erection, overhaul, service, and modernisation of piping and fittings; and erection and overhaul of turbomachinery. Further, it is involved in the engineering, procurement, and construction works; construction, repair, and modernisation of gas projects; heat treatment operations; hydraulic vertical lifting systems and transport business; system commissioning and warranty handling operations; and development of technologies for erection using hydraulic systems for vertical and horizontal transport, as well as offers non-destructive and destructive testing laboratory services. The company was founded in 1970 and is headquartered in Warsaw, Poland.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.24486097693443298,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

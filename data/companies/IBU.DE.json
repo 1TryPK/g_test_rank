@@ -3,8 +3,8 @@
   "name": "IBU-tec advanced materials AG",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 12.550000190734863,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "IBU-tec advanced materials AG offers services and products for the chemical industry in Germany, Asia, Northern Europe, and the United States. The company provides lithium manganese iron phosphate; battery materials, such as lithium iron phosphate and sodium manganese oxide under the IBUvolt name; powder materials, including iron, zinc, alumina, and cerium oxide; yttrium aluminate; and zirconia under the IBUpart name. It also offers material development, process trials and scale-up, tolling, and engineering and optimization services. The company was founded in 1885 and is headquartered in Weimar, Germany.",
   "publicSince": "27/03/2017",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0882576704025269,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

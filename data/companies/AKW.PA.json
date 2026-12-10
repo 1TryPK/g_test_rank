@@ -3,8 +3,8 @@
   "name": "Akwel SA",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 6.900000095367432,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Akwel SA manufactures and sells automotive and heavy goods vehicle components in Europe, the Middle East, Africa, Turkey, Morocco, Tunisia, the United States, and Asia. The company offers pipes, valves or sensors for cooling solutions; fuel and oil solutions; control products; and air distributors, turbo air intake and output pipes and exchangers, and exhaust gas recirculation pipes. It also manages washer systems, including tanks and jets comprising storage, pumping, transfer, and jet; mechanism architecture in bonnets, boots, and side and swing doors; and electronic management of hardware, software, transfer, storage, reheating, and pumping systems. Akwel SA was formerly known as MGI Coutier SA and changed its name to AKWEL in June 2018. The company was founded in 1972 and is based in Champfromier, France. Akwel SA operates as a subsidiary of Coutier Junior.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.088139295578003,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

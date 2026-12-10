@@ -3,8 +3,8 @@
   "name": "Golden Faith Group Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.6100000143051147,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Golden Faith Group Holdings Limited, an investment holding company, engages in the provision of electrical and mechanical engineering services in Hong Kong. It offers engineering services, including electrical and extra-low voltage (ELV) system work and ventilation, and air-conditioning system works. The company undertakes projects in public sectors, which comprise hospital-related public projects, government office complex, and departmental headquarter. Golden Faith Group Holdings Limited was founded in 1987 and is headquartered in Hong Kong, Hong Kong.",
   "publicSince": "10/08/2017",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277550458908081,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

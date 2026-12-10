@@ -3,8 +3,8 @@
   "name": "Perdoceo Education Corporation",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 27.860000610351562,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Perdoceo Education Corporation provides postsecondary education through online, campus-based, and blended learning programs in the United States. It operates through three segments: Colorado Technical University (CTU), The American InterContinental University System (AIUS), and University of St. Augustine for Health Sciences (USAHS). The CTU segment offers academic programs in the career-oriented disciplines of business and management, nursing, healthcare management, computer science, engineering, information systems and technology, project management, cybersecurity, and criminal justice. Its AIUS segment provides academic programs in the career-oriented disciplines of business studies, information technologies, education, and behavioral sciences. The USAHS segment offers graduate health sciences degrees in physical therapy, occupational therapy, speech language therapy, and nursing, as well as continuing education programs. The company also provides non-degree seeking and professional development programs. In addition, it operates intellipath, a learning platform, as well as a mobile application and two-way messaging platform. The company was formerly known as Career Education Corporation and changed its name to Perdoceo Education Corporation in January 2020. Perdoceo Education Corporation was incorporated in 1994 and is headquartered in Schaumburg, Illinois.",
   "publicSince": "28/01/1998",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

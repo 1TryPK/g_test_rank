@@ -3,8 +3,8 @@
   "name": "Sun Kong Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.4300000071525574,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Sun Kong Holdings Limited engages in sale of diesel oil and diesel exhaust fluid in Hong Kong. The company's sale services include sourcing diesel oil through oil trading companies, dispatching fleet of diesel tank wagons to collect diesel oil from oil depots, and delivering diesel oil to customers. Additionally, it offers ancillary transportation service to an Oil Major transporting the diesel oil to its customers. The company was formerly known as Yufengchang Holdings Limited and changed its name to Sun Kong Holdings Limited in February 2025. Sun Kong Holdings Limited was founded in 2002 and is headquartered in Yuen Long, Hong Kong.",
   "publicSince": "07/01/2019",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277509480714798,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

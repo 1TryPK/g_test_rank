@@ -3,8 +3,8 @@
   "name": "Allan International Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.45500001311302185,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Allan International Holdings Limited, an investment holding company, designs, manufactures, and trades in household electrical appliances in Europe, Asia, the United States, and internationally. It engages in the manufacture and trade of plastic injection moulds and plastic parts; property investment and holding activities; trades in household electrical appliances; and securities investment activities. Allan International Holdings Limited is headquartered in Chai Wan, Hong Kong.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775960564613342,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

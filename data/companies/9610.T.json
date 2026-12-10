@@ -4,7 +4,7 @@
   "currency": "JPY",
   "unitMultiplier": 1000000,
   "price": 84.0,
-  "priceDate": "2026-12-09",
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Wilson Learning Worldwide Inc. develops and provides human resource and organizational development consulting and solutions in Japan, China, Europe, North America, Asia Pacific, and internationally. The company offers learning programs, research/assessment, consulting, and innovation enablement services; operates learning portals; and learning management systems. It also provides sales and leadership solutions, including engagement, salesforce development, leadership development, consulting, and innovation enablement services. Wilson Learning Worldwide Inc. was founded in 1965 and is headquartered in Tokyo, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006201511714607477,
+  "fxToUsd": 0.006207016296684742,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

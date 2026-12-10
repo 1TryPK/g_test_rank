@@ -3,8 +3,8 @@
   "name": "Dickson Concepts (International) Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 5.324999809265137,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Dickson Concepts (International) Limited, an investment holding company, sells luxury goods in Hong Kong, Taiwan, and internationally. It operates through Sale of Luxury Goods and Securities Investment segments. The company also sells and licenses fashion and accessories, watches and jewelry, cosmetics and beauty products, lighters, writing instruments, and leather goods. In addition, it provides interior design, management consultancy and professional services, and import services; and operates warehouses. Further, the company engages in the securities and property investment activities; trademarks agency business; arrangement of property tenancy agreements; and operation of Harvey Nichols and Beauty Avenue stores. It offers its products under the Harvey Nichols, Beauty Avenue, S.T. Dupont, Dickson Watch & Jewellery, Rolex, Tudor, Chopard, Bvlgari, Hublot, Tod’s, Roger Vivier, and Hogan brand names. The company was founded in 1980 and is headquartered in Tsim Sha Tsui, Hong Kong. Dickson Concepts (International) Limited operates as a subsidiary of Dickson Investment Holding (PTC) Corporation.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277645081281662,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

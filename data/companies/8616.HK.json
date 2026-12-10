@@ -3,8 +3,8 @@
   "name": "Sunray Engineering Group Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.09700000286102295,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Sunray Engineering Group Limited, an investment holding company, engages in the provision of building protection works and supply of building protection products in Hong Kong, Macau, and Mainland China. The company provides selection and use of building protection products for protection against water, thermal, acoustic, and fire; and identifies, sources, promotes, and distributes suitable building protection products. It also offers waterproofing, tiling, flooring, and other products for residential and commercial buildings, and community facilities, such as sports centres, theatre, hospitals, power station, and other community facilities. The company was founded in 1988 and is based in Kowloon, Hong Kong. Sunray Engineering Group Limited operates as a subsidiary of Ultra Success Industries Limited.",
   "publicSince": "22/04/2020",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277509480714798,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "Chuan Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.2549999952316284,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Chuan Holdings Limited, an investment holding company, provides general building and construction services in Singapore. It operates through Earthworks and Ancillary Services; General Construction Works; and Property Investment segments. The company offers land clearing, demolition, rock breaking, mass excavation, deep basement excavation, foundation excavation, earth disposal, and earth filling and shore protection; and civil engineering works, such as road diversions, road reinstatements, overhead bridge, sewerage, drainage, pipe laying, and cable trench works. It also provides alteration and addition works comprising structural works, additions of lifts and reinforcement works, and construction of new buildings; and property leasing and management operations. In addition, the company acts as a general contractor and builder; and engages in the rental of construction and civil engineering machinery and equipment. Chuan Holdings Limited was founded in 1992 and is headquartered in Singapore.",
   "publicSince": "07/06/2016",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277645081281662,
+  "fxCurrToFill": 0.1650474718863425,
+  "fxUpdated": "2026-12-10"
 }

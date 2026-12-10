@@ -3,8 +3,8 @@
   "name": "Wecon Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.9100000262260437,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Wecon Holdings Limited, an investment holding company, operates as a construction contractor in Hong Kong. It operates through Construction Contracts; and Repair, Maintenance, Alteration, and Addition (RMAA) segments. The company provides building construction services for residential, commercial, and industrial buildings; and RMAA works services, such as general upkeep, maintenance, improvement, refurbishment, alteration, and addition of existing facilities and components of buildings and their surroundings. It also offers building information-modelling services. The company was founded in 1974 and is headquartered in Central, Hong Kong. Wecon Holdings Limited operates as a subsidiary of Triple Arch Limited.",
   "publicSince": "26/02/2019",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775960564613342,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

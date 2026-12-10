@@ -3,8 +3,8 @@
   "name": "Hengdeli Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.0689999982714653,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Hengdeli Holdings Limited, together with its subsidiaries, engages in the manufacturing and sale of accessories for watches, jewellery, cosmetics, and mobile phones in the Mainland China and Hong Kong. The company is involved in designing and producing packaging products, commercial space; providing decoration services, as well as international commodity trading of iron ore, thermal coal, and coking coal. It also offers consuming service and supply chain services. Hengdeli Holdings Limited was founded in 1957 and is headquartered in Tsim Sha Tsui, Hong Kong.",
   "publicSince": "23/09/2005",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277550458908081,
+  "fxCurrToFill": 0.8525605118368588,
+  "fxUpdated": "2026-12-10"
 }

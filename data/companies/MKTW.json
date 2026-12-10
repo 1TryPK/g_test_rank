@@ -3,8 +3,8 @@
   "name": "MarketWise, Inc.",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 19.75,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "MarketWise, Inc. operates a content and technology multi-brand platform for self-directed investors in the United States and Internationally. Its platform provides financial research, software, education, and tools to navigate the financial markets through subscription businesses. The company also offers various investment strategies, such as value investing, income, growth, commodities, cryptocurrencies, venture, crowdfunded investing, biotechnology, mutual funds, options, and trading; and investment research product portfolio through a range of media, including desktops, laptops, tablets, and mobile. In addition, it provides a diversified product portfolio for various financial research products under the Stansberry Research, Chaikin Analytics, Brownstone Research, InvestorPlace, Altimetry, Wide Moat Research, Brownstone Research, The Opportunistic Trader, and TradeSmith brand names. Further, the company develops screeners, monitors, portfolio management tools, and proprietary indicators that produce a composite score to rank publicly traded companies. The company was founded in 1999 and is based in Baltimore, Maryland.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "AXELL Corporation",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 1535.0,
-  "priceDate": "2026-12-09",
+  "price": 1590.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "AXELL Corporation designs, manufactures, and sells semiconductor ICs and printed circuit boards with embedded semiconductor ICs in Japan. It is also involved in the research, development, and sale of elemental technologies related to graphics, sound, and machine learning; information securities; and block chain. In addition, the company offers various informational services using the internet; develops and sells software; and designs, manufactures, and sells applied equipment, as well as engages in the secondhand articles trading and other businesses. AXELL Corporation was incorporated in 1996 and is based in Tokyo, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006199628114700317,
+  "fxToUsd": 0.006207363214343786,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

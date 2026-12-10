@@ -3,8 +3,8 @@
   "name": "Northamber plc",
   "currency": "GBP",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 24.5,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Northamber plc engages in the supply of computer hardware, computer printers and peripheral products, computer telephony products, and other electronic transmission equipment in the United Kingdom. The company provides audio visual products, such as brackets, mounts and trolleys, collaboration and conferencing, connectivity and control, digital signage software, interactive displays, lamps, livestream solutions, professional audio and displays, and projection; and computer accessories and components, dictation, disk and memory, laptop/desktop PCs, mice and keyboards, monitors, tablets, and virtual desktop. It offers endpoint and network security, networking, firewall feature licenses, and networking and security accessories; office products, printers, and scanners, as well as DM SW and solutions; and servers and infrastructure comprising infrastructure HW and SW, server component, servers, storage and backup, and UPS. In addition, the company offers desktop apps and server OS; and barcode solutions. It exports its products to the Republic of Ireland, the Channel Islands, Isle of Man, and members of the European Union. The company was incorporated in 1980 and is headquartered in Chessington, the United Kingdom.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.3039679527282715,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "IMS Group Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.02800000086426735,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "IMS Group Holdings Limited, an investment holding company, engages in the provision of light-emitting diode (LED) lighting fixtures and visual-audio system in Hong Kong, the People’s Republic of China, Japan, the rest of Asia, and internationally. The company also offers integrated LED lighting solution services; LED lighting system consultation and maintenance services; provision of management services; and sells 3D printing materials, as well as provides 3D printing services. In addition, it sells dental products. Further, the company offers its products through retail stores of luxury brands. IMS Group Holdings Limited was incorporated in 2017 and is headquartered in North Point, Hong Kong.",
   "publicSince": "24/01/2018",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12776286900043488,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

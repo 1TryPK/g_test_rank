@@ -3,8 +3,8 @@
   "name": "Aimia Inc.",
   "currency": "CAD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 2.7300000190734863,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Aimia Inc. operates as a diversified conglomerate in Europe, Asia, Oceania, the Americas, Africa, and the Middle East. It operates in three segments: Bozzetto, Cortland International, and Holdings. The company provides specialty chemicals, textiles, and water and dispersion chemical solutions in various applications, including textile, home and personal care, plasterboard, and agrochemical markets; designs, manufactures, and supplies synthetic fiber ropes, as well as offers netting solutions slings, and tethers for the fishing and aquaculture, industrial and safety, marine and shipping, and offshore energy, as well as other diversified industrial end markets. It also engages in the manufacture of auxiliary chemical solutions; and outdoor advertising activities. The company was formerly known as Groupe Aeroplan Inc. and changed its name to Aimia Inc. in October 2011. The company was founded in 2005 and is headquartered in Toronto, Canada.",
   "publicSince": "22/06/2005",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.6995159387588501,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

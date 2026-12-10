@@ -3,8 +3,8 @@
   "name": "Grand Brilliance Group Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.16500000655651093,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Grand Brilliance Group Holdings Limited, an investment holding company, engages in supplying of medical devices in Hong Kong. The company offers medical consumables; medical instruments; and medical equipment. It also provides medical device solutions, such as market trend analysis, sourcing of medical devices, after-sale services, technical support and training services, medical devices leasing services, and quality assurance. Additionally, the company develops autonomous mobile robots solutions. It sells its products to hospitals, clinics, non-profit organizations, charities, universities, and individual users. Grand Brilliance Group Holdings Limited was founded in 1997 and is based in Tsuen Wan, Hong Kong.",
   "publicSince": "28/03/2018",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277550458908081,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

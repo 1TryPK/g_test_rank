@@ -3,8 +3,8 @@
   "name": "Seychelle Environmental Technologies, Inc.",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.0008999999845400453,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Seychelle Environmental Technologies, Inc. designs, assembles, and distributes absorption micron filters for portable filter devices worldwide. Its products include flip-top and pull top bottles, canteens, water pitchers, stainless steel bottles, in-line filters, pure water bags, pure water pouches, and pure water straws, as well as Pump N’ Pure. The company sells its products to individuals, dealers, distributors, multilevel marketing companies and missionaries, non-governmental organizations, and emergency relief organizations. It also sells its products as a private label supplier. The company was formerly known as Royal Net, Inc. and changed its name to Seychelle Environmental Technologies, Inc. in January 1998. Seychelle Environmental Technologies, Inc. was incorporated in 1986 and is based in Aliso Viejo, California.",
   "publicSince": "",
@@ -879,5 +879,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

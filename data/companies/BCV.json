@@ -3,8 +3,8 @@
   "name": "Qian Hu Corporation Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 19.93000030517578,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Qian Hu Corporation Limited, together with its subsidiaries, engages in the provision of ornamental fish services in Singapore, rest of Asian countries, Europe, and internationally. The company operates through Fish, Accessories, and Plastics segments. It operates in fish farming, breeding, distribution, and trading of ornamental fish and aquaculture products; manufacturing and distribution of aquarium and pet accessories, as well as plastic bags; and breeding and farming of prawns. The company was founded in 1988 and is based in Singapore.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7741256356239319,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

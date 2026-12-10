@@ -4,7 +4,7 @@
   "currency": "JPY",
   "unitMultiplier": 1000000,
   "price": 444.0,
-  "priceDate": "2026-12-09",
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Copa Corporation Inc. engages in the product demonstration sale and wholesale business in Japan. The company offers household goods, such as cleaning cloth; rubber-based peeling towel; mold removers; beauty and health products; clean products; and kitchen products. kitchen supplies and cooking utensils, clean, and beauty and health products. It is also involved in TV shopping appearances and product wholesale; online mail order; demonstration sales school opening and Staffing business; and sales consulting and promotional material production activities. The company was incorporated in 1998 and is headquartered in Tokyo, Japan.",
   "publicSince": "24/06/2020",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006200819741934538,
+  "fxToUsd": 0.006207440048456192,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

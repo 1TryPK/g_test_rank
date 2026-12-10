@@ -3,8 +3,8 @@
   "name": "Daiken Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 834.0,
-  "priceDate": "2026-12-09",
+  "price": 848.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Daiken Co.,Ltd. engages in the manufacture and supply of various metal products primarily in Japan. The company offers various building materials, including RS visor, clipped type louver, bolted type louver, grating, s-mat; door hardware/hanger rail, slidex, interior door hanger, and door hanger; hatch, including ceiling, floor, wall, and home floor; outdoor shed; and other products, bike rack, multi stocker, curtain rail, and HACCP. It also exports products related to houses and buildings. Daiken Co.,Ltd. was founded in 1924 and is headquartered in Osaka, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006201550364494324,
+  "fxToUsd": 0.00620732456445694,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "Advanced Holdings Ltd.",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.14800000190734863,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Advanced Holdings Ltd., an investment holding company, designs, manufactures, and markets a range of products and solutions to the petrochemical, oil and gas, and chemical industries. It operates through Engineering Service and Agri-Technology segments. The Engineering Service segment offers ball valves, process analyzer system, Clearview DB photometer, Near Infrared (NIR) online process analyzer, WIM Compas, and sample point interfaces. The Agri-Technology segment provides Eco Dry – STKX6-15/02, an industrial drying system for the food and feed industries; and Rice Husk Furnace – UF3000, an indirect heating furnace with air preheated system. It also offers analyzer and shelter system, chemical dosing, and gas odorization systems; and continuous process analyzers, BTU analyzers, flammable gas monitors, oxygen monitors, remote access, and control devices. In addition, the company provides associated filter housing and bonded microfiber filter elements; combustion air requirement analyzers; and on-line EDXRF analyzers for element analysis in liquids and Sulphur analysis in petroleum products. Further, it offers online analytical instrumentation, mass spectrometer, tuneable diode laser absorption spectroscopy gas, and dust analyzers. The company operates in China, Indonesia, Singapore, rest of Asia, and Europe. Advanced Holdings Ltd. was founded in 1993 and is based in Singapore.",
   "publicSince": "22/09/2004",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7740656733512878,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

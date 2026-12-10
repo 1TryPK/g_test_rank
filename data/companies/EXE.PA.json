@@ -3,8 +3,8 @@
   "name": "EXEL Industries SA",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 17.799999237060547,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "EXEL Industries SA engages in the manufacture and sale of agricultural spraying equipment in France and internationally. The company offers industrial spraying products under the Sames brand; technical hoses under the Tricoflex brand; garden products, such as watering and micro-irrigation, natural gardening, weeding, garden spraying, leisure, and hand-held garden tools under the Hozelock, Berthoud, G.F., Cooper Pegler, Laser Industrie, and Duchesnay brands; and ocean-going sailboats, powerboats, and daysailers under the Wauquiez, Rhéa Marine, and Tofinou brands. It also sells trailed, mounted, and self-propelled agricultural sprayers under the Berthoud, Tecnoma, Nicolas, CMC, Hardi, Evrard, Matrot, Agrifac, Apache, and Exxact Robotics brands; and sugar beet harvesters, diggers, and multi-purpose trucks under the Holmer and CAPAGRI brand. The company serves crops, viticulture, arboriculture, agriculture, construction and earthworks, automotive, energy, industry, transport, wood, harvesting of sugar beets and other roots, spreading, water transfer, food products and cleaning, drinking water, agricultural spraying, paints, compressed air, firefighting, vacuuming, public, and boating sectors. EXEL Industries SA was incorporated in 1952 and is headquartered in Paris, France.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0882576704025269,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "Futong Technology Development Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 1.5950000286102295,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Futong Technology Development Holdings Limited, an investment holding company, provides enterprise digital transformation services primarily in Hong Kong and the People’s Republic of China. The company offers enterprise IT infrastructure products, services and solutions, cloud computing products, and intelligent digitalized application products. It also provides CloudOne, a unified cloud resource portal; CloudShare for content management; CloudObs, a multi-cloud observation; CloudAtlas for intelligent computing operation; and CloudScape, a multi-cloud management platform. In addition, the company offers data intelligence products, including voice of customers, market insights, product planning, and agile intelligence. Further, it provides value-added system integration services comprising presale technical program advice, after-sale product installation, tuning, optimization, and operation and maintenance services. The company serves government, finance, retail, transportation, energy, manufacturing, healthcare, telecommunications, and media sectors. Futong Technology Development Holdings Limited was founded in 1996 and is headquartered in Beijing, the People’s Republic of China.",
   "publicSince": "02/12/2009",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277550458908081,
+  "fxCurrToFill": 0.8525605118368588,
+  "fxUpdated": "2026-12-10"
 }

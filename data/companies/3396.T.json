@@ -4,7 +4,7 @@
   "currency": "JPY",
   "unitMultiplier": 1000000,
   "price": 836.0,
-  "priceDate": "2026-12-09",
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Felissimo Corporation engages in mail order business in Japan. It sells clothing and accessories, clothing, personal items, daily necessities, housing, catalogs and internet catalogs for products, daily necessities, beauty and health products, handicrafts and leisure products, and food products; and provides product sales, checking delivery status, and history services. The company also operates a platform that enables business partners to list and advertise their products, as well as services to support e-commerce and logistics. Felissimo Corporation was founded in 1965 and is headquartered in Kobe, Japan.",
   "publicSince": "07/02/2006",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006201550364494324,
+  "fxToUsd": 0.00620732456445694,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

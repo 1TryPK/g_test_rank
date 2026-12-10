@@ -3,8 +3,8 @@
   "name": "Koyo International Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.05999999865889549,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Koyo International Limited, an investment holding company, provides integrated mechanical and electrical engineering services in Singapore. The company operates through Mechanical Engineering, Electrical Engineering, and Facilities Management segments. It designs and installs air-conditioning and mechanical ventilation, plumbing and sanitary installation, and fire prevention and protection systems, as well as integrated systems; and high and low tension electrical distribution, communications, audio-visual, and securities systems. The company also provides maintenance, repair, and replacement services for commercial buildings, hotels, schools, and universities; supplies construction materials, including reclamation sand, construction sand, armour rock, granite, and other aggregates; and undertakes environmental engineering, building construction, air-conditioner mechanical ventilation system, installation and engineering works. In addition, it provides solar heat collector arrays, pressured/ non pressured hot water storage tanks, high-temperature heat pumps, phase change materials, non-chemical water treatment, regenerator, conditioner, degassing system, condensate water collection system, and liquid desiccant systems. Further, the company engages in the property development and construction, management, and investment activities; industrial engineering services; and general trading of products. It serves education, residential, hotel, facility management, commercial, healthcare, industrial, and oil and gas industries, as well as worship places and government. The company was founded in 1983 and is headquartered in Singapore.",
   "publicSince": "23/08/2001",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7741256356239319,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

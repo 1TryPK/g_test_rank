@@ -3,8 +3,8 @@
   "name": "Hopefluent Group Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.18000000715255737,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Hopefluent Group Holdings Limited, an investment holding company, provides real estate agency services in Mainland China. It operates through Property Real Estate Agency and Financial Services segments. The company offers real estate, secondary real estate, and mortgage referral and loan financing services to individuals or companies. It also provides advertising, marketing, and financial services, as well as engages in the provision of microcredit business. Hopefluent Group Holdings Limited was founded in 1995 and is headquartered in Guangzhou, China.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277550458908081,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

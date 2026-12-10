@@ -3,8 +3,8 @@
   "name": "GEOSTR Corporation",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 368.0,
-  "priceDate": "2026-12-09",
+  "price": 373.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "GEOSTR Corporation engages in the manufacture and sale of precast concrete products for civil engineering in Japan. The company provides shield tunnels, precast box and arch culverts, earthquake-resistant precast culverts, mountain tunnels, bridges, earth retaining walls and structures, simple bridge and precast piers, concrete slabs, precast seawalls and guard fences, tunnel linings, precast RC pavements, precast concrete panels, and precast tunnels. Its products are used in construction of roads, railroads, water and sewage systems, retention ponds and flood control measures, river and waterways, electricity/gas/utility tunnels, reservoirs, dams, ports, airports, and defense projects. The company was formerly known as Nippon Concrete Industries Co., Ltd. and changed its name to GEOSTR Corporation in July 1994. GEOSTR Corporation was founded in 1958 and is based in Tokyo, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006200819741934538,
+  "fxToUsd": 0.006207440048456192,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

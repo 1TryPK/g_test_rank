@@ -3,8 +3,8 @@
   "name": "Boss Holdings, Inc.",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 13.979999542236328,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Boss Holdings, Inc., together with its subsidiaries, engages in the import, marketing, and distribution of pet supplies and cell phone accessories worldwide. It also provides custom imprinting of inflatable and other products for the advertising specialties industry. The company offers its products through distributors and manufacturers’ representatives to retailers, convenience stores, mass merchandisers, and commercial users, as well as direct marketing to consumers through an ecommerce website. The company was incorporated in 1993 and is based in Kewanee, Illinois.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

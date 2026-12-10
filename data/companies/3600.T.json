@@ -4,7 +4,7 @@
   "currency": "JPY",
   "unitMultiplier": 1000000,
   "price": 1710.0,
-  "priceDate": "2026-12-09",
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "FUJIX Ltd. manufactures, distributes, and trades in various sewing and embroidery thread in Japan, Asia, and internationally. The company offers industrial sewing, special use, decorative, machine embroidery, filament, spun, and other threads. It also provides home-use sewing threads, such as synthetic fiber sewing, cotton sewing, silk sewing, special use, lock sewing, patchwork, decorative, temari, and other threads, as well as polyester and bobbin threads for embroidery. The company serves apparel, fashion, and related handicraft industries. FUJIX Ltd. was founded in 1921 and is headquartered in Kyoto, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006201550364494324,
+  "fxToUsd": 0.00620732456445694,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

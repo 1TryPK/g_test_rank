@@ -3,8 +3,8 @@
   "name": "Nippon Shindo Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 2330.0,
-  "priceDate": "2026-12-09",
+  "price": 2345.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Nippon Shindo Co., Ltd. engages in the manufacture and sale of copper and brass rods, forgings, and other products. The company offers brass rods and wires, as well as brass alloys. Its products are used in gas equipment, plumbing products, and air conditioners in the housing industry; screws, bolts, and nuts in the auto industry; and connectors for personal computers and audio equipment in the electronics industry. The company was incorporated in 1938 and is headquartered in Sakai, Japan.",
   "publicSince": "",
@@ -700,7 +700,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006199628114700317,
+  "fxToUsd": 0.006207363214343786,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "Shun Wo Group Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.125,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Shun Wo Group Holdings Limited, an investment holding company, undertakes foundation works in Hong Kong. It undertakes excavation and lateral support, socketed H-piling and mini-piling, and pile caps construction works. The company provides its services for construction of resident, and industrial and commercial buildings. Shun Wo Group Holdings Limited was incorporated in 2016 and is headquartered in Sai Wan Ho, Hong Kong.",
   "publicSince": "27/09/2016",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775258719921112,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

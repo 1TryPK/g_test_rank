@@ -3,8 +3,8 @@
   "name": "Amuse Group Holding Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.03999999910593033,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Amuse Group Holding Limited, an investment holding company, designs, markets, distributes, and sells toys and related products in Hong Kong, Japan, Mainland China, the United States, Taiwan, South Korea, Germany, Italy, Australia, and internationally. It operates through three segments: Sales of Original Design Manufacturer (ODM) Toys; Distribution of Imported Toys and Related Products; and Sales of Own Licensed Toys and Related Products. The company offers various premium and general class figures based on third party owned ACG characters; and other related products, such as pens and hair ties. It also provides agency services, including engineering and management consultancy, progress monitoring, and quality assurance services. The company sells its products to toy licensees or toy intermediaries, as well as distributors under the SEN-TI-NEL, TOPI, and FLAME TOYS brands. Amuse Group Holding Limited was founded in 2004 and is headquartered in Tsuen Wan, Hong Kong.",
   "publicSince": "30/05/2018",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775960564613342,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "Macau E&M Holding Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.3700000047683716,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Macau E&M Holding Limited, an investment holding company, provides electrical and mechanical (E&M) engineering works, and maintenance and repair services in Macau. The company engages in the supply and installation of low voltage systems; heating, ventilation, and air-conditioning systems; extra low voltage system works; testing and commissioning services; and management and monitoring of quality and delivery of E&M engineering services works. It also offers repair and maintenance services for property and hospitality facilities, including hotels and entertainment resorts. Macau E&M Holding Limited was founded in 2011 and is headquartered in Macau.",
   "publicSince": "10/09/2020",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775488197803497,
+  "fxCurrToFill": 1.029908729156955,
+  "fxUpdated": "2026-12-10"
 }

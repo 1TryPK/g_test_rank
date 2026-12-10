@@ -3,8 +3,8 @@
   "name": "Embry Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.210999995470047,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Embry Holdings Limited, an investment holding company, designs, research, develops, manufactures, trades in, and sells ladies lingerie, brassieres, panties, swimwear, sleepwear, and others in Chinese Mainland, Hong Kong, and internationally. The company sells its lingerie products primarily under the EMBRY FORM, FANDECIE, COMFIT, E-BRA, IVU, IADORE, EMBRYKIDS, and LIZA CHENG brands. It also holds trademark and invests in properties. The company sells its products directly to customers through retail outlets comprising concessionary counters and retail stores, as well as through online channel. The company was founded in 1975 and is headquartered in Kwai Chung, Hong Kong.",
   "publicSince": "15/12/2006",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775813043117523,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

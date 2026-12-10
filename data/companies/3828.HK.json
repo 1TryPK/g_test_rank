@@ -3,8 +3,8 @@
   "name": "Ming Fai International Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.6399999856948853,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Ming Fai International Holdings Limited, an investment holding company, engages in the manufacture and trading of hospitality supplies, and trading of operating supplies and equipment in Hong Kong, North America, Europe, China, Australia, other Asia Pacific regions, and internationally. It operates through three segments: Hospitality Supplies Business, OS&E Business, and Health Care and Hygienic Products Business. It offers room and bathing facility products, including body washes, shampoos, conditioners, body lotions, and hand soaps; guest room amenities solutions, such as tea boxes, notepads, trash bins, resin items, acrylic products, umbrellas, protective pads, vanity mirrors, ironing boards, and leather goods; and guest room appliances comprising safe boxes, electronic scales, refrigerators, electric kettles, telephones, hairdryers, irons, flashlights, and players. The company also provides lobby supplies, including signage, luggage carts, ashtray pillars, railing stands, trash bins, and floor mats; cleaning supplies, such as cleaning equipment, tools, and agents; and outdoor furniture comprising leisure chairs, loungers, hammocks, swings, and sun umbrellas. In addition, it provides linens and bedding solutions, including towels, bathrobes, tablecloths, bedsheets, blankets, pillows, work shoes, and accessories; ceramic solutions, such as porcelain sets, teacups, coffee utensils, glazed ceramics, Japanese and Korean ceramics, clay and stone pots, and earthenware; catering solutions comprising buffet stove and table arrangement solutions, catering consumables, and bakery supplies; kitchenware, including cutlery, pots, and Chinese kitchen cookware and utensils; and health care and hygienic products. Further, it is involved in the provision of professional solutions in product design, corporate branding, gifts and premiums, and event management services. Ming Fai International Holdings Limited was founded in 1980 and is headquartered in Tsuen Wan, Hong Kong.",
   "publicSince": "01/11/2007",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775488197803497,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

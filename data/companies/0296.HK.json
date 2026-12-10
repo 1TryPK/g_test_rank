@@ -3,8 +3,8 @@
   "name": "Emperor Entertainment Hotel Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.1979999989271164,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Emperor Entertainment Hotel Limited, an investment holding company, provides hospitality services in Macau and Hong Kong. The company operates hotels under the Grand Emperor Hotel, Inn Hotel, and Emperor Hotel, as well as The Unit Morrison Hill, The Unit Happy Valley, and The Unit Soho and serviced apartments. It also provides hotel entertainment services; hotel and catering services; agency services for gaming operations; management services for hotels and leasing apartments; and leases apartments. In addition, the company leases investment properties; and invests in and holds properties. The company was formerly known as Emperor (China Concept) Investments Ltd. and changed its name to Emperor Entertainment Hotel Limited in January 2005. Emperor Entertainment Hotel Limited is headquartered in Wan Chai, Hong Kong. The company operates as a subsidiary of Emperor Entertainment Hotel Holdings Limited.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775813043117523,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

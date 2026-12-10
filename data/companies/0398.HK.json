@@ -3,8 +3,8 @@
   "name": "Oriental Watch Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 3.369999885559082,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Oriental Watch Holdings Limited, an investment holding company, engages in watch trading business in Hong Kong, the People’s Republic of China, and Macau. It is also involved in holding and investing in properties, and securities investment activities. The company sells watches through retail and online stores under the Alba, Alfex, Alpina, ARMIN STROM, Arnold & Son, Ball, Baume & Mercier, Bedat & Co., Behrens, Bell & Ross, Bianchet, Breitling, Bremont, BVLGARI, Casio, Charles Girardier, Charriol, Christiaan van der Klaauw, Chronoswiss, Citizen, Corum, Credor, CZAPEK, Elmer Ingo, Emporio Armani, Ernest Borel, Erwin Sattler, Eterna, Faberge, Fendi, Franck Muller, Frederique Constant, GIRARD-PERREGAUX, Glashütte Original, Grand Seiko, and Grovana brands. It also sells its products under the H. Moser & Cie., HAUTLENCE, IKEPOD, Ingersoll, JEAN D'EVE, Juvenia, Juvet, Laine, Laurent Ferrier, Leonard, Longines, Louis Erard, Maurice Lacroix, Memorigin, Mido, Montblanc, Moritz Grossmann, Movado, NOMOS Glashütte, NORMANA, Oris, Parmigiani Fleurier, Rolex, Raymond Weil, Romago, Sacom, Sarcar, Schwarz Etienne, Seiko, SevenFriday, Sultana, Tag Heuer, Tissot, Tudor, TW STEEL, Ulysse Nardin, Versace, VICTORINOX Swiss Army, and Zenith brands. Oriental Watch Holdings Limited was founded in 1961 and is based in Central, Hong Kong.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775471806526184,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

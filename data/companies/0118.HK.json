@@ -3,8 +3,8 @@
   "name": "Cosmos Machinery Enterprises Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.14800000190734863,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Cosmos Machinery Enterprises Limited, an investment holding company, manufactures and sells machineries in Hong Kong, Mainland China, other Asia-Pacific countries, North America, and Europe. It operates in four segments: Trading of Industrial Consumables; Processing and Manufacturing of Plastic Products; Manufacturing of Machinery; and Machinery Leasing. The company manufactures and sells injection molding, extrusion line, rubber injection molding, and hydraulic press machines that are used in various applications, such as automobile, construction, telecommunications, food packaging, and household appliances. It is also involved in processing of plastic food packaging; processing of plastic components for home appliances; and manufacturing of mannequins and display items. Cosmos Machinery Enterprises Limited was founded in 1958 and is headquartered in Cheung Sha Wan, Hong Kong.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277645081281662,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

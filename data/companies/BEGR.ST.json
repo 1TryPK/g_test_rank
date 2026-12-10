@@ -3,8 +3,8 @@
   "name": "BE Group AB (publ)",
   "currency": "SEK",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 24.299999237060547,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "BE Group AB (publ) operates as a trading and service company in steel, stainless steel, and aluminum products in Sweden, Poland, Finland, and Baltics. The company provides long steel products, including beams, hollow sections, bars, and tubes; flat steel products, such as plates and sheets in various forms comprising hot-rolled, cold-rolled, or metal-coated; and engineering steel products, consisting of alloyed and unalloyed structural steel surface modified bars, and hollow bars. It also offers stainless steel, such as plates, sheets, bars, tubes, and tube parts; reinforcement steel and reinforcement mesh products; and aluminum products, including plates, sheets, profiles, bars and tubes. In addition, the company provides production services, including cutting and sawing, blasting and painting drilling, deburring and threading of beams and profiles, gas and plasma cutting of heavy plate, cutting and slitting of strip and thin plate, ready-to-install reinforcement and welded reinforcement, post-processing, and processing in collaboration with partners; and material advice, logistics solutions, IT services that comprising web-based e-commerce, EDI, digital notifications, connection to monitor ERP, and electronic invoices. It offers its products through distributors and value-adding production services primarily to construction and manufacturing industries. BE Group AB (publ) was founded in 1868 and is headquartered in Malmö, Sweden.",
   "publicSince": "23/11/2006",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.09675194323062897,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "Cofidur S.A.",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 266.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Cofidur S.A., together with its subsidiaries, provides electronics subcontracting services in France, rest of Europe, the United States, and internationally. The is involved in the manufacturing of electronic and electromechanical assemblies and sub-assemblies; and cutting, stripping, crimping and marking cords and cables in stranded or ribbon form for production of enclosures, cabinets, and special wiring. It also engages in the assembly, parameterization, and adjustment for integrations; and study, design, and production of custom-built functional and in situ electronic test benches. In addition, the company offers electronic solutions. The company was incorporated in 1966 and is headquartered in Laval, France.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0882576704025269,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

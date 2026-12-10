@@ -3,8 +3,8 @@
   "name": "Crest Nicholson Holdings plc",
   "currency": "GBP",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 33.54999923706055,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Crest Nicholson Holdings plc engages in building residential homes in the United Kingdom. It develops and sells apartments, houses, and commercial properties. The company was founded in 1963 and is headquartered in Addlestone, United Kingdom.",
   "publicSince": "13/02/2013",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.3038829565048218,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

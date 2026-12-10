@@ -3,8 +3,8 @@
   "name": "Terasaki Electric Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 3405.0,
-  "priceDate": "2026-12-09",
+  "price": 3445.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Terasaki Electric Co.,Ltd. manufactures and sells marine and industrial systems, circuit breakers, and medical devices in Japan, Asia, and Europe. The company offers power distribution systems, control and monitoring systems, medical equipment, energy-saving and environment-friendly systems, crew education and training systems, onboard data platforms, and marine computers; industrial power distribution control and cogeneration systems; circuit breakers, such as moulded cases, air, multi-cable transit, and other products; and develops, designs, and manufactures medical equipment and clinical testing equipment. It also offers starter panels; and manufactures and sells electrical equipment, such as low-voltage circuit breakers, including low-voltage molded circuit breakers, air circuit breakers, and earth leakage circuit breakers used in buildings, factories, and ships. In addition, the company provides retrofit solution and lifecycle services for electrical equipment, as well as engineering services in power distribution and control for marine, railway, and industrial applications. Terasaki Electric Co.,Ltd. was founded in 1923 and is headquartered in Osaka, Japan.",
   "publicSince": "20/03/2007",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006201011594384909,
+  "fxToUsd": 0.006207016296684742,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

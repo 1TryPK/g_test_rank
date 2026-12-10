@@ -3,8 +3,8 @@
   "name": "Lion Asiapac Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.25999999046325684,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Lion Asiapac Limited provides solutions for metal roofing and wall cladding in Malaysia. It operates through Supply of Roofing Solution, Trading, and Investment Holding segments. The company is involved in trading of consumables for steel product manufacturing and mining equipment, scrap metal, roofing materials, and construction and roofing works; and manufactures and sells galvanized iron and colored galvanized iron roofing sheets. It also engages in trading of mining equipment, supporting mining operations, and related industries, as well as minerals-exploration activities, including iron ore and gold projects. The company was formerly known as Metal Containers Limited and changed its name to Lion Asiapac Limited in 1996. Lion Asiapac Limited was incorporated in 1968 and is based in Singapore.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7741256356239319,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

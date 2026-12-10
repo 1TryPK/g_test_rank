@@ -3,8 +3,8 @@
   "name": "ClearOne, Inc.",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 3.9800000190734863,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "ClearOne, Inc. does not have significant operations. Previously, the company was engaged in the design, development, and marketing of professional audio conferencing, microphone, and video collaboration solutions. ClearOne, Inc. was incorporated in 1983 and is headquartered in Salt Lake City, Utah.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "Nippecraft Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.028999999165534973,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Nippecraft Limited, together with its subsidiaries, engages in trading and sourcing of recycled waste, chemicals, papers, paper bags, pulp, and other related materials. The company operates through two segments, Stationery Business and Trading Business. It also designs, develops, manufactures, markets, and sells diaries/planners, journals, notebooks, organizers and refills, compendiums/conference folders, calendars, and other stationery products for the office, home, and school environment. The company offers its products under the Collins, Debden, and Jumble & Co. brands. In addition, it supplies paper-based stationery products. The company operates in the Asia Pacific, Europe, the United Kingdom, and internationally. Nippecraft Limited was incorporated in 1977 and is headquartered in Singapore.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7741196155548096,
+  "fxCurrToFill": 0.7741196155548096,
+  "fxUpdated": "2026-12-10"
 }

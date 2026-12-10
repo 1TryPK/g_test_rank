@@ -3,8 +3,8 @@
   "name": "Hyfusin Group Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.35499998927116394,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Hyfusin Group Holdings Limited, an investment holding company, engages in the design, manufacture, and sale of candle products in the Hong Kong, Vietnam, United States, the United Kingdom, and internationally. The company offers daily-use, scented, and decorative candles, as well as other products, such as diffusers. It serves department store operators and buying agents. The company was incorporated in 2017 and is headquartered in Aberdeen, Hong Kong. Hyfusin Group Holdings Limited is a subsidiary of AVW International Limited.",
   "publicSince": "18/07/2018",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277550458908081,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "Bertrandt Aktiengesellschaft",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 7.880000114440918,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Bertrandt Aktiengesellschaft provides engineering services. It operates through three segments: Digital Engineering, Physical Engineering, and Electrical Systems/Electronics. The Digital Engineering segment includes vehicle development services. The Physical Engineering segment undertakes business activities related to the testing and validation of and with physical component parts, components, systems and the vehicles. The Electrical Systems/Electronics segment manages software solutions, autonomous mobility, smart infotainment systems, alternative drive solutions, and strong virtual testing expertise. The company also engages in the testing, planning, project management, and CAD activities. It serves automotive, aerospace, mechanical and plant engineering, electrical, energy, and medical engineering sectors. It operates in approximately 50 locations in Germany, rest of Europe, Asia, Africa, and the United States. The company was founded in 1974 and is based in Ehningen, Germany.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.088139295578003,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "Sylvania Platinum Limited",
   "currency": "GBP",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 72.80000305175781,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Sylvania Platinum Limited, together with its subsidiaries, operates as a producer of platinum group metals including platinum, palladium, and rhodium, and chrome in South Africa. It operates through Sylvania Dump Operations, Exploration Projects, and Joint Venture segments. It holds interests in the Sylvania Dump Operations that comprises six tailings operational plants located in the Western and Eastern Limbs of Bushveld Igneous Complex in South Africa, and various mineral asset development projects, including Volspruit and Far Northern Limb projects located on the Northern Limb of the Bushveld Igneous Complex in South Africa. Sylvania Platinum Limited was founded in 2007 and is based in Hamilton, Bermuda.",
   "publicSince": "08/02/2001",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.3039679527282715,
+  "fxCurrToFill": 1.3039679527282715,
+  "fxUpdated": "2026-12-10"
 }

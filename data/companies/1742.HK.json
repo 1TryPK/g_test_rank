@@ -3,8 +3,8 @@
   "name": "HPC Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.14399999380111694,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "HPC Holdings Limited, an investment holding company, engages in civil engineering, general building construction, and upgrading works in Singapore. The company provides construction services as a contractor and subcontractor services for public and private sectors, as well as industrial, logistics and warehouse, infrastructure, and residential and commercial construction projects. It also offers contractor services to design and build projects for commercial and industrial buildings, such as logistics and warehouse facilities, factories, offices, workshops and car parks, and nursing homes. In addition, the company provides subcontractor services comprising upgrading of housing development board (HDB) flats and construction of MRT and train stations, schools, factories, tunnels, railways, expressways, and highways. Further, it offers engineering design and consultancy services; and is involved in the retail sale of aquarium fish. HPC Holdings Limited was founded in 2004 and is headquartered in Singapore.",
   "publicSince": "10/05/2018",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277550458908081,
+  "fxCurrToFill": 0.16503907347846744,
+  "fxUpdated": "2026-12-10"
 }

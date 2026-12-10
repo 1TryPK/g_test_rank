@@ -4,7 +4,7 @@
   "currency": "JPY",
   "unitMultiplier": 1000000,
   "price": 753.0,
-  "priceDate": "2026-12-09",
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "CLIP Corporation engages in the education and sports businesses in Japan. The company operates through: Education Business, Sports Business, Food and Beverage Business, and Lifelong Education business segments. It operates tutoring centers for elementary, junior, and high school students. The company also provides soccer classes for preschoolers and elementary school students; voice training classes and Korean language classes; bento box delivery services; and employment support services. In addition, it engages in real estate activities, as well as other business activities. The company was incorporated in 1981 and is headquartered in Nagoya, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006201550364494324,
+  "fxToUsd": 0.00620732456445694,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

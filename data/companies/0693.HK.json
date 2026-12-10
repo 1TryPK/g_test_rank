@@ -3,8 +3,8 @@
   "name": "Tan Chong International Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 1.2000000476837158,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Tan Chong International Limited, an investment holding company, provides vehicles and related spare parts in Singapore, Taiwan, the People’s Republic of China, Japan, Thailand, and internationally. It operates through Motor Vehicle Distribution and Dealership; Heavy Commercial Vehicle and Industrial Equipment Distribution; Property Rentals and Development; Transportation; and Other Operations segments. The company distributes various models of Nissan and Subaru passenger cars; Nissan light commercial vehicles; heavy commercial vehicles and industrial equipment; and various brands of forklift trucks. It also engages in the development and rental of various investment properties; rental of machinery; general cargo business; rental and leasing of equipment; trading of spare parts; auction site operation business; and leasing and sale of motor vehicles, as well as provides vehicle logistics services to vehicles manufacturers, as well as human resource management services to transportation business; and generates and sells electricity through various sources, such as solar power. In addition, the company manufactures vehicle seats; and offers auto leasing, capital and equipment financing, motor vehicle repair and maintenance, commercial loan, hire purchase financing, insurance agency, and workshop services. Tan Chong International Limited was founded in 1957 and is based in Wan Chai, Hong Kong.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277509480714798,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

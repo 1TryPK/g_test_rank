@@ -3,8 +3,8 @@
   "name": "Federal International (2000) Ltd",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.3400000035762787,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Federal International (2000) Ltd, an investment holding company, operates as an integrated service provider and procurement specialist in the oil and gas, and energy industries. It operates through Trading; Manufacturing/Design/Research and Development; Marine Logistics; and Corporate and Others. The company engages in the supply of assembly and distribution of flowline control products; the distribution of oilfield drilling equipment for use on onshore and offshore rigs and drilling platforms; and the provision of complete fire protection and detection systems, as well as electrical products for the power, marine, coal mining, oil and gas, petrochemical, and pharmaceutical industries. It is also involved in the research, development, design, and manufacture of flowline control products, high pressure and temperature valves, and related oilfield products; the chartering of vessels to the offshore oil and gas, and other related industries; the operation and maintenance of oil and gas facility services; the procurement and construction projects of wastewater treatment facility; and the provision of wastewater treatment services to the end-users. In addition, the company engages in the installation supervision of fire protection systems and related products; hardware merchant; and offshore marine project activities. It operates in Indonesia, Japan, the People’s Republic of China, Singapore, Thailand, the United Kingdom, Vietnam, Malaysia, the Philippines, South Korea, United States of America, and internationally. Federal International (2000) Ltd was founded in 1974 and is based in Singapore.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7740716934204102,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "Hock Lian Seng Holdings Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.24500000476837158,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Hock Lian Seng Holdings Limited, an investment holding company, primarily provides civil engineering services to public and private sectors in Singapore. The company operates through three segments: Civil Engineering, Properties Development, and Properties Investment. The Civil Engineering segment engages in infrastructure construction and civil engineering works for bridges, expressways, tunnels, and other infrastructure works for government and government related bodies. The Properties Development segment develops properties in the residential and industrial sectors. The Properties Investment segment invests in properties for renting and/or for capital appreciation and others. The company offers mass rapid transit, port facilities, water and sewage facilities. Hock Lian Seng Holdings Limited was founded in 1969 and is based in Singapore.",
   "publicSince": "18/12/2009",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7740896940231323,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

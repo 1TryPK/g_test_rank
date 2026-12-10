@@ -3,8 +3,8 @@
   "name": "NTT System S.A.",
   "currency": "PLN",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 20.600000381469727,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "NTT System S.A. manufactures and sells desktop computers in Poland. The company markets desktops under its own brand and under commissioned brands. It also offers computers, laptops, smartphones, servers, accessories, smartwatches, components, and peripherals; and provides IT assistance services, computer rental services, and technologies for real estate market, as well as sells its products online. In addition, the company offers tournament machines and gaming accessories under HIRO brand. It markets its products to businesses, institutions, and individuals. NTT System S.A. was founded in 2004 and is headquartered in Warsaw, Poland.",
   "publicSince": "11/04/2007",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.2448759526014328,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

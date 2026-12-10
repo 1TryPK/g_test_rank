@@ -3,8 +3,8 @@
   "name": "Sinomax Group Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.11599999666213989,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Sinomax Group Limited, an investment holding company, develops, manufactures, and sells health and wellness products. The company offers visco-elastic pillows, mattress toppers, and polyurethane foam mattresses under the SINOMAX, Spa Supreme, ComforZen, Dream Serenity, Zeopedic, Customizer, Dormeo Octaspring, Kids Pedic, Design, XCOR, Cradlez, Zleepy, Sharper Image, Awaken, Homedics, and Tung Ah brand names. It also engages in the retail and wholesale of health and household products; and provision of treasury management services. It sells its products through self-operated stand-alone retail shops and concession counters in department stores, as well as Internet. The company operates in the People’s Republic of China, Hong Kong, and Macau; the United States, and other North American countries; and Europe and internationally. The company was founded in 2000 and is headquartered in Kowloon Bay, Hong Kong. Sinomax Group Limited is a subsidiary of Sinomax Enterprises Limited.",
   "publicSince": "09/07/2014",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775258719921112,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

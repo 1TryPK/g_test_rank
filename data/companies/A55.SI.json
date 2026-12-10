@@ -3,8 +3,8 @@
   "name": "Asia Enterprises Holding Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.11299999803304672,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Asia Enterprises Holding Limited, an investment holding company, distributes steel products to industrial end-users in Singapore, Indonesia, Malaysia, and internationally. Its products include shipbuilding plates and high tensile plates; hot-rolled plates and chequered plates; wide-flanged beams; bulb flats; channels; equal angles, unequal angles, and inverted angles; round, square, and flat bars; hollow sections; seamless and ERW API grade pipes; and serrated galvanized gratings. The company also offers processed steel materials, including cold-rolled steel, electro-galvanized steel, hot-dipped galvanized steel, stainless-steel, and hot-rolled pickled and oiled coils/sheets. The company serves marine and offshore; oil and gas; construction; engineering and fabrication; metal stamping; and manufacturing industries. Asia Enterprises Holding Limited was founded in 1961 and is based in Singapore.",
   "publicSince": "31/08/2005",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7740656733512878,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

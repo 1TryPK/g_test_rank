@@ -3,8 +3,8 @@
   "name": "GigaMedia Limited",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 1.3250000476837158,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "GigaMedia Limited, together with its subsidiaries, provides digital entertainment services in Taiwan, Hong Kong, and Macau. The company owns and operates FunTown, a digital entertainment portal that offers mobile and browser-based casual games, as well as provides services, such as player clubs, tournaments, avatars, friends and family messenger and online chatting systems, customer service, mobile platform, and customer platform. It also offers MahJong, a traditional Chinese tile-based game; casual card and table games; online card games; and chance-based games, including bingo, lotto, horse racing, Sic-Bo, slots, and other simple casual games. In addition, the company provides role-playing and sports games, including Tales Runner, a multi-player online obstacle running game; and Yume 100, a story-based game that targets female players. GigaMedia Limited was founded in 1998 and is headquartered in Taipei, Taiwan.",
   "publicSince": "17/02/2000",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

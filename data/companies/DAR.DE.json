@@ -3,8 +3,8 @@
   "name": "DATRON AG",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 10.800000190734863,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "DATRON AG designs, develops, manufactures, and distributes milling machines and tools worldwide. The company offers automation products, including automatic doors, interfaces to internal hardware and external automation, and software interfaces and solutions; CNC accessories and technologies, such as tool changers, sensor systems, vision systems, cooling/lubrication systems, clamping systems, axes extensions, chip/dust disposal products, and machine accessories and consumables; and CNC milling, dental milling, dispensing, and new and used dispensing machines. It provides dispensing systems; fuel cell components, includes end plates, current collectors, bipolar plate seals, and acrylic cover plates; and dispensing accessories, spray heads, dispensing nozzle adjustment, sensors, workpiece sensors, and filling level sensors, as well as software products. In addition, the company offers industry milling tools, such as balanced reamer, crosscutter, MKD milling cutter, torus cutter, face radius, drilling tools, engraving tool, molding tool, thread milling cutter, deburring tool, insert tool, reamer, and foam cutter; various dental milling tools; tool accessories, comprising VacuCards, clamping systems, cooling lubricants, service-set for HF-spindles, changing stations, stop rings and insertion tools, spray cans and brackets, sliding nuts and centering bushes; and regrinding services. The company was formerly known as DATRON-Electronic GmbH and changed its name to DATRON AG in 2008. DATRON AG was founded in 1969 and is based in Ober-Ramstadt, Germany.",
   "publicSince": "11/04/2011",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0882576704025269,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

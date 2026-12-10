@@ -3,8 +3,8 @@
   "name": "Consorcio ARA, S. A. B. de C. V.",
   "currency": "MXN",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 5.21999979019165,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Consorcio ARA, S. A. B. de C. V., together with its subsidiaries, engages in designing, promoting, building, and selling housing developments for social, medium, residential, industrial, and tourist interest in Mexico. It is involved in the purchase and sale of land; and the leasing of shopping centers, single centers, and mini shopping centers. Consorcio ARA, S. A. B. de C. V. was founded in 1977 and is based in Mexico City, Mexico.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.050546661019325256,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "K-Fast Holding AB (publ)",
   "currency": "SEK",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 9.399999618530273,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "K-Fast Holding AB (publ), together with its subsidiary, operates as a project development company in Sweden. It operates in two segments, Property Management and Construction. The company constructs residential and commercial premises, community services properties, and industrial and logistics buildings. It is also involved in the production of prefabricated concrete frames; business development; design, production and installation of prefabricated structures; and procurement, purchasing, and construction management for the development of concept buildings. In addition, the company manages properties. Its property portfolio includes low-rise, lateral low-rise, apartment blocks, and K-Commercial concept building; and building for rental apartments, as well as commercial premises. K-Fast Holding AB (publ) was founded in 2010 and is headquartered in Hässleholm, Sweden.",
   "publicSince": "28/11/2019",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.09675194323062897,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

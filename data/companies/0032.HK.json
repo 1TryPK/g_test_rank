@@ -3,8 +3,8 @@
   "name": "The Cross-Harbour (Holdings) Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 6.349999904632568,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "The Cross-Harbour (Holdings) Limited, an investment holding company, engages in motoring school operation, treasury management, securities investment, and electronic toll collection operation businesses in Hong Kong. It operates through Motoring School Operations, Electronic Toll Operations, and Treasury Management segments. The Motoring School Operations segment operates designated driving training centers. Its Electronic Toll Operations segment provides toll collection services for HKeToll, telematics services, intelligent transportation and surveillance system solutions, and smart city services solutions. The Treasury Management segment manages an investment portfolio, including unlisted funds, equity securities, debt securities, and cash and bank deposits. The company also offers consultancy and money lending services. In addition, it holds properties and yachts. The Cross-Harbour (Holdings) Limited was incorporated in 1965 and is based in Wan Chai, Hong Kong.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775960564613342,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

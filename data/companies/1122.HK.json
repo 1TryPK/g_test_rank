@@ -3,8 +3,8 @@
   "name": "Qingling Motors Co., Ltd.",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.3199999928474426,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Qingling Motors Co., Ltd., together with its subsidiaries, produces and sells trucks under the Isuzu brand in the People's Republic of China and internationally. It operates through Light-Duty Trucks and Chassis; Pick-Up Trucks and Chassis; Medium and Heavy-Duty Trucks and Chassis; and Automobile Parts, Accessories and Others segments. The company offers light, medium, and heavy-duty trucks; pick-up trucks; and chassis, automobile parts, accessories, and other products. It also engages in the production of molds for manufacturing automobile parts; and automobile retailing and after-sales services. The company exports its products. The company was incorporated in 1995 and is based in Central, Hong Kong. Qingling Motors Co., Ltd. operates as a subsidiary of Qingling Motors (Group) Co. Ltd.",
   "publicSince": "16/08/1994",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775258719921112,
+  "fxCurrToFill": 0.8525441040045751,
+  "fxUpdated": "2026-12-10"
 }

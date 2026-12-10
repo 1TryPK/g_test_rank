@@ -3,8 +3,8 @@
   "name": "Green Power Group Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.1379999965429306,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Green Power Group Limited, an investment holding company, engages in the provision of design and build solutions for building maintenance unit (BMU) system works Hong Kong, Macau, New Zealand, and internationally. The company’s activities include design, preparation of shop drawings and structural calculations, procurement of building materials and BMU systems, installation and logistics arrangement services, on-site project supervision, post-completion maintenance services, and project management services. It also develops, designs, produces, and sells new energy generation and energy storage system. In addition, the company provides services from sales of electricity; provision of electricity trading services; solar energy generation system consulting services; and professional technical services for renewable energy solutions. The company was formerly known as Acme International Holdings Limited and changed its name to Green Power Group Limited in August 2026. The company was founded in 1989 and is headquartered in Central, Hong Kong.",
   "publicSince": "07/11/2019",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277550458908081,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

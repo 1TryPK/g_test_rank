@@ -3,8 +3,8 @@
   "name": "Viscom SE",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 7.880000114440918,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Viscom SE develops, manufactures, and sells inspection systems for industrial production applications in Europe, the United States, and Asia. The company offers products for solder paste inspection, optical inspection, X-ray inspection, conformal coating inspection, battery inspection, and bond inspection, as well as software solutions. It also provides application and customer support, training, maintenance, and reconstruction and modernization services. Viscom SE was founded in 1984 and is headquartered in Hanover, Germany. Viscom SE operates as a subsidiary of HPC Vermögensverwaltung GmbH.",
   "publicSince": "09/05/2006",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0882576704025269,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "Card Factory plc",
   "currency": "GBP",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 77.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Card Factory plc operates as a specialist retailer of cards, gifts, and celebration essentials in the United Kingdom, South Africa, Republic of Ireland, the United States, and internationally. It operates through four segments: Stores, Digital, Wholesale partnerships, and Printcraft. The company offers greeting cards and gifts through cardfactory stores, cardfactory online, and network of third-party retail partners; and personalised cards and gifts through online retailer, as well as manufacture and sell greeting cards and personalised gifts through its stores and digital businesses. It also provides printers; sells gift bags, tags, wrapping, packaging, and gifts; and operates as a property company. The company offers its products through various retail locations, as well as through its websites, such as cardfactory.co.uk and gettingpersonal.co.uk. Card Factory plc was founded in 1992 and is headquartered in Wakefield, the United Kingdom.",
   "publicSince": "15/05/2014",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.3038829565048218,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

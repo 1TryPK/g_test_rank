@@ -3,8 +3,8 @@
   "name": "North Media A/S",
   "currency": "DKK",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 46.900001525878906,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "North Media A/S develops and operates platforms for transactions between businesses and consumers in Denmark, Sweden, and Norway. It operates NejTak+ that allows its consumers to receive selected advertisements and catalogues in mailbox; provides package printed materials; and distributes weekly newspapers, and paper leaflets and local newspapers to retail and e-commerce businesses. The company also offers portals for rental housing, such as BoligPortal, BostadsPortal, and Boligmanager to tenants, landlords, property developers and brokers, and others, as well as MineTilbud that provides access to purchase-ready consumers; Dayli, which supports the distribution of offers across digital sales channels and physical stores; and Publisher that creates and publishes digital content. In addition, it provides supplies and services related to digital access systems for locked apartment buildings and private homes, home care, distributors, and property managers. In addition, it develops digital tool for electricity grid balancing. The company was formerly known as Søndagsavisen A/S and changed its name to North Media A/S in April 2010. North Media A/S was founded in 1965 and is headquartered in Soborg, Denmark.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.14558519423007965,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

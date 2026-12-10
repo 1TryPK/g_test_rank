@@ -3,8 +3,8 @@
   "name": "Krakchemia S.A.",
   "currency": "PLN",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.09679999947547913,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Krakchemia S.A. engages in the chemical product trading in Poland and internationally. The company operates through Wholesale and Other Activities segments. It offers plastic raw materials, such as polyethylene, polypropylenes, styrene fibers, constructions plastics, mineal fillers, masterbatches, and assisting agents; as well as raw materials and chemical reagents. The company was formerly known as KrakChemia – Hurt S.A. and changed its name to Krakchemia S.A. in November 2004. Krakchemia S.A. was founded in 1945 and is headquartered in Kraków, Poland.",
   "publicSince": "22/08/2007",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.2448759526014328,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

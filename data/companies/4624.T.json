@@ -4,7 +4,7 @@
   "currency": "JPY",
   "unitMultiplier": 1000000,
   "price": 3985.0,
-  "priceDate": "2026-12-09",
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Isamu Paint Co., Ltd. manufactures and sells paints, solvents, and building materials in Japan. The company provides automotive, general purpose and industrial, and architectural paint products; and aerosol products. It also manufactures and sells painting machinery, equipment, and rooms, as well as raw materials; designs, constructs, and contracts waterproofing and painting works; and leases and manages real estate properties. Isamu Paint Co., Ltd. was founded in 1927 and is headquartered in Osaka, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006201550364494324,
+  "fxToUsd": 0.00620732456445694,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "Maxcom S.A.",
   "currency": "PLN",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 5.260000228881836,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Maxcom S.A., together with its subsidiaries, engages in the production and distribution of consumer electronics products in Poland, Europe, and internationally. It offers phones and smartphones; smartwatches and sports bands; smart rings; payment devices; televisions; GSM accessories, including batteries, cases, protective foils, USB cables, and headsets; laptops; audio devices, such as walkies-talkies, headphones, and wireless speakers; photovoltaic products comprising small household appliances, cleaning robots and accessories, desk lamps and touch light switches, and intelligent thermostatic heads; scooters and electric bicycle drives; car audio; electronic translators; and other products. The company also provides warranty and post-warranty; transport; and rental services. It sells its products under the Aiwa, BijouWatch, Dirt Devil, Ecowatch, Fanttik, Fossibot, Kospet, Lenovo, Motorola, and NowGo brand names. The company was formerly known as Maxcom Spólka z o.o. and changed its name to Maxcom S.A. in February 2012. Maxcom S.A. was incorporated in 2012 and is headquartered in Tychy, Poland.",
   "publicSince": "28/06/2017",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.2448759526014328,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

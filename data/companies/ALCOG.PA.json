@@ -3,8 +3,8 @@
   "name": "Cogra 48 Société Anonyme",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 6.659999847412109,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Cogra 48 Société Anonyme engages in manufacturing wood pellets in France and internationally. It also offers Harman pellet stoves and wood pellet boilers; services, such as consulting, project planning, and assistance in project management; and technical advice, boiler room layout, project design and dimensioning, power and distribution study, silo design study, and supply services. The company was founded in 1982 and is headquartered in Mende, France.",
   "publicSince": "21/11/2011",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0882576704025269,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

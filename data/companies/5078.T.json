@@ -3,8 +3,8 @@
   "name": "CEL Corporation",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 4670.0,
-  "priceDate": "2026-12-09",
+  "price": 2335.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "CEL Corporation provides consulting services on land utilization. The company also engages in the design and construction, civil engineering works; property management, building leasing, and management and operations; buying, selling, leasing, and exchange of real estate, and the agency and brokerage; and building renovation and maintenance. In addition, it is involved in the business related to manufacturing and processing of steel components and materials for construction, operates non-life insurance agency business and life insurance solicitation business; and provision of apartment management services, as well as engages in holding, managing, investing in, and trading securities. Further, the company is involved in information processing, information provision, advertising, publicity, and information and communication services. CEL Corporation was incorporated in 1993 and is headquartered in Tokyo, Japan.",
   "publicSince": "11/03/2022",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006200819741934538,
+  "fxToUsd": 0.006207440048456192,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

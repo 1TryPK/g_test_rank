@@ -3,8 +3,8 @@
   "name": "Tandem Group plc",
   "currency": "GBP",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 165.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Tandem Group plc designs, develops, distributes, and retails of sports, leisure, and mobility products in the United Kingdom. It operates in four segments: Toy, Sports & Leisure, Bicycles, and Home & Garden. The company offers bicycles and accessories under the Amflow, Boss, Claud Butler, Dashel, Dawes, Elswick, Falcon, Gocycle, Hoy, Orbea, Pure, Swytch, Squish, Tern, Trek, Whyte, VanMoof, and Zombie brands; football training products under the Kickmaster name; golf products under the Ben Sayers and Pro Rider brands; and garden and homewares products under the Airwave, Airwave Four Seasons, Garden Trading, Greenhurts, and Jack Stonehouse brand names. It also provides outdoor play products under the Airwave and Hedstrom brands; and snooker, pool, and table sports products under the Pot Black brand. In addition, the company offers wheeled toys under the Barbie, Batman, Bing, Bluey, CoComelon, Disney Frozen, Disney Junior Mickey, Disney Junior Minnie, Disney Moana, Disney Princes, Disney Stitch, Disney Winnie the Pooh, Dora, Gabby’s Dollhouse, Hey Duggee, Jurassic World, Li-Fe, L.O.L. Surprise!, Marvel Avengers, Marvel Spider-Man, Marvel Spidey and His Amazing Friends, Minions, Monster High, MoVe, MoVe Squishles, MoVe Pet2go, Nerf, Paw Patrol, Peppa Pig, Star Wars, Superman, Sonic The Hedgehog, SpongeBob SquarePants, Stunted, Teenage Mutant Ninja Turtles, Thomas & Friends, Transformers, Unicorn Academy, Wired, and Wicked brand names. The company was incorporated in 1958 and is headquartered in Birmingham, the United Kingdom.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.3039679527282715,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

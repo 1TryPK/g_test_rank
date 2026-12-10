@@ -3,8 +3,8 @@
   "name": "Amica S.A.",
   "currency": "PLN",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 42.04999923706055,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Amica S.A. engages in the production and sale of electric and gas household appliances in Poland and internationally. It provides freestanding cookers, built-in cookers and ovens, wine coolers, drawers, hobs, refrigerators, washing machines, hoods, dryers, dishwashers, microwave ovens, and other kitchen products. The company also offers small household appliances. In addition, it provides consulting and IT services; commercial services; licensing and maintenance services; hotel and catering services; and real estate management services. Further, the company trades in household appliances and generates electricity. It sells its products under the Amica, Hansa, Gram, CDA, and FAGOR brand names. The company was formerly known as Amica Wronki S.A. and changed its name to Amica S.A. in August 2016. Amica S.A. is headquartered in Wronki, Poland.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.24484899640083313,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

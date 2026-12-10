@@ -3,8 +3,8 @@
   "name": "Polytec Holding AG",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 3.740000009536743,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Polytec Holding AG, together with its subsidiaries, develops, manufactures, and sells plastic solutions for passenger cars and light commercial vehicles, commercial vehicles, and smart plastic and industrial applications in Austria. It offers plastic and new mobility products, including reusable logistic boxes and containers, and infrastructure for e-mobility; truck, bus, and agricultural applications comprising exterior and aerodynamic parts, modules for agricultural machinery, and component systems for trucks; and painted exterior and acoustic solutions, such as bumpers, decorative side elements, aerodynamic and styling components, full body kits, air compressor housing products, and engine covers. The company provides underbody solutions consist of underbody solutions and seat cushion frames; and powertrain and battery solutions, such as high-voltage battery housing, components for electric or conventional vehicles, and component systems for the powertrain. Polytec Holding AG was founded in 1986 and is headquartered in Hörsching, Austria.",
   "publicSince": "27/04/2006",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0882576704025269,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

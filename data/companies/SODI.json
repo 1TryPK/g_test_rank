@@ -3,8 +3,8 @@
   "name": "Solitron Devices, Inc.",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 33.02000045776367,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Solitron Devices, Inc. designs, develops, manufactures, and markets solid-state semiconductor components and related devices primarily for the military and aerospace markets in the United States, Canada, Latin America, Europe, and Australia. It offers a range of bipolar and metal oxide semiconductor (MOS) power transistors; power and control hybrids; junction and power MOS field effect transistors; field effect transistors; and other related products. The company also provides joint army/navy transistors, diodes, and standard military drawings voltage regulators. Its products are used as components of military, commercial, and aerospace electronic equipment, such as ground and airborne radar systems, power distribution systems, missiles, missile control systems, satellites, and space applications, as well as for non-military, scientific, and industrial applications. The company was incorporated in 1959 and is headquartered in West Palm Beach, Florida.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

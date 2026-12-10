@@ -3,8 +3,8 @@
   "name": "MBV International Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.23999999463558197,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "MBV International Limited, an investment holding company, engages in the sourcing, wholesaling, supplying, and marketing of imprintable apparel and gift products in Malaysia and Singapore. It operates through Wholesaling of Imprintable Apparel and Gift Products; and Manufacturing of Imprintable Apparel segments. The company offers a portfolio of imprintable apparel, including t-shirts, uniforms, tops, bottoms, fisherman hats, aprons, coveralls, reversible windbreakers, sweatshirts, vests, windbreakers, corporate and work jackets, caps, towels, apparel for kids, corporate apparel, sportswear, and life wear. It also engages in the import, sale, and distribution of souvenirs and gifts. The company sells its apparel products online. The company was founded in 1995 and is headquartered in Johor Bahru, Malaysia. MBV International Limited operates as a subsidiary of MBV Capital Limited.",
   "publicSince": "07/07/2020",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775488197803497,
+  "fxCurrToFill": 0.5272443793504579,
+  "fxUpdated": "2026-12-10"
 }

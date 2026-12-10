@@ -3,8 +3,8 @@
   "name": "China-Hongkong Photo Products Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.11999999731779099,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "China-Hongkong Photo Products Holdings Limited, together with its subsidiaries, engages in the marketing and distribution of photographic developing and processing (D&P) and printing products in Hong Kong. The company operates through the Merchandise, Service, and Investment segments. It distributes photographic products under the FUJIFILM brand name and skincare products under the Astalift brand name. The company also FUJIFILM House of Photography, an experiential store that includes product trial zones, photography studio, selfie studio, and imaging gift offerings; Fotomax and FOTOMETA, which are retail stores that provide photofinishing and imaging solutions; Emmy, which offers AV solutions for corporate, educational, event, and household spaces; and AV Life, an audio-visual home entertainment and appliance store; PROAUDIO, which distributes audio visual equipment. In addition, the company provides technical services for photographic D&P products, imaging solutions, professional AV advisory, and custom design and installation services. Further, the company holds and invests in properties. The company was founded in 1968 and is based in Tsuen Wan, Hong Kong. China-Hongkong Photo Products Holdings Limited operates as a subsidiary of Searich Group Limited.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277710348367691,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

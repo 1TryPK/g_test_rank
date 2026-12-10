@@ -3,8 +3,8 @@
   "name": "REF Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 1.3200000524520874,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "REF Holdings Limited, an investment holding company, provides financial printing services in Hong Kong. The company provides financial printing services comprising typesetting, proofreading, translation, editing, copywriting, creative design and concept, printing, web submitting, media placement, and distribution services. It also provides printing of listing documents/IPO prospectuses, financial reports, circulars, announcements, compliance documents, corporate brochures, marketing collaterals, and other documents. In addition, the company leases AGM/EGM conference rooms. The company was founded in 2010 and is headquartered in Central, Hong Kong. REF Holdings Limited is a subsidiary of Jumbo Ace Enterprises Limited.",
   "publicSince": "24/09/2015",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775258719921112,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

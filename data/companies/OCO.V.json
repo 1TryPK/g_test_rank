@@ -3,8 +3,8 @@
   "name": "Oroco Resource Corp.",
   "currency": "CAD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.2800000011920929,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Oroco Resource Corp., an exploration stage company, engages in the acquisition and exploration of mineral properties in Mexico. It explores for copper, molybdenum, gold, and silver deposits. The company holds a registered 100% interest in the Santo Tomas Property, covering approximately 9,034 hectares, located in Sinaloa State. It also holds 100% interests in the Xochipala project, which includes the Celia Gene and Celia Generosa contiguous mineral concessions, covering an area of 193 hectares located in Guerrero, and the Salvador property, which covers an area of 100 hectares, also located in Guerrero, Mexico. Oroco Resource Corp. was incorporated in 2006 and is headquartered in Vancouver, Canada.",
   "publicSince": "17/03/2008",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.6995354890823364,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

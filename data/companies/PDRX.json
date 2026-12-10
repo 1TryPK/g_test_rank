@@ -3,8 +3,8 @@
   "name": "PD-Rx Pharmaceuticals, Inc.",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 3.0999999046325684,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "PD-Rx Pharmaceuticals, Inc. engages in the repackaging and distribution of prepackaged pharmaceutical products for the healthcare industry in the United States. The company offers prepackaged medications, such as creams, ointments, ophthalmics, otics, liquids, and suspension products. It also provides packaging services. In addition, the company offers a dispensing platform, a manual dispensing system that provides 10 recordkeeping labels to match the 10 bottle trays as a handling package; and PD-Rx Net, a web-based application designed to track prescriptions filled at the point of care and print prescription labels for prescriptions that are filled onsite. Further, it provides primary care, urgent care, pain management, occupational and orthopedic medicine, bariatric, dental, and other physician dispensing services. The company serves the governmental, commercial, and point-of-care pharmaceutical industry. PD-Rx Pharmaceuticals, Inc. was incorporated in 1986 and is based in Oklahoma City, Oklahoma.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "AdvanSix Inc.",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 13.479999542236328,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "AdvanSix Inc., integrated chemistry company, engages in the manufacture and sale of polymer resins in the United States and internationally. The company offers Nylon 6, a polymer resin, which is a synthetic material used to produce fibers, filaments, engineered plastics, and films. It also provides caprolactam to manufacture polymer resins; ammonium sulfate fertilizers to distributors, farm cooperatives, and retailers; and acetone that are used in the production of adhesives, paints, coatings, solvents, herbicides, and resins. In addition, the company offers intermediate chemicals, including phenol, alpha-methylstyrene, cyclohexanone, oximes, cyclohexanol, and alkyl and specialty amines; and cyclohexanol, sulfuric acid, ammonia, and carbon dioxide, as well as automotive components, water treatment, and pharmaceutical intermediates. It offers its products under the Aegis, Sulf-N, Nadone, Naxol, and EZ-Blox under brand names. The company sells its products directly and through distributors. AdvanSix Inc. was incorporated in 2016 and is headquartered in Parsippany, New Jersey.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

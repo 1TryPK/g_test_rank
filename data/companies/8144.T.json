@@ -4,7 +4,7 @@
   "currency": "JPY",
   "unitMultiplier": 1000000,
   "price": 1234.0,
-  "priceDate": "2026-12-09",
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Denkyo Group Holdings Co.,Ltd. engages in planning and manufacturing of electrical products and household goods. It offers home appliances, daily necessities, and electronic components to electronics retailers, home centers and home improvement stores, mail order companies, and other retailers. The company also engages in the real estate rental business; design and construction of low-voltage equipment; planning and production, event management, and advertising agency, and other services; real estate management, leasing, and parking lot management; non-life insurance agency businesses; and storage, delivery, installation, and repair of home appliances. Denkyo Group Holdings Co.,Ltd. was founded in 1948 and is based in Osaka, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006201550364494324,
+  "fxToUsd": 0.00620732456445694,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

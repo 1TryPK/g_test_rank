@@ -3,8 +3,8 @@
   "name": "Rubicon Technology, Inc.",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 4.880000114440918,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Rubicon Technology, Inc. provides monocrystalline sapphire for applications in optical and industrial systems in North America, Asia, and internationally. The company offers optical and industrial sapphire products in various shapes and sizes, including sheets, rods, tubes, core, ingots, and prisms for a range of end markets comprising defense and aerospace, specialty lighting, instrumentation, sensors and detectors, semiconductor process equipment, electronic substrates, medical, and laser applications. It serves defense subcontractors, industrial manufacturers, fabricators, and resellers. The company was incorporated in 2001 and is based in Bensenville, Illinois.",
   "publicSince": "15/11/2007",
@@ -951,5 +951,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

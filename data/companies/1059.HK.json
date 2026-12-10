@@ -3,8 +3,8 @@
   "name": "Kantone Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.4350000023841858,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Kantone Holdings Limited, an investment holding company, sells and leases system products, software licensing and customisation businesses in the United Kingdom, Germany, the People’s Republic of China, Hong Kong, and Macau. It researches, develops, and trades in cultural products; designs, manufactures, and distributes communication systems and equipment. In addition, the company offers installation and maintenance services. Kantone Holdings Limited was incorporated in 1997 and is based in Kowloon, Hong Kong.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12776286900043488,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

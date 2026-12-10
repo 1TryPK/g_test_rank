@@ -3,8 +3,8 @@
   "name": "Stalprofil S.A.",
   "currency": "PLN",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 8.319999694824219,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Stalprofil S.A. engages in the distribution of steel products in Poland and internationally. The company provides hot rolled profiles, channels, equal-leg angles, unequal angles, and T-bars; cold formed profiles, such as square and rectangular profiles, and channels; flat, round, square, drawn, and ribbed bars, as well as wire rods; and hot and cold rolled plates, and patterned sheets. It offers normal, economical parallel, and wide flange I-beams, as well as W-shape flanges and special economical I-beams; ordinary, economical, and UPE channels; flat, hot rolled roundsteel, and squared bars; and isosceles T-Bars. In addition, the company produces and sells outer anti-corrosive insulation for steel pipes and tubes that are primarily used for the construction of transmission pipelines; and supplies pipes and tubes for gas engineering sector, as well as for fuel industry, heat engineering, water pipelines, sewage systems, and various other areas. Further, it provides steel structures assembly and painting services. Stalprofil S.A. was founded in 1988 and is based in Dabrowa Górnicza, Poland.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.2448669821023941,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

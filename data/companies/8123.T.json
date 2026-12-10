@@ -3,8 +3,8 @@
   "name": "T.Kawabe & Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 1362.0,
-  "priceDate": "2026-12-09",
+  "price": 1363.0,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "T.Kawabe & Co., Ltd. manufactures, sells, imports, and exports handkerchiefs, scarves, mufflers, towels, general merchandise, and textile products. The company operates in two segments, Personal Accessories Business and Fragrance Business. It also manufactures, sells, and imports/exports perfumes. The company was founded in 1923 and is headquartered in Shinjuku, Japan. T.Kawabe & Co., Ltd. is a subsidiary of Ichihiro Co., Ltd.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006201050244271755,
+  "fxToUsd": 0.006207440048456192,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

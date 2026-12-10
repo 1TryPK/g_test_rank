@@ -3,8 +3,8 @@
   "name": "TrickleStar Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.07699999958276749,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "TrickleStar Limited designs and supplies energy optimization products to help consumers reduce energy consumption in their homes and workplaces in the United States and Canada. Its products also protect consumer devices and minimize environmental impact by reducing energy wastage from appliances and consumer electronics. The company offers advanced power strips, surge protectors, energy monitors, USB motion sensors, power switches, portable power stations, Wi-Fi electric water heater controllers, dryer savers, advanced keyboards, and smart thermostats. It also provides operational support services; and develops and sells electrical and energy-saving products. In addition, the company offers light level sensor, timer, motion sensor, and GSA power strips. It serves electric utilities; mechanical, electrical, and plumbing contractors; energy auditors; and energy efficiency programs. The company was founded in 2007 and is headquartered in Kuala Lumpur, Malaysia.",
   "publicSince": "17/06/2019",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7741855978965759,
+  "fxCurrToFill": 0.7741855978965759,
+  "fxUpdated": "2026-12-10"
 }

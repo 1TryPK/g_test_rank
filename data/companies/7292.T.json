@@ -4,7 +4,7 @@
   "currency": "JPY",
   "unitMultiplier": 1000000,
   "price": 6100.0,
-  "priceDate": "2026-12-09",
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Murakami Corporation manufactures and sells rear-view mirrors in Japan, the Rest of Asia, North America, and internationally for automobile manufacturers. The company offers rearview, electronic, and optics mirrors. It also provides heated washers and projection-related products. In addition, the company offers opt-electronics solutions, such as dichroic and half mirror; UV, IR, and dichroic filter; cold mirror, band-pass, half pass, neutral density filter, and trimming filters, as well as Al, Cr, and laser mirrors. Murakami Corporation was founded in 1882 and is headquartered in Shizuoka, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006200819741934538,
+  "fxToUsd": 0.006207440048456192,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-09"
+  "fxUpdated": "2026-12-10"
 }

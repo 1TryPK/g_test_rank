@@ -3,8 +3,8 @@
   "name": "Gielda Praw Majatkowych Vindexus Spolka Akcyjna",
   "currency": "PLN",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 11.949999809265137,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Gielda Praw Majatkowych Vindexus Spolka Akcyjna provides debt management services in Poland. It offers securitization funds; debt recovery services; and debt collection and trading services. Gielda Praw Majatkowych Vindexus Spolka Akcyjna was founded in 1995 and is headquartered in Warsaw, Poland.",
   "publicSince": "22/03/2009",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.24485497176647186,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

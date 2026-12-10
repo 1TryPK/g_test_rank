@@ -3,8 +3,8 @@
   "name": "SMT Scharf AG",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 3.9800000190734863,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "SMT Scharf AG engages in the development, manufacture, and service of transportation equipment and logistics systems for underground mining and tunnel construction. The company operates through four segments: Coal Mining, Mineral Mining, Tunnel Logistics, and Other Industries. It offers monorail and duorail systems, chairlift systems, segment cranes, lifting devices, explosive and placement devices, drilling and splitting tools, construction site cranes, battery and diesel locomotives, muckmasters, lift working platform, cable drive, mini climbers, light electric vehicles, and climbing locomotive products. The company’s products are primarily used in hard coal, gold, platinum, copper, nickel, and salt mining activities. It has operations in Germany, Russia and rest of CIS states, Poland, China, Africa, the United States, and internationally. The company was founded in 1941 and is headquartered in Hamm, Germany. SMT Scharf AG operates as a subsidiary of Yankuang Energy Group Company Limited.",
   "publicSince": "10/04/2007",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0882576704025269,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

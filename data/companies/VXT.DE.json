@@ -3,8 +3,8 @@
   "name": "Vidinext AG",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.1599999964237213,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Vidinext AG operates as a media company in Germany and Austria. The company engages in film licensing; broadcasting of TV channels; and provision of audiotex services. It also operates OTT on-demand platforms. The company was formerly known as tmc Content Group AG and changed its name to Vidinext AG in June 2025. Vidinext AG was founded in 1935 and is based in Zug, Switzerland.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0882576704025269,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "Willas-Array Electronics (Holdings) Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.9049999713897705,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Willas-Array Electronics (Holdings) Limited, an investment holding company, distributes and trades in electronic components for industrial, audio and video, telecommunication, home appliances, lighting, electronic manufacturing, and automotive markets. The company offers automotive, infotainment, motor control, SMPS, smart LED, and other products. It also provides engineering solutions; and auto parts and modules design, as well as transportation; and management and consultancy services. The company operates in Mainland China, Hong Kong, and Taiwan. Willas-Array Electronics (Holdings) Limited was founded in 1981 and is headquartered in Kwai Chung, Hong Kong. Willas-Array Electronics (Holdings) Limited is a subsidiary of Texin (Hongkong) Electronics Co. Limited.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7742034792900085,
+  "fxCurrToFill": 6.0598455620971885,
+  "fxUpdated": "2026-12-10"
 }

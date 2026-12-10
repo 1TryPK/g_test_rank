@@ -3,8 +3,8 @@
   "name": "Datronix Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.28999999165534973,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Datronix Holdings Limited, an investment holding company, designs, manufactures, and trades in electronic components in the People’s Republic of China, the United States, Europe, Hong Kong, Southeast Asia, and internationally. The company designs, manufactures, and sells magnetics that are used in consumer electronics, data processing appliances and other electronics systems for coupling, isolation, filtering, interfacing, and timing control applications. It also offers standard and customized magnetic components for various products, including transformers, LAN filter modules, digital delay modules, inductors/chokes, and ASDL transformers; planar magnetics; magnetics for aviation applications, hybrid network assemblies, power conversion, energy savings, medical devices/equipment, internet equipment, and data acquisition/transmitter and signal conditioning; and magnetics components for DC/DC converters. In addition, the company holds properties. It sells its products under the Datatronics brand name. The company serves telecommunications, communications, instrumentation, industrial equipment, computers and networking, Internet equipment, medical devices/equipment, and automotive markets. Datronix Holdings Limited was incorporated in 2000 and is headquartered in North Point, Hong Kong.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277645081281662,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

@@ -3,8 +3,8 @@
   "name": "Silicom Ltd.",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 43.09000015258789,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Silicom Ltd. designs, manufactures, markets, and supports networking and data infrastructure solutions in the United States, North America, Israel, Europe, and the Asia Pacific. It provides server network interface cards; and smart card products, including encryption, data compression, other hardware acceleration and offloading cards, and field programmable gate-array based cards. The company also provides smart platforms, such as virtualized customer-premises equipment and universal customer-premises equipment; and edge devices for SD-WAN, SASE, telco dedicated routers, and NFV. In addition, it offers switches; edge artificial intelligence solutions; edge networking accessories; transceivers; and embedded motherboards. The company sells its products to original equipment manufacturing, cloud, telco mobile, and related service provider markets. Silicom Ltd. was incorporated in 1987 and is headquartered in Kfar Saba, Israel.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

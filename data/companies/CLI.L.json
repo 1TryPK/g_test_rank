@@ -3,8 +3,8 @@
   "name": "CLS Holdings plc",
   "currency": "GBP",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 40.04999923706055,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "CLS Holdings plc, together with its subsidiaries, engages in the investment, development, and management of commercial properties in the United Kingdom, Germany, and France. The company operates in two segments, Investment Properties and Other Investments. It is also involved in investment in a hotel and other corporate investments. CLS Holdings plc was formerly known as Hadmarn Limited and changed its name to CLS Holdings plc in June 1992. The company was founded in 1987 and is based in London, the United Kingdom. CLS Holdings plc operates as a subsidiary of The Sten and Karin Mortstedt Family and Charity Trust.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.3038829565048218,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

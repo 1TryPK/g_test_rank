@@ -3,8 +3,8 @@
   "name": "Chow Sang Sang Holdings International Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 12.59000015258789,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Chow Sang Sang Holdings International Limited, an investment holding company, manufactures and retails jewellery in the Mainland China, Hong Kong, Macau, and Taiwan. The company operates through four segments: Retail of Jewellery and Watches, Wholesale of Precious Metals, Trading of Laboratory-Grown Diamond and Gemstones, and Other Businesses. It also produces and sells jewellery products; and distributes watches, as well as operates retail stores. In addition, the company trades in precious metals for wholesale customers. Further, the company is involved in the sale of corporate gift products; securities broking; gemological research and authentication; provision of marketing and property nominee services; group financing; and property investment activities, as well as diamond polishing and trading activities. Chow Sang Sang Holdings International Limited was founded in 1934 and is based in Kowloon, Hong Kong.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.1277710348367691,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

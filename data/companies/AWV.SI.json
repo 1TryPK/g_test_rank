@@ -3,8 +3,8 @@
   "name": "Captii Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.1899999976158142,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Captii Limited, an investment holding company, operates in the technology and telecommunication businesses in Southeast Asia, South Asia, the Middle East, Africa, China, North America, and internationally. The company operates through Unifiedcomms, GlobeOSS, Capti Ventures, and Others segments. It offers content-driven mobile value-added services; messaging and signaling systems, solutions, and managed services; and mobile network operation support systems, solutions, and managed services, as well as invests in early and late-stage technology ventures. The company also provides research and development, software engineering, system integration, and project management services. In addition, it offers global roaming quality and service management solutions; distributes information technology and telecommunications products; and provides credit profiling, pay-later, and other incidental/related services to telecommunications operators, service providers, and enterprises, as well as management services. The company was formerly known as Unified Communications Holdings Limited and changed its name to Captii Limited in May 2014. The company was founded in 1998 and is headquartered in Singapore.",
   "publicSince": "18/02/2004",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.7741076350212097,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

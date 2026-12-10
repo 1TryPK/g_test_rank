@@ -3,8 +3,8 @@
   "name": "Guerbet SA",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 8.319999694824219,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Guerbet SA provides a range of contrast media, medical devices, and digital and AI solutions for diagnostic and interventional imaging worldwide. It offers DOTAREM, a macrocyclic gadolinium-based contrast agent for use in contrast-enhanced MRI examinations; Elucirem, a macrocyclic gadolinium-based contrast agent for use in contrast-enhanced resonance imaging; UNIK, a diagnostic imaging interconnected solution; and Artirem, a gadoteric acid. The company also provides OptiStar Elite, a dual head contrast delivery system with an ultrasonic motor; Ready-Box, a contrast media warmer; MRI accessories and consumables for diagnostic imaging; OptiProtect 3S, a suite of services and support solution; Conray/Cysto-Conray, an iothalamate meglumine injection contrast agent for CT; Micropaque/Microtrast, a barium sulfate contrast agent for CT; Optiray, an ioversol contrast agent for CT and Cath lab; Telebrix Gastro, a meglumine ioxitalamate contrast agent for CT; and Xenetix/ScanBag by Xenetix, an Iobitridol contrast agent for CT and Cath lab. In addition, it offers OptiBolus, which allows for a uniform vascular enhancement throughout the procedure; OptiOne, a single head injector; OptiVantage Multi-use, an optimal power injector for X-ray procedures; OptiVantage, a dual-head CT contrast delivery injector; Illumena Néo, a multi-mode contrast delivery injector; Lipiodol Ultra Fluid, an iodinated ethyl ester of fatty acids of poppy seed oil; Qitexio, a range of lipiodol resistant medical devices consisting of medical syringes and a stopcock; Lipiodol Ultra Fluid for use in interventional radiology and women’s health; and Patent Blue V, a pharmaceutical drug for breast cancer. The company was founded in 1901 and is headquartered in Villepinte, France.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0882576704025269,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

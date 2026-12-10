@@ -3,8 +3,8 @@
   "name": "Keck Seng Investments (Hong Kong) Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 2.0850000381469727,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Keck Seng Investments (Hong Kong) Limited, an investment holding company, engages in hotel and club operations, and property investment, development, and management activities in Macau, Vietnam, the People's Republic of China, Japan, Canada, the United States, and Hong Kong. It operates through three segments: Hotel; Property; and Investment and Corporate. The Hotel segment offers hotel room accommodation services; and food and beverages at hotel restaurant outlets, as well as operates slot machines. The Property segment leases investment properties, which primarily consist of retail, commercial, and office properties; and develops, markets, and sells trading properties. Keck Seng Investments (Hong Kong) Limited was incorporated in 1973 and is based in Central, Hong Kong.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12776286900043488,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

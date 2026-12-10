@@ -3,8 +3,8 @@
   "name": "Peugeot Invest Société anonyme",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 54.29999923706055,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Peugeot Invest Société anonyme operates as an investment company. The firm invests in private equity and real estate funds. The firm also invests in governance, social, and environmental protection. The company was formerly known as FFP Société anonyme and changed its name to Peugeot Invest Société anonyme. Peugeot Invest Société anonyme was incorporated in 1929 and is headquartered in Paris, France.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0882576704025269,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

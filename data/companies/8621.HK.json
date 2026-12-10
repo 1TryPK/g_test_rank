@@ -3,8 +3,8 @@
   "name": "Metropolis Capital Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.03500000014901161,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Metropolis Capital Holdings Limited, an investment holding company, provides finance leasing, finance leasing advisory, and factoring services in the People’s Republic of China. It offers customized vehicle finance leasing solutions comprising finance lease, and sale and leaseback arrangements for individual customers, as well as small and medium-sized enterprises. The company was founded in 2009 and is headquartered in Shanghai, China. Metropolis Capital Holdings Limited operates as a subsidiary of View Art Investment Limited.",
   "publicSince": "11/12/2018",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12775488197803497,
+  "fxCurrToFill": 0.8525594179813732,
+  "fxUpdated": "2026-12-10"
 }

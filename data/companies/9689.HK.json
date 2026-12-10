@@ -3,8 +3,8 @@
   "name": "JTF International Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 2.5,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "JTF International Holdings Limited, an investment holding company, engages in the blending and selling of fuel oil in the People’s Republic of China. It also sells fuel, refined oil and other petrochemical products, such as methyl tertiary butyl ether, xylene, xylene mixture, and asphalt. JTF International Holdings Limited was incorporated in 2014 and is headquartered in Guangzhou, the People’s Republic of China. JTF International Holdings Limited is a subsidiary of Thrive Shine Limited.",
   "publicSince": "16/01/2018",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12776286900043488,
+  "fxCurrToFill": 0.8526127185759433,
+  "fxUpdated": "2026-12-10"
 }

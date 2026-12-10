@@ -3,8 +3,8 @@
   "name": "Ka Shui International Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.25999999046325684,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Ka Shui International Holdings Limited, an investment holding company, engages in the manufacture and sale of zinc, magnesium, and aluminum alloy and plastic products and components in Hong Kong, the People’s Republic of China, the United States, and internationally. The company operates through nine segments: Zinc Alloy; Magnesium Alloy; Aluminium Alloy; Plastic Products and components; Trading of Lighting Products; Provision of Motor Vehicle Repairing Services; Sales of Special Purpose Vehicles; Provision of New Energy Vehicles Power Systems; and Production of Other Products. It offers plastic injection products and components. The company is also involved in the trading and marketing of LED and plasma lighting products; trading of home appliance products; marketing of zinc, magnesium, aluminum alloy die casting, and plastic injection products and components; and research and development, and trading of germ repellent plastic related products. In addition, it researches, manufactures, and sells plastic injection moldings and components of car-related products; repair and maintenance of motor vehicles for commercial use; sales of special purpose vehicles; trades in healthcare products; sells and manufactures metallic materials; and provides new engine vehicle power systems. Further, the company engages in property investment; research and development, manufacture, and trading of light alloy moulds; and sales of vehicle auto parts and components in outdoor displays. The company sells its products to households, communication, computer, consumer electronics, automotive parts, and precision components industries. Ka Shui International Holdings Limited was founded in 1980 and is headquartered in Kowloon Bay, Hong Kong.",
   "publicSince": "25/06/2007",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12776286900043488,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-10"
 }

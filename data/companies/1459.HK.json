@@ -3,8 +3,8 @@
   "name": "Jujiang Construction Group Co., Ltd.",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.15600000321865082,
+  "priceDate": "2026-12-10",
   "website": "",
   "description": "Jujiang Construction Group Co., Ltd., together with its subsidiaries, provides construction contracting services for residential, commercial, industrial, and public works in the People’s Republic of China and Hong Kong. The company operates through Construction Contracting and Other segments. The company offers designing, surveying, and consulting services relating to architecture construction contracting. It also sells construction materials and civil defense products. In addition, the company engages in installation, disassembly, and rental of construction lifting equipment; installation of architectural walls; building and operating of education practices base for youth; provision of technology consulting and vocational training services; and research and development of building material. The company was formerly known as Qitang Commune Construction Agency and changed its name to Jujiang Construction Group Co., Ltd. in December 2014. Jujiang Construction Group Co., Ltd. was founded in 1965 and is headquartered in Tongxiang, China.",
   "publicSince": "11/01/2016",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.12776286900043488,
+  "fxCurrToFill": 0.8526127185759433,
+  "fxUpdated": "2026-12-10"
 }
