@@ -1,4 +1,5 @@
 import json
+import math
 from datetime import datetime, timezone
 from pathlib import Path
 import yfinance as yf
@@ -7,21 +8,33 @@ ROOT = Path(__file__).resolve().parent.parent
 INDEX_PATH = ROOT / "data" / "index.json"
 
 
+def _to_clean_float(val) -> float | None:
+    if val is None or isinstance(val, bool):
+        return None
+    try:
+        num = float(val)
+    except (TypeError, ValueError):
+        return None
+    if not math.isfinite(num):
+        return None
+    return num
+
+
 def _extract_last_price(symbol: str) -> float | None:
     try:
         t = yf.Ticker(symbol)
         price = None
         try:
-            price = t.fast_info.get("last_price")
+            price = _to_clean_float(t.fast_info.get("last_price"))
         except Exception:
             pass
 
         if price is None:
             hist = t.history(period="1d")
             if not hist.empty:
-                price = float(hist["Close"].iloc[-1])
+                price = _to_clean_float(hist["Close"].iloc[-1])
 
-        return float(price) if price is not None else None
+        return price
     except Exception:
         return None
 
@@ -32,7 +45,7 @@ def get_yahoo_price(symbol: str) -> tuple[float | None, str | None]:
         price = None
         currency = None
         try:
-            price = t.fast_info.get("last_price")
+            price = _to_clean_float(t.fast_info.get("last_price"))
             currency = t.fast_info.get("currency")
         except Exception:
             pass
@@ -40,9 +53,10 @@ def get_yahoo_price(symbol: str) -> tuple[float | None, str | None]:
         if price is None:
             hist = t.history(period="1d")
             if not hist.empty:
-                price = float(hist["Close"].iloc[-1])
+                price = _to_clean_float(hist["Close"].iloc[-1])
 
-        return (float(price) if price is not None else None), currency
+        clean_curr = str(currency).strip() if currency else None
+        return price, clean_curr
     except Exception as e:
         print(f"Error consultando {symbol}: {e}")
         return None, None
@@ -120,6 +134,11 @@ def main() -> None:
             continue
 
         company = json.loads(company_path.read_text(encoding="utf-8"))
+
+        # Limpiar si el archivo ya traía NaN en price
+        if _to_clean_float(company.get("price")) is None and company.get("price") is not None:
+            company["price"] = None
+
         price, currency = get_yahoo_price(ticker)
         if price is not None:
             company["price"] = price
@@ -133,10 +152,8 @@ def main() -> None:
             fx_to_usd = get_usd_rate(active_curr)
             fx_curr_to_fill = compute_fx_to_fill(active_curr, fill_curr, fx_to_usd)
 
-            if fx_to_usd is not None:
-                company["fxToUsd"] = fx_to_usd
-            if fx_curr_to_fill is not None:
-                company["fxCurrToFill"] = fx_curr_to_fill
+            company["fxToUsd"] = fx_to_usd
+            company["fxCurrToFill"] = fx_curr_to_fill
             company["fxUpdated"] = today
 
             company_path.write_text(json.dumps(company, indent=2, ensure_ascii=False), encoding="utf-8")
