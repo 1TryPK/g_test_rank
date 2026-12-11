@@ -3,7 +3,7 @@
   "name": "Iwatsuka Confectionery Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 2998.0,
+  "price": 2998,
   "priceDate": "2026-12-10",
   "website": "",
   "description": "Iwatsuka Confectionery Co., Ltd. manufactures and sells rice crackers in Japan. The company offers black bean and rice crackers under Iwatsuka brand name; country rice crackers; kinako mochi; and Niigata wet rice crackers. It also provides sweets made from rice and boxed rice crackers and gifts. The company was formerly known as Iwatsuka Nosan Kakojo Co., Ltd. and changed its name to Iwatsuka Confectionery Co., Ltd. in 1960. Iwatsuka Confectionery Co., Ltd. was founded in 1947 and is headquartered in Nagaoka, Japan.",
@@ -11,9 +11,9 @@
   "incorporated": "1954",
   "companyId": "4552857",
   "fillCurr": "JPY",
-  "posTotal": "",
-  "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "posTotal": "0.0005173",
+  "posMarket": "0.0069486",
+  "lastUpdated": "2026-12-11",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.00620732456445694,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-10"
 }
