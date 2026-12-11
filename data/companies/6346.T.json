@@ -3,7 +3,7 @@
   "name": "Kikukawa Enterprise, Inc.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 5800.0,
+  "price": 5800,
   "priceDate": "2026-12-09",
   "website": "",
   "description": "Kikukawa Enterprise, Inc. engages in the manufacture and sale of woodworking machines and machine tools in Japan. It also offers sawmill machine; plywood finishing machine/inspection machine; wide belt sander; and moisture meter products, such as non-destructive high frequency wood and wood chip moisture meter. The company was formerly known as Kikukawa Iron Works, Inc. and changed its name to Kikukawa Enterprise, Inc. in October 2012. Kikukawa Enterprise, Inc. was founded in 1897 and is headquartered in Ise, Japan.",
@@ -11,9 +11,9 @@
   "incorporated": "1947",
   "companyId": "4993051",
   "fillCurr": "JPY",
-  "posTotal": "",
-  "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "posTotal": "0.0047845",
+  "posMarket": "0.0642685",
+  "lastUpdated": "2026-12-11",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.006201550364494324,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-09"
 }
