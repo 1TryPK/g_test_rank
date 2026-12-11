@@ -3,7 +3,7 @@
   "name": "Aoyama Trading Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 782.0,
+  "price": 782,
   "priceDate": "2026-12-10",
   "website": "",
   "description": "Aoyama Trading Co., Ltd. engages in the business wear, credit card, printing and media, sundry sales, repair service, franchisee, real estate and other businesses in Japan. It offers suits, shoes, and casual clothing and other men’s items; and ladies suits for job hunting, formal wear, and others. The company also issues and manages credit cards, as well as manages finance; provides direct mail and sales promotion services for the distribution and retailing industry. In addition, it offers shoe repair and shoe polishing, sneaker repair, and suitcase repair under the Mister Minit brand; operates food service under Yakiniku King and Yuzu an brands; reuse business under 2nd STREET; and wellness business under Anytime Fitness brand. Further, it engaged in the management and leasing of real estate; and operates in the web media business. Aoyama Trading Co., Ltd. was incorporated in 1964 and is headquartered in Fukuyama, Japan.",
@@ -11,9 +11,9 @@
   "incorporated": "1964",
   "companyId": "4274488",
   "fillCurr": "JPY",
-  "posTotal": "",
-  "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "posTotal": "0.0000806",
+  "posMarket": "0.0010831",
+  "lastUpdated": "2026-12-11",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.006207440048456192,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-10"
 }
