@@ -3,7 +3,7 @@
   "name": "Matsumoto Yushi-Seiyaku Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 23750.0,
+  "price": 23750,
   "priceDate": "2026-12-10",
   "website": "",
   "description": "Matsumoto Yushi-Seiyaku Co., Ltd. produces and supplies surface active agents and polymers in Japan, China, Taiwan, Asia, and internationally. It offers spin finishes for extrusion spinning, textile spinning, and functional surface treatment of fibers; sizing chemicals for weaving; knitting and weaving lubricants; scouring agents and detergents; and dyeing and processing auxiliaries, including moisture management, antistatic, water-repellent finishing, anti-soiling, flame-retardants, and anti-light-fastness agents. The company also provides thermo-expandable microcapsules; microbeads; three-dimensional copying systems; anti-tack powder for batch off and inner parting lubricants for bladder-tire parting; modifiers, antistatic agents, anti-fogging agents, and lubricants for plastic materials; emulsifiers, base materials for shampoo and body soaps, fragrance and oil solubilizing agents, and pearl forming agents; chemicals for civil engineering and construction; and chemicals for environment conservation. Its products are used in information and electronics, automobile, precision instruments, civil engineering, construction, rubber, plastics, cosmetics, toiletries, and agriculture industries. The company was founded in 1926 and is headquartered in Yao, Japan.",
@@ -11,9 +11,9 @@
   "incorporated": "1939",
   "companyId": "4986105",
   "fillCurr": "JPY",
-  "posTotal": "",
-  "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "posTotal": "0.0001998",
+  "posMarket": "0.0026836",
+  "lastUpdated": "2026-12-11",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.00620732456445694,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-10"
 }
