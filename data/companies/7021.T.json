@@ -3,7 +3,7 @@
   "name": "Nitchitsu Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 2490.0,
+  "price": 2490,
   "priceDate": "2026-12-10",
   "website": "",
   "description": "Nitchitsu Co., Ltd. manufactures and sells machinery and materials in Japan. The company designs and manufactures marine equipment, air preheating machines, and other general industrial machinery, as well as plant-related equipment; installs, constructs, and supervises machinery and equipment; and provides computer-based information processing, various copying services, and office automation equipment. It also manufactures, purchases, and sells refined silica powder, etc. In addition, the company engages in the leasing of office buildings; manufacture and sale of heat-resistant paints; and processing and sale of natural rubber products, as well as manufacture and sale of metal cans and machinery. Nitchitsu Co., Ltd. was founded in 1929 and is headquartered in Minato, Japan.",
@@ -11,9 +11,9 @@
   "incorporated": "1950",
   "companyId": "4992995",
   "fillCurr": "JPY",
-  "posTotal": "",
-  "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "posTotal": "0.0000644",
+  "posMarket": "0.0008657",
+  "lastUpdated": "2026-12-11",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.006207016296684742,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-10"
 }
