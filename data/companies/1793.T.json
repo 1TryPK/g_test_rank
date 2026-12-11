@@ -3,7 +3,7 @@
   "name": "Ohmoto Gumi Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 2073.0,
+  "price": 2073,
   "priceDate": "2026-12-10",
   "website": "",
   "description": "Ohmoto Gumi Co., Ltd. engages in the construction and civil engineering businesses in Japan. The company undertakes building construction, civil engineering, carpentry, plastering, scaffolding and earthwork, stone, roofing, electrical, plumbing, tile, brick and block, steel structure construction, rebar, paving, dredging, sheet metal, glass, painting, waterproofing, interior finishing, landscaping, joinery, water supply facility construction, and demolition works. It is also involved in dredging, reclamation, real estate development, and technology development, as well as architectural and civil engineering consulting businesses. The company was founded in 1907 and is headquartered in Tokyo, Japan.",
@@ -11,9 +11,9 @@
   "incorporated": "1937",
   "companyId": "4995974",
   "fillCurr": "JPY",
-  "posTotal": "",
-  "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "posTotal": "0.0028704",
+  "posMarket": "0.038557",
+  "lastUpdated": "2026-12-11",
   "periods": [
     "LTM",
     "FY2013",
@@ -629,6 +629,6 @@
     ]
   },
   "fxToUsd": 0.006207363214343786,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-10"
 }
