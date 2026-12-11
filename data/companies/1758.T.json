@@ -3,7 +3,7 @@
   "name": "Taiyo Kisokogyo Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 2177.0,
+  "price": 2177,
   "priceDate": "2026-12-10",
   "website": "",
   "description": "Taiyo Kisokogyo Co.,Ltd. engages in the civil engineering business in Japan. The company operates through six segments: Special Civil Engineering Work, Housing-Related Construction Business, Environmental-Related Construction Business, Construction Business, Machinery Manufacturing and Sales Business, and Renewable Energy Projects. The company engages in housing correction work; building construction and renovation business; manufacture and sale of construction machinery; and sale of solar power generation and renewable energy. The company undertakes underground special civil engineering work, such as underground continuous walls, underground obstacle removal, tunneling work, liquefaction countermeasure work, as well as slope reinforcement work. It is also involved in soil contamination remediation and geothermal energy utilization. Taiyo Kisokogyo Co.,Ltd. was founded in 1958 and is headquartered in Nagoya, Japan.",
@@ -11,9 +11,9 @@
   "incorporated": "1967",
   "companyId": "4990120",
   "fillCurr": "JPY",
-  "posTotal": "",
-  "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "posTotal": "0.0008855",
+  "posMarket": "0.0118952",
+  "lastUpdated": "2026-12-11",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.006207440048456192,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-10"
 }
