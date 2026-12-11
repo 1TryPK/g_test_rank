@@ -3,7 +3,7 @@
   "name": "Kyowakogyosyo Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 8790.0,
+  "price": 8790,
   "priceDate": "2026-12-10",
   "website": "",
   "description": "Kyowakogyosyo Co.,Ltd. manufactures and sells hexagon bolts, JIS hexagon socket head cap screws, bolts, cold-forged parts, and special cold-/hot-forged parts in Japan and internationally. It also offers automobile parts, such as transmission, steering and suspension, and other forging parts; gears; and industrial bolts and bolts products. The company serves construction machinery, industrial machinery, marine internal combustion engine, heavy equipment, industrial fastening, forged components, automobiles and mechanical engineering sectors. The company was founded in 1950 and is based in Komatsu, Japan.",
@@ -11,9 +11,9 @@
   "incorporated": "1961",
   "companyId": "4993102",
   "fillCurr": "JPY",
-  "posTotal": "",
-  "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "posTotal": "0.0016787",
+  "posMarket": "0.0225494",
+  "lastUpdated": "2026-12-11",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.00620732456445694,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-10"
 }
