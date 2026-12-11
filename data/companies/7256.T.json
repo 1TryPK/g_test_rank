@@ -3,7 +3,7 @@
   "name": "Kasai Kogyo Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 362.0,
+  "price": 362,
   "priceDate": "2026-12-10",
   "website": "",
   "description": "Kasai Kogyo Co., Ltd. engages in the manufacture and sale of automotive interior and exterior parts, and related businesses in Japan, North America, Europe, Asia, and internationally. The company offers cabin trim products, including door trims, head lining products, sun visors, rear parcel shelf products, map lamps, and body side trims; and luggage trim products, such as luggage side trims, tonneau covers, tonneau boards, trunk rooms, floor boards, and luggage floor under boxes. It also provides noise insulation parts comprising dash and hood insulators; and other body parts consisting of engine undercovers and fender covers. Kasai Kogyo Co., Ltd. was founded in 1912 and is headquartered in Koza, Japan.",
@@ -11,9 +11,9 @@
   "incorporated": "1948",
   "companyId": "4273822",
   "fillCurr": "JPY",
-  "posTotal": "",
-  "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "posTotal": "0.0024948",
+  "posMarket": "0.0335122",
+  "lastUpdated": "2026-12-11",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.006207440048456192,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-10"
 }
