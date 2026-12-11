@@ -3,7 +3,7 @@
   "name": "Car Mate Mfg. Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 839.0,
+  "price": 839,
   "priceDate": "2026-12-10",
   "website": "",
   "description": "Car Mate Mfg. Co., Ltd. primarily manufactures and sells car accessories. It offers car wash chemicals; car interior accessories; car racks; deodorants; fragrances; in-vehicle carrier; light lamps; child seat; engine starters; cameras; tire chain; rod holders and repair parts; remote control engine starter; car security; GPS monitoring services; and household goods. The company also provides outdoor, leisure, bicycle-related products, and sporting goods, such as snowboard. Car Mate Mfg. Co., Ltd. was founded in 1966 and is headquartered in Tokyo, Japan.",
@@ -11,9 +11,9 @@
   "incorporated": "1966",
   "companyId": "4243473",
   "fillCurr": "JPY",
-  "posTotal": "",
-  "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "posTotal": "0.0043071",
+  "posMarket": "0.0578548",
+  "lastUpdated": "2026-12-11",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.006207363214343786,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-10"
 }
