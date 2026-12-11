@@ -11,9 +11,9 @@
   "incorporated": "2018",
   "companyId": "13753842",
   "fillCurr": "HKD",
-  "posTotal": "",
-  "posMarket": "",
-  "lastUpdated": "2026-12-10",
+  "posTotal": "0.0003517",
+  "posMarket": "0",
+  "lastUpdated": "2026-12-11",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.12775960564613342,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-10"
 }
