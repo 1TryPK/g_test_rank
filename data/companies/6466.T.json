@@ -3,7 +3,7 @@
   "name": "TVE Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 3200.0,
+  "price": 3200,
   "priceDate": "2026-12-10",
   "website": "",
   "description": "TVE Co., Ltd. engages in the manufacture, sale, and maintenance of industrial valves, electrical equipment, reconstruction, and other decommissioning equipment in Japan. It operates through Electrical Equipment, Steel Manufacturing, and Valve Business segments. The company offers valves for nuclear power plant, thermal plant, ships, petrochemical plants, and other power plants, as well as manufacture and sell cast steel products. It also constructs electrical equipment for nuclear power plants; gate valves, such as wedge gate and parallel slide valves; safety/relief valves, including open safety, sealed relief, electromagnetic relief, general purpose safety, pressurizer, vacuum, main steam safety, moisture separation heater relief, cross-around pipe safety valves; and globe valve, Y-valve, and angle valve. In addition, the company provides swing check, lift check, tilting check, stop check, and bleed check valves; and special valves comprising through conduit, pressure stop, needle, fuel transfer pipe gate, main steam isolation, main steam check, and safety injection system valves, as well as flow meters. Further, it offers maintenance services; and produces and supplies stainless, heat-resistant, and other steel products. The company offers its products for nuclear power generation; thermal, IPP, and in-house power generation; oil, petrochemicals, and LNG; and marine vessels. TVE Co., Ltd. was formerly known as Toa Valve Engineering Inc. and changed its name to TVE Co., Ltd. in September 2020. The company was founded in 1922 and is headquartered in Amagasaki, Japan.",
@@ -11,9 +11,9 @@
   "incorporated": "2000",
   "companyId": "4992548",
   "fillCurr": "JPY",
-  "posTotal": "",
-  "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "posTotal": "0.0035285",
+  "posMarket": "0.0473963",
+  "lastUpdated": "2026-12-11",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.006207016296684742,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-10"
 }
