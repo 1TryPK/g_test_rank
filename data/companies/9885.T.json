@@ -3,7 +3,7 @@
   "name": "Charle Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 293.0,
+  "price": 293,
   "priceDate": "2026-12-10",
   "website": "",
   "description": "Charle Co.,Ltd. engages in the sale of apparel, cosmetics, and health food in Japan. The company operates through Ladies' Underwear Business; Fine Bubble Business; and Sportswear Business segments. It provides women's underwear and innerwear, as well as men's and kids clothing; manufacture and sale of plumbing products such as water saving shower heads; and skin, bathroom, body, and hair care products. The company also offers sportswear, primarily snow wear; and creates, manufactures, and sells artwork. In addition, it sells its products through mail order and door-to-door channels. Charle Co.,Ltd. was founded in 1975 and is headquartered in Kobe, Japan.",
@@ -11,9 +11,9 @@
   "incorporated": "1975",
   "companyId": "4250494",
   "fillCurr": "JPY",
-  "posTotal": "",
-  "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "posTotal": "0.0026323",
+  "posMarket": "0.0353584",
+  "lastUpdated": "2026-12-11",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.00620732456445694,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-10"
 }
