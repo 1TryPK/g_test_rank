@@ -3,7 +3,7 @@
   "name": "Sanko Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 697.0,
+  "price": 697,
   "priceDate": "2026-12-10",
   "website": "",
   "description": "Sanko Co., Ltd. manufactures and sells pressed products, mechatronic parts, and plastic products used in automobiles, business machines, and digital home appliances in Japan. It offers press-related products, including deep draw processing for automotive safety parts, airbag parts for automobile front passenger seats, DC-DC converters in-vehicle mounting parts, and driver airbag parts; and plastic-related products, such as battery terminals, junction boxes, fuse modules, and inverter terminal blocks. The company also provides slide mechanical units for on-vehicle meters, hinges for center consoles, hinges with impact locks, orthogonal 2-axis hinges, and parallel 2-axis hinges, as well as high-torque ceiling suspension hinges for in-vehicle monitors. The company was incorporated in 1963 and is headquartered in Shiojiri, Japan.",
@@ -11,9 +11,9 @@
   "incorporated": "1963",
   "companyId": "4243268",
   "fillCurr": "JPY",
-  "posTotal": "",
-  "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "posTotal": "0.0043435",
+  "posMarket": "0.058344",
+  "lastUpdated": "2026-12-11",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.00620732456445694,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-10"
 }
