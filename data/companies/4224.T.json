@@ -3,7 +3,7 @@
   "name": "Lonseal Corporation",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 2719.0,
+  "price": 2719,
   "priceDate": "2026-12-10",
   "website": "",
   "description": "Lonseal Corporation manufactures and sells plastic products in Japan and internationally. The company provides flooring materials; waterproof materials; and antivirus, antibacterial, deodorizing, and contamination-proof wall materials, as well as products for sick building syndrome. It also offers flexible, rigid, and antiviral PVC films, as well as flexible acrylic films for use in various industrial purposes. In addition, the company provides floor coverings for railroad vehicles; floor coating materials for buses, specially equipped vehicles, and cars; substrate films for semiconductors and electronic components; and housing material products. Lonseal Corporation was founded in 1928 and is headquartered in Minato, Japan.",
@@ -11,9 +11,9 @@
   "incorporated": "1943",
   "companyId": "6333900",
   "fillCurr": "JPY",
-  "posTotal": "",
-  "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "posTotal": "0.0000858",
+  "posMarket": "0.0011529",
+  "lastUpdated": "2026-12-11",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.006207440048456192,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-10"
 }
