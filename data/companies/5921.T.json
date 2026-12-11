@@ -3,7 +3,7 @@
   "name": "Kawagishi Bridge Works Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 4215.0,
+  "price": 4215,
   "priceDate": "2026-12-09",
   "website": "",
   "description": "Kawagishi Bridge Works Co., Ltd. engages in the production and construction of steel frames in Japan. It manufactures and sells precast concrete products for construction works. The company’s products are used in the construction of high-rise buildings, skyscrapers, and large space structures. Kawagishi Bridge Works Co., Ltd. was incorporated in 1947 and is headquartered in Tokyo, Japan.",
@@ -11,9 +11,9 @@
   "incorporated": "1947",
   "companyId": "4990201",
   "fillCurr": "JPY",
-  "posTotal": "",
-  "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "posTotal": "0.0029911",
+  "posMarket": "0.0401782",
+  "lastUpdated": "2026-12-11",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.006201550364494324,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-09"
 }
