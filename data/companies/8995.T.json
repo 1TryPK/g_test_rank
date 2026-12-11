@@ -3,7 +3,7 @@
   "name": "Makoto Construction Co,Ltd",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 1070.0,
+  "price": 1070,
   "priceDate": "2026-12-10",
   "website": "",
   "description": "Makoto Construction Co,Ltd., a construction company, designs, constructs, and sells detached houses in Japan. It operates through detached house sales, real estate brokerage, and real estate rental segments. The company constructs ready-built houses, contract-built houses, and custom-built houses, as well as condominiums. It also engages in renovation business; and rental and management of office buildings and apartments. The company was founded in 1977 and is headquartered in Sakai, Japan.",
@@ -11,9 +11,9 @@
   "incorporated": "1991",
   "companyId": "4985079",
   "fillCurr": "JPY",
-  "posTotal": "",
-  "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "posTotal": "0.0000267",
+  "posMarket": "0.0003584",
+  "lastUpdated": "2026-12-11",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.00620732456445694,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-10"
 }
