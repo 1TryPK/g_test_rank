@@ -11,9 +11,9 @@
   "incorporated": "1999",
   "companyId": "4279124",
   "fillCurr": "CNY",
-  "posTotal": "",
-  "posMarket": "",
-  "lastUpdated": "2026-12-10",
+  "posTotal": "0.0086442",
+  "posMarket": "0",
+  "lastUpdated": "2026-12-11",
   "periods": [
     "LTM",
     "FY2026",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 1.0,
+  "fxToUsd": 1,
   "fxCurrToFill": 6.673399910681727,
   "fxUpdated": "2026-12-10"
 }
