@@ -11,9 +11,9 @@
   "incorporated": "1992",
   "companyId": "4992999",
   "fillCurr": "EUR",
-  "posTotal": "0.0007375",
+  "posTotal": "0.0007541",
   "posMarket": "0",
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-13",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 1.0761945247650146,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-13"
 }
