@@ -3,8 +3,8 @@
   "name": "Advent-AWI Holdings Inc.",
   "currency": "CAD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.4699999988079071,
+  "priceDate": "2026-12-13",
   "website": "",
   "description": "Advent-AWI Holdings Inc., together with its subsidiaries, engages in the sale of cellular and wireless products, services, and accessories in Canada. It operates through Wireless Business and Financing Business segments. The company provides wireless voice and data, high speed internet, digital cable television, home phone, smart home monitoring, and Rogers Bank Mastercard products through an independent network of stores. It also provides personal and collateral loans. The company was formerly known as Advent Wireless Inc. and changed its name to Advent-AWI Holdings Inc. in March 2017. Advent-AWI Holdings Inc. was incorporated in 1984 and is based in Vancouver, Canada.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.695894181728363,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-13"
 }

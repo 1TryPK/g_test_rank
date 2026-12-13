@@ -3,8 +3,8 @@
   "name": "TPC Consolidated Limited",
   "currency": "AUD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 4.099999904632568,
+  "priceDate": "2026-12-13",
   "website": "",
   "description": "TPC Consolidated Limited provides retail electricity and gas services to residential, industrial, and commercial customers in Australia. The company was formerly known as Tel. Pacific Limited and changed its name to TPC Consolidated Limited in December 2015. TPC Consolidated Limited was incorporated in 1996 and is based in Sydney, Australia.",
   "publicSince": "16/07/2007",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.6520180106163025,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-13"
 }

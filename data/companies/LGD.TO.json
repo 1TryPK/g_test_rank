@@ -3,8 +3,8 @@
   "name": "Liberty Gold Corp.",
   "currency": "CAD",
   "unitMultiplier": 1000000,
-  "price": 2.0199999809265137,
-  "priceDate": "2026-12-10",
+  "price": 1.9199999570846558,
+  "priceDate": "2026-12-13",
   "website": "",
   "description": "Liberty Gold Corp. engages in the acquisition, exploration, and development of mineral properties primarily in the United States and Türkiye. The company primarily explores for gold, as well as silver, lead, zinc, copper, and other precious and base metals. Its flagship property include the Black Pine property located in southern Idaho. The company was formerly known as Pilot Gold Inc. and changed its name to Liberty Gold Corp. in May 2017. The company was incorporated in 2010 and is based in Vancouver, Canada.",
   "publicSince": "",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 0.6995354890823364,
-  "fxCurrToFill": 0.6995354890823364,
-  "fxUpdated": "2026-12-10"
+  "fxToUsd": 0.695894181728363,
+  "fxCurrToFill": 0.695894181728363,
+  "fxUpdated": "2026-12-13"
 }

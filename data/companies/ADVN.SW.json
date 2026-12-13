@@ -3,8 +3,8 @@
   "name": "Adval Tech Holding AG",
   "currency": "CHF",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 42.79999923706055,
+  "priceDate": "2026-12-13",
   "website": "",
   "description": "Adval Tech Holding AG manufactures and markets metal and plastic productsa and components for automotive, medtech, consumer goods, presses, and tools markets in Switzerland. The company offers lenseholder, air and water separation, air flow systems, roof rack systems, steering systems, braking systems, fuel injector valve sleeves, sealing plugs, and decor and trim parts for automotive applications. It also provides diagnostics, medical/surgery, instruments, pharmaceutical, health care, and other products for the medtech industry; and handheld and desktop oscilloscope, and digital microscope. The company was formerly known as Styner+Bienz AG and changed its name to Adval Tech Holding AG in 1997. Adval Tech Holding AG was founded in 1924 and is based in Niederwangen, Switzerland.",
   "publicSince": "",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.1594202518463135,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-13"
 }

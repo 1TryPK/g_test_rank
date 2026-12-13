@@ -3,8 +3,8 @@
   "name": "Radici Pietro Industries & Brands S.p.A.",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 0.7749999761581421,
+  "priceDate": "2026-12-13",
   "website": "",
   "description": "Radici Pietro Industries & Brands S.p.A. offers textile flooring for offices, residential, and commercial establishments; and professionals in the cruise, ferry, and yacht sectors worldwide. It develops and manufactures artificial turf for sports and landscape applications. The company also provides customizable textile accessories for vehicles, offering tailor-made solutions, as well as operates an e-commerce platform for rugs and artificial turf. It offers its products under the Radici Carpet, Radici Marine, Radici Sports, and Radici Automotive brands. The company was founded in 1950 and is headquartered in Cazzano Sant'Andrea, Italy. Radici Pietro Industries & Brands S.p.A. is a subsidiary of Miro Radici Family of Companies s.p.a.",
   "publicSince": "25/07/2019",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0761945247650146,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-13"
 }

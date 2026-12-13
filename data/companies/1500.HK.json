@@ -3,8 +3,8 @@
   "name": "In Construction Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": 0.7400000095367432,
-  "priceDate": "2026-12-10",
+  "price": 0.75,
+  "priceDate": "2026-12-13",
   "website": "",
   "description": "In Construction Holdings Limited operates as a contractor in the foundation industry in Hong Kong. The company undertakes foundation works, including demolition, site formation, ground investigation field, and general building works. It is also involved in construction activities. The company serves the building and construction industries. In Construction Holdings Limited was founded in 1996 and is headquartered in Causeway Bay, Hong Kong.",
   "publicSince": "15/04/2015",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.12776286900043488,
+  "fxToUsd": 0.12771882116794586,
   "fxCurrToFill": 1,
-  "fxUpdated": "2026-12-10"
+  "fxUpdated": "2026-12-13"
 }

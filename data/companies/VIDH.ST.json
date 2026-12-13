@@ -3,8 +3,8 @@
   "name": "Vidhance AB (publ)",
   "currency": "SEK",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 6.179999828338623,
+  "priceDate": "2026-12-13",
   "website": "",
   "description": "Vidhance AB (publ) provides AI-powered software solutions in Sweden. The company offers Vidhance Smart Stabilization, which adjusts the level of stabilization during recording; Vidhance Horizon Correction, which automatically levels the horizon; Vidhance Active OIS, which supports the combination of EIS and OIS; Vidhance Photo Zoom Stabilization, which keeps the preview stable while zooming; Vidhance Selfie Mode, which keeps the user in the frame; Vidhance Super Zoom, which provides stabilization for long focal length zoom lenses; Vidhance Dynamic Motion Blur Reduction, which minimizes motion blur in recorded video; and Vidhance Variable Lens Distortion Correction, which removes lens distortions. It also provides Vidhance Object Detection, which identifies and classifies subjects; Vidhance Object Tracking, which isolates and follows a subject; Vidhance Object Classification, which provides an analytical layer to categorize objects with precision; Vidhance Extended Field of View, which builds wide-angle images or video panoramas by turning the camera; Vidhance Multi Camera Transition, which handles calibration in mobile cameras; and Vidhance Instant High-Resolution Snapshot, which triggers a full-resolution sensor capture mid-stream. In addition, the company offers Vidhance Drone Vision, a visual intelligence software that enables UxV platforms to see better, process smarter, and share situational awareness; Vidhance for Surgery, which stabilizes the live video stream in real time and gives the remote observer precise control over zoom and camera focus from their own screen; and Vidhance for Remote Care, which provides remote specialist visual control for devices. It serves the consumer devices, defense and security, and healthcare industries. The company was formerly known as IMINT Image Intelligence AB (publ.) and changed its name to Vidhance AB (publ) in December 2023. Vidhance AB (publ) was incorporated in 2007 and is headquartered in Uppsala, Sweden.",
   "publicSince": "15/12/2015",
@@ -1059,5 +1059,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 0.0957891121506691,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-13"
 }

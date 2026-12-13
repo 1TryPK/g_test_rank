@@ -3,8 +3,8 @@
   "name": "Reitmans (Canada) Limited",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 2.259999990463257,
+  "priceDate": "2026-12-13",
   "website": "",
   "description": "Reitmans (Canada) Limited primarily engages in the retail sale of women’s specialty apparel in Canada under the Reitmans, PENN. Penningtons, and RW&CO brand names. It serves customers through retail stores and e-commerce channels. Reitmans (Canada) Limited was founded in 1926 and is headquartered in Montreal, Canada.",
   "publicSince": "",
@@ -1095,5 +1095,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.4370000874505693,
+  "fxUpdated": "2026-12-13"
 }

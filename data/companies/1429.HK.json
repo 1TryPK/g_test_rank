@@ -3,8 +3,8 @@
   "name": "Skymission Group Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": 0.12300000339746475,
-  "priceDate": "2026-12-10",
+  "price": 0.12200000137090683,
+  "priceDate": "2026-12-13",
   "website": "",
   "description": "Skymission Group Holdings Limited, together with its subsidiaries, provides formwork works services in Hong Kong. It also supplies metal scaffold equipment and related parts. The company was founded in 1998 and is headquartered in Yuen Long, Hong Kong. Skymission Group Holdings Limited operates as a subsidiary of Dacheng International Holdings Limited.",
   "publicSince": "28/09/2020",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.1277509480714798,
+  "fxToUsd": 0.12771882116794586,
   "fxCurrToFill": 1,
-  "fxUpdated": "2026-12-10"
+  "fxUpdated": "2026-12-13"
 }

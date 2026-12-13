@@ -3,8 +3,8 @@
   "name": "Hanover Foods Corporation",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": null,
-  "priceDate": null,
+  "price": 50.0,
+  "priceDate": "2026-12-13",
   "website": "",
   "description": "Hanover Foods Corporation engages in growing, processing, packaging, marketing, and distributing of various food products. It offers canned products, such as beans, baked beans, pork and beans, vegetables, soups, and chili and sauces; and frozen products, including vegetables, drizzles, riced, soup basics, pretzels, and potatoes, as well as skinny veg and air fryer products under the Bickel’s Snacks, Castleberry’s, John Cope’s, Spring Glen, and Wege Pretzels brands. The company also engages in the provision of food services; and operation of food outlets. Hanover Foods Corporation was founded in 1924 and is based in Hanover, Pennsylvania.",
   "publicSince": "",
@@ -303,5 +303,8 @@
       0,
       0
     ]
-  }
+  },
+  "fxToUsd": 1.0,
+  "fxCurrToFill": 1.0,
+  "fxUpdated": "2026-12-13"
 }

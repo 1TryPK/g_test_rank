@@ -3,8 +3,8 @@
   "name": "F8 Enterprises (Holdings) Group Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": 0.13699999451637268,
-  "priceDate": "2026-12-10",
+  "price": 0.1379999965429306,
+  "priceDate": "2026-12-13",
   "website": "",
   "description": "F8 Enterprises (Holdings) Group Limited, an investment holding company, engages in the sale and transportation of diesel oil and related products in Hong Kong. The company offers marine refueling services for construction vessels, lubricant oil delivery services, and tank wagon fuel delivery services. It also sells steel products. In addition, the company operates a fleet of eight diesel tank wagons, a marine oil barge, and a vessel, as well as provides industrial diesel oil for construction projects, marine diesel oil for construction vessels, and lubricant oil for construction machinery and vehicles automobiles. F8 Enterprises (Holdings) Group Limited was incorporated in 2016 and is headquartered in Kowloon Bay, Hong Kong. F8 Enterprises (Holdings) Group Limited operates as a subsidiary of Grand Tycoon Limited.",
   "publicSince": "11/04/2017",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.12775813043117523,
+  "fxToUsd": 0.12771882116794586,
   "fxCurrToFill": 1,
-  "fxUpdated": "2026-12-10"
+  "fxUpdated": "2026-12-13"
 }
