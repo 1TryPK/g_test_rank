@@ -5,7 +5,7 @@
   "unitMultiplier": 1000000,
   "price": null,
   "priceDate": null,
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMjMxMA==",
   "description": "Kawasumi Laboratories, Incorporated operates as a medical device research and development company. The company provides medical devices and equipment used in interventional radiology, catheter-based procedures, and surgical operations. Its products include catheters, devices for blood collection and transfusion, containers for specimen collection, and devices for minimally invasive procedures in cardiovascular and gastrointestinal treatments. The company offers equipment for open and laparoscopic surgeries, as well as devices for blood purification and dialysis. It engages in research and development of medical devices and supplies related information to healthcare professionals. The company serves medical institutions and research organizations. The company was founded in 1957 and is based in Tokyo, Japan.",
   "publicSince": "",
   "incorporated": "1957",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
