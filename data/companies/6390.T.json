@@ -3,9 +3,9 @@
   "name": "Kato Works Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 1092.0,
+  "price": 1092,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMTU4Mw==",
   "description": "Kato Works Co.,Ltd. engages in the manufacture and sale of mobile cranes, and construction and industrial equipment worldwide. It offers rough terrain, city range, all terrain, truck, and crawler cranes; hydraulic excavators; mini excavators; crawler carriers; earth boring rigs; vacuum trucks; street and snow sweepers; and compact track loaders, as well as spare parts. The company sells its products under the KATO brand. Kato Works Co.,Ltd. was founded in 1895 and is headquartered in Shinagawa, Japan.",
   "publicSince": "",
   "incorporated": "1935",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
