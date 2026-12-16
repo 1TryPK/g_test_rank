@@ -3,9 +3,9 @@
   "name": "Tsuburaya Fields Holdings Inc.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 2520.0,
+  "price": 2520,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMzQwNw==",
   "description": "Tsuburaya Fields Holdings Inc. engages in the content-related businesses in Japan. The company plans, develops, manufactures, sells, and maintains /pachislot (PS) machines. It is also involved in the planning and development of software for PS machines; management and operation of fitness gyms; information and mechatronics equipment; provision of information services through the Internet; and planning and production of computer graphics, etc, as well as offers pachinko hall facilities. In addition, the company engages in the planning and production of movie/TV; trading card business; and planning, production, and sale of character goods. Further, it manages, leases, and trades in real estate assets; and engages in amusement equipment business. Tsuburaya Fields Holdings Inc. was formerly known as Fields Corporation and changed its name to Tsuburaya Fields Holdings Inc. in October 2022. Tsuburaya Fields Holdings Inc. was incorporated in 1988 and is based in Tokyo, Japan.",
   "publicSince": "",
   "incorporated": "1988",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
