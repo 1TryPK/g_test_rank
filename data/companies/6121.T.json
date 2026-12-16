@@ -5,7 +5,7 @@
   "unitMultiplier": 1000000,
   "price": null,
   "priceDate": null,
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMTQ5MA==",
   "description": "Takisawa Machine Tool Co., Ltd. manufactures and sells machine tools in Japan and internationally. Its products include CNC, CNC/manual, engine, and manual lathes, as well as multi-tasking machines, piston machines, and machining centers. The company also offers drill centers, and FA cells and systems, as well as sales support and technical services and PC board drilling machines. It serves automotive and motorcycle, construction machinery, semiconductor and IoT, aerospace, and medical industries. Takisawa Machine Tool Co., Ltd. was founded in 1922 and is headquartered in Okayama, Japan. As of November 13, 2023, Takisawa Machine Tool Co., Ltd. operates as a subsidiary of Nidec Corporation.",
   "publicSince": "",
   "incorporated": "1944",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2025",
