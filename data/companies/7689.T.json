@@ -3,9 +3,9 @@
   "name": "Copa Corporation Inc.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 429.0,
+  "price": 429,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUzNTU1NA==",
   "description": "Copa Corporation Inc. engages in the product demonstration sale and wholesale business in Japan. The company offers household goods, such as cleaning cloth; rubber-based peeling towel; mold removers; beauty and health products; clean products; and kitchen products. kitchen supplies and cooking utensils, clean, and beauty and health products. It is also involved in TV shopping appearances and product wholesale; online mail order; demonstration sales school opening and Staffing business; and sales consulting and promotional material production activities. The company was incorporated in 1998 and is headquartered in Tokyo, Japan.",
   "publicSince": "24/06/2020",
   "incorporated": "1998",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
