@@ -3,9 +3,9 @@
   "name": "Toso Company, Limited",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 594.0,
+  "price": 594,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMjQ0Mg==",
   "description": "Toso Company, Limited engages in the development, manufacturing, and marketing of interior decoration products worldwide. It offers curtain rail, hanging bar, picture rail, tassel hook, tassel; dimmable, and roller blinds, vertical blinds, pleated and honeycomb screen, colt; wood and aluminum blinds; roman shades, external roller screen, accordion door, vinyl curtains; and electric products. The company develops and sells walking sticks and other items through agents, home improvement centers, and nursing care specialty stores. Toso Company, Limited was incorporated in 1949 and is headquartered in Chuo, Japan.",
   "publicSince": "",
   "incorporated": "1949",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
