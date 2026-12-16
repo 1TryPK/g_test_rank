@@ -3,9 +3,9 @@
   "name": "HKS Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 2394.0,
+  "price": 2394,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMjIzOA==",
   "description": "HKS Co., Ltd. engages in the manufacture and sale of automobile aftermarket parts in Japan, Europe, North America, Asia, and internationally. It offers mufflers, electronics, turbochargers, suspensions, cooling and heating systems, engines, etc.; as well as involved in developing and selling light sport aircraft engines and a contract and original equipment manufacturing business. The company was founded in 1973 and is headquartered in Fujinomiya, Japan.",
   "publicSince": "",
   "incorporated": "1981",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
