@@ -3,9 +3,9 @@
   "name": "Tomita Electric Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 6270.0,
+  "price": 6270,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMjAxNg==",
   "description": "Tomita Electric Co.,Ltd. manufactures and sells ferrite cores and electronic components in Japan, Asia, and internationally. The company offers soft ferrite cores; and coils and transformers. Its products are used in switching power supply transformers, high frequency transformers, transformers for telecommunications, high frequency EMI filters, and low frequency noise filters, as well as in personal computers, LAN, and other peripherals, internet equipment peripherals, CATV related equipment, cellular telephones, photocopiers, fax machines, multi-functional telephones, digital cameras, stroboscopic cameras, alarm wristwatches, fluorescent light bulbs, lighting equipment, mobile electronic devices, televisions, radios, VCRs, video game systems, air conditioners, electric shavers, heaters, induction heating, rice cookers, washing machines, vending machines, FA, N.C., robots, medical appliances, and other electronic products. Tomita Electric Co.,Ltd. was founded in 1952 and is headquartered in Tottori, Japan.",
   "publicSince": "",
   "incorporated": "1960",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
