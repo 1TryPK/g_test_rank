@@ -3,9 +3,9 @@
   "name": "NISSO GROUP Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 750.0,
+  "price": 750,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMjQ5Mw==",
   "description": "NISSO GROUP Co.,Ltd., together with its subsidiaries, engages in the planning, design, processing, manufacturing, and sale of various metal products in Japan. It operates through Metal Processing Business, Chemical Products Business, Construction Business, Lifestyle Business, and Other segments. The company offers solar cell array support frames, metal sandwich panels, air conditioning equipment, soundproofing and silencing equipment, and livestock waste treatment equipment; and rubber and urethane products, and resin molded products, including sewer manhole earthquake-resistant joints, waterproof tapes, and resin products for vehicles. It is also involved in interior and exterior paneling and solar power generation equipment installation; tile manufacturing and sales, wood processing and wholesale, and residential equipment; planning and e-commerce sales; and manufacturing web services and systems. In addition, the company engages in contract development and planning, development, and sale of condominiums; renovation business; and provision of dry-pressed and wet-pressed tiles. The company was formerly known as NISSO PRONITY Co., Ltd. and changed its name to NISSO GROUP Co.,Ltd. in June 2025. NISSO GROUP Co.,Ltd. was founded in 1978 and is headquartered in Fukuoka City, Japan.",
   "publicSince": "07/08/2007",
   "incorporated": "1983",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
