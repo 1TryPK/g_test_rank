@@ -3,9 +3,9 @@
   "name": "Gamecard Holdings, Inc.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 2471.0,
+  "price": 2471,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUyNTE2OQ==",
   "description": "Gamecard Holdings, Inc. engages in gaming business. The company is involved in the issuance and sale PF pachinko prepaid cards; development and sale of IC card systems and peripheral devices for pachinko and slot machines; and sales promotion support for pachinko parlors. It sells prepaid cards, plan, develop, sell, lease, and maintain prepaid system equipment. The company was formerly known as Gamecard-Joyco Holdings,Inc. and changed its name to Gamecard Holdings, Inc. in October 2025. Gamecard Holdings, Inc. was founded in 1988 and is based in Tokyo, Japan.",
   "publicSince": "11/04/2006",
   "incorporated": "2011",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
