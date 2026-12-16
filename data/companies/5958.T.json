@@ -3,9 +3,9 @@
   "name": "Sanyo Industries, Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 4505.0,
+  "price": 4505,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMTQwOQ==",
   "description": "Sanyo Industries, Ltd. engages in the manufacture and sale of metallic building materials in Japan. The company is involved in the manufacture, sale, and contract work of metallic building materials, and internal and external materials; design and manufacture of air-conditioning and ventilation systems, and associated equipment; sale and contract work of solar energy equipment; and export and import of other related products and materials. It also offers aluminum products, including handrails, copings, louvers, and spandrail; system floors, such as multipurpose, magic, deck, and condominium floors; and forced and natural ventilation products; and metal frame, natural lighting, system ceiling, filler, and wire and metal products. Sanyo Industries, Ltd. was incorporated in 1947 and is based in Sumida, Japan.",
   "publicSince": "",
   "incorporated": "1947",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
