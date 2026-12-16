@@ -5,7 +5,7 @@
   "unitMultiplier": 1000000,
   "price": null,
   "priceDate": null,
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMTc2OA==",
   "description": "Iwatsu Electric Co., Ltd. develops and provides communication systems, telephony solutions, and internal operations support such as ERP and business process optimization. The company offers telecommunication systems and solutions, including business phone systems, IP phones, NGN, FMC, and cloud-based PBX systems such as Agephone Cloud and Agephone Business 4. It provides software for communication settings, business phone environment management, and device integration, as well as hardware including telephone terminals, cordless phones, and call recording devices. The company develops risk management solutions for industrial environments, supplies semiconductor components such as the CS-3000 and CS-5000 series, and supports production automation with robots and AI technology. It also develops and supplies components for space and aerospace research organizations. The company serves clients in the space development and research sector, mining, manufacturing, and business operations, as well as organizations focused on internal operations, production, and customer experience management. The company was founded in 1938 and is based in Tokyo, Japan.",
   "publicSince": "",
   "incorporated": "1938",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
