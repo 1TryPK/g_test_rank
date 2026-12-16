@@ -3,9 +3,9 @@
   "name": "Tokyo Radiator Mfg.Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 1798.0,
+  "price": 1798,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMjE1OA==",
   "description": "Tokyo Radiator Mfg.Co.,Ltd. manufactures and sells heat exchangers and body components in Japan, China, and rest of Asia. It offers internal combustion engine vehicle (ICEV), cooling module for light trucks, cooling module for medium trucks, cooling module for large trucks, radiator, intercooler, cooling module for construction and industrial machinery, oil pan, fuel tank, exhaust gas recirculation cooler (EGR cooler), battery electric vehicle (BEV), radiator for electric trucks, radiator for electric construction machinery, fuel cell electric vehicle (FCEV), radiator for fuel cell electric trucks, and radiator for fuel cell construction machinery. The company was incorporated in 1938 and is headquartered in Fujisawa, Japan.",
   "publicSince": "",
   "incorporated": "1938",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
