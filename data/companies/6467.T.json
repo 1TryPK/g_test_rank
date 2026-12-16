@@ -3,9 +3,9 @@
   "name": "Nichidai Corporation",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 378.0,
+  "price": 378,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMTQ1Ng==",
   "description": "Nichidai Corporation develops, manufactures, and sells precision-forged dies and related forged products in Japan, Thailand, and internationally. It operates through three segments: Molds, Precision Parts, and Filters. The company offers precision forging dies that are used in the production of automotive parts; forged parts and assembly of precision parts; and sintered wire mesh filters which are used in the petrochemical, pharmaceutical, and food industries; chemical and nuclear plants; and the H-IIA rocket. In addition, its products include precision forging dies, such as press and former dies; formed products comprising cross joints, inner races, bevel gears, and scrolls; and die sets, including hydraulic enclosing mechanism with pantograph system, hydraulic back pressure, and gas pressure enclosed die sets. Further, the company provides forging DX; precision forgings; and filters, as well as contracted development services. Nichidai Corporation was founded in 1959 and is headquartered in Kyoto, Japan.",
   "publicSince": "",
   "incorporated": "1967",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
