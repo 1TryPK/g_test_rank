@@ -3,9 +3,9 @@
   "name": "FJ Next Holdings Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 1698.0,
+  "price": 1698,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwNDAzMg==",
   "description": "FJ NEXT Holdings Co., Ltd. engages in the planning, development, sale, and brokerage of real estate properties in Japan. It operates in four segments: Real Estate Development, Real Estate Management, Construction, and Japanese Inn. The company is also involved in the planning and sales of investment-type and family-type condominiums, sales, planning, and development of resorts; undertakes comprehensive condominium management, leasing management, and cottage area management operations. In addition, it provides design and construction of buildings and condominiums to detached houses, renovations, and reforms. The company operates inns under Ito Yuki Tei, Ito Yuki Tei Kawana Bettei, Gyokuhokan, and Seiryuso brand name. Further, it engages in non-life insurance agency business; restaurant business; and provision of financial services, such as loans. The company was formerly known as FJ Next Co., Ltd. and changed its name to FJ NEXT Holdings Co., Ltd. in October 2021. FJ NEXT Holdings Co., Ltd. was incorporated in 1980 and is headquartered in Tokyo, Japan.",
   "publicSince": "",
   "incorporated": "1980",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
