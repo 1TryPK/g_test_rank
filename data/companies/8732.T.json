@@ -5,7 +5,7 @@
   "unitMultiplier": 1000000,
   "price": null,
   "priceDate": null,
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMzc0Nw==",
   "description": "Money Partners Group Co.,Ltd., through its subsidiaries, provides foreign exchange margin trading services via the Internet in Japan. The company serves individual investors and financial institutions placing foreign exchange margin trading business. The company was formerly known as Money Partners Co., Ltd. and changed its name to Money Partners Group Co.,Ltd. in October 2008. Money Partners Group Co.,Ltd. was incorporated in 2005 and is headquartered in Tokyo, Japan. As of February 13, 2025, Money Partners Group Co.,Ltd. operates as a subsidiary of Gaitame.Com Co. Ltd.",
   "publicSince": "20/06/2007",
   "incorporated": "2005",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2024",
