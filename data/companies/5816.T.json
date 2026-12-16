@@ -3,9 +3,9 @@
   "name": "Onamba Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 1435.0,
+  "price": 1435,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMDg0Ng==",
   "description": "Onamba Co., Ltd., together with its subsidiaries, manufactures and sells general-purpose wires, communication cables, consumer electronic equipment, information office equipment, and industrial electronic equipment in Japan, rest of Asia, Europe, and America. It offers wires and cables for machine internal; coaxial cables; cables for solar power generation, fixed, and moving applications; environmentally friendly cables; and harnesses for automobile, industrial equipment, and consumer products. The company also provides renewable energy resources products, including PVU-Finder, a solar power generation intelligent monitoring and control system; and E&E-Solution, a self-consumption integrated system. In addition, it offers junction boxes and cables for solar power generation systems, as well as branch boxes/extension and crossing cables; connectors for automobiles; and harness processing equipment and machinery. Onamba Co., Ltd. was incorporated in 1941 and is headquartered in Chuo, Japan.",
   "publicSince": "",
   "incorporated": "1941",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2025",
@@ -1061,6 +1061,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
