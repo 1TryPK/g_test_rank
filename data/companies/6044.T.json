@@ -5,7 +5,7 @@
   "unitMultiplier": 1000000,
   "price": null,
   "priceDate": null,
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUzMTM3OQ==",
   "description": "Sanki Service Corporation engages in the provision of design, construction, management, and maintenance services for various equipment in Japan. The company offers its services for call centre systems, air conditioning, electrical, kitchen equipment, water supply, drainage, and plumbing/sanitary facilities. It is also involved in the proposal of improvements, modifications, and optimizations to air conditioning, electrical equipment, and control functions tailored to each facility. Sanki Service Corporation was founded in 1976 and is headquartered in Himeji, Japan.",
   "publicSince": "23/04/2015",
   "incorporated": "1977",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
