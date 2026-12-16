@@ -5,7 +5,7 @@
   "unitMultiplier": 1000000,
   "price": null,
   "priceDate": null,
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMjcxMg==",
   "description": "CB GROUP MANAGEMENT Co., Ltd. operates as a specialized trading company primarily in Japan. The company was formerly known as Chuo Bussan Corporation and changed its name to CB GROUP MANAGEMENT Co., Ltd. in October 2016. The company was founded in 1920 and is headquartered in Tokyo, Japan. As of March 24, 2025, CB GROUP MANAGEMENT Co., Ltd. operates as a subsidiary of C Holdings Co., Ltd..",
   "publicSince": "",
   "incorporated": "1950",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2025",
