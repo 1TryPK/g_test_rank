@@ -3,9 +3,9 @@
   "name": "Atsugi Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 990.0,
+  "price": 990,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMDU2Nw==",
   "description": "Atsugi Co., Ltd. manufactures and sells legwear and innerwear products in Japan. It offers pantyhose, stockings, and lingerie products for women. The company also provides socks for women, children, and men. In addition, it is involved in the textile business; stockings and tights; real estate business; nursing care business; and selling electricity through solar power generation activities. Atsugi Co., Ltd. was incorporated in 1947 and is headquartered in Ebina, Japan.",
   "publicSince": "",
   "incorporated": "1947",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
