@@ -3,8 +3,8 @@
   "name": "A.S. Création Tapeten AG",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": 5.550000190734863,
-  "priceDate": "2026-12-10",
+  "price": 5.849999904632568,
+  "priceDate": "2026-12-16",
   "website": "",
   "description": "A.S. Création Tapeten AG manufactures and sells wallpapers in Germany and internationally. It operates through Segment wallpaper and Furnishing Fabrics Segments. The Wallpaper segment produces and distributes wallpapers and borders. The Furnishing Fabrics segment markets curtains and decorative fabrics, as well as sun protection products, such as pleated blinds, roller blinds, and vertical blinds. The company was founded in 1974 and is headquartered in Gummersbach, Germany.",
   "publicSince": "",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 1.0761945247650146,
+  "fxToUsd": 1.0745755434036255,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-13"
+  "fxUpdated": "2026-12-16"
 }

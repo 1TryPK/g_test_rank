@@ -3,8 +3,8 @@
   "name": "Nakayamafuku Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 481,
-  "priceDate": "2026-12-10",
+  "price": 477.0,
+  "priceDate": "2026-12-16",
   "website": "",
   "description": "Nakayamafuku Co.,Ltd. engages in trading home-use products in Japan and internationally. It is involved in selling storage, interior, frying pans and pots, and gardening supplies. The company offers its products through online, home centers, and supermarkets. It also imports and exports household metal ware, cooking appliances, lifestyle, sanitary, and storage products. Nakayamafuku Co.,Ltd. was founded in 1925 and is based in Osaka, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006189650855958462,
+  "fxToUsd": 0.006175012327730656,
   "fxCurrToFill": 1,
-  "fxUpdated": "2026-12-13"
+  "fxUpdated": "2026-12-16"
 }

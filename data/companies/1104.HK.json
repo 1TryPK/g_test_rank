@@ -3,8 +3,8 @@
   "name": "APAC Resources Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": 1.6100000143051147,
-  "priceDate": "2026-12-13",
+  "price": 1.7050000429153442,
+  "priceDate": "2026-12-16",
   "website": "",
   "description": "APAC Resources Limited, an investment holding company, engages in the commodity trading business in Hong Kong and the People’s Republic of China. It operates through Commodity Business, Resource Investment, and Principal Investment and Financial Services segments. The company also trades and invests in listed and unlisted securities of energy and natural resources companies. In addition, it engages in the provision of loan financing and money lending services; investments in financial assets; and investment in and development of mineral resources. Further, the company provides management services; consultancy services in corporate management; and metallurgy technology services. APAC Resources Limited was incorporated in 1998 and is headquartered in Wan Chai, Hong Kong.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.12771882116794586,
+  "fxToUsd": 0.1276756078004837,
   "fxCurrToFill": 1,
-  "fxUpdated": "2026-12-13"
+  "fxUpdated": "2026-12-16"
 }

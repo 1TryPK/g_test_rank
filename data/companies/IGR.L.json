@@ -3,8 +3,8 @@
   "name": "IG Design Group plc",
   "currency": "GBP",
   "unitMultiplier": 1000000,
-  "price": 101.5,
-  "priceDate": "2026-12-13",
+  "price": 100.0,
+  "priceDate": "2026-12-16",
   "website": "",
   "description": "IG Design Group plc engages in the design, production, and distribution of gift packaging, arty, goods not for resale, craft, stationery, and homeware consumable products in the United Kingdom, Europe, and Australia. The company also offers gift wraps, greeting cards, gift bags, Christmas crackers, partyware goods, and recyclable paper bags. In addition, the company provides notebooks, planners, pens, pencil cases, folders, photo frames, albums, and homeware. It serves retailers and wholesalers of greetings products, service merchandisers, and trading companies. The company was formerly known as International Greetings plc and changed its name to IG Design Group plc in June 2016. IG Design Group plc was incorporated in 1978 and is based in Newport Pagnell, the United Kingdom.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 1.2917894124984741,
+  "fxToUsd": 1.2824459075927734,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-13"
+  "fxUpdated": "2026-12-16"
 }

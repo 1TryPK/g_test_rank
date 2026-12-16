@@ -3,8 +3,8 @@
   "name": "Corem Property Group AB (publ)",
   "currency": "SEK",
   "unitMultiplier": 1000000,
-  "price": 3.9600000381469727,
-  "priceDate": "2026-12-13",
+  "price": 3.9200000762939453,
+  "priceDate": "2026-12-16",
   "website": "",
   "description": "Corem Property Group AB (publ), a commercial property company, owns, manages, develops, and leases office, warehousing/logistics, retail, health care, and social function properties in Sweden, Denmark, and the United States. The company owns 244 properties with a total lettable area of 2,048 thousand square meters. Corem Property Group AB (publ) was founded in 1993 and is headquartered in Stockholm, Sweden.",
   "publicSince": "",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 0.0957891121506691,
+  "fxToUsd": 0.09475269168615341,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-13"
+  "fxUpdated": "2026-12-16"
 }

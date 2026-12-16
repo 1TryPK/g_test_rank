@@ -3,8 +3,8 @@
   "name": "Okeanis Eco Tankers Corp.",
   "currency": "NOK",
   "unitMultiplier": 1000000,
-  "price": 804.0,
-  "priceDate": "2026-12-13",
+  "price": 758.0,
+  "priceDate": "2026-12-16",
   "website": "",
   "description": "Okeanis Eco Tankers Corp., a shipping company, owns and operates tanker vessels worldwide. It operates a fleet of 16 tanker vessels comprising eight modern Suezmax tankers and eight modern VLCC tankers focusing on the transportation of crude oil. The company was incorporated in 2018 and is based in Neo Faliro, Greece.",
   "publicSince": "03/07/2018",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 0.10055708885192871,
-  "fxCurrToFill": 0.10055708885192871,
-  "fxUpdated": "2026-12-13"
+  "fxToUsd": 0.09896139800548553,
+  "fxCurrToFill": 0.09896139800548553,
+  "fxUpdated": "2026-12-16"
 }

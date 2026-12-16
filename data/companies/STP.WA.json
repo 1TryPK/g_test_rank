@@ -3,8 +3,8 @@
   "name": "Stalprodukt S.A.",
   "currency": "PLN",
   "unitMultiplier": 1000000,
-  "price": 224.0,
-  "priceDate": "2026-12-10",
+  "price": 228.0,
+  "priceDate": "2026-12-16",
   "website": "",
   "description": "Stalprodukt S.A., together with its subsidiaries, manufactures and exports highly processed steel products in Poland. It operates through three segments: Electrical Sheets, Profiles, and Zinc. The company offers electrical sheets and tapes; transformer cores; steel structures for photovoltaic farms; hydrogen; cold-formed steel sections and profiles; and steel road and bridge barriers. It also provides electrolytic zinc, zinc alloys, concentrates, and by-products of metallurgical processes. The company was formerly known as ZPH Stalprodukt S.A. and changed its name to Stalprodukt S.A. in 2005. Stalprodukt S.A. was founded in 1971 and is based in Bochnia, Poland.",
   "publicSince": "",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 0.24176780879497528,
+  "fxToUsd": 0.24114397168159485,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-13"
+  "fxUpdated": "2026-12-16"
 }
