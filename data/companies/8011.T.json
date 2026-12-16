@@ -3,9 +3,9 @@
   "name": "Sanyo Shokai Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 1169.0,
+  "price": 1169,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMDU5Mw==",
   "description": "Sanyo Shokai Ltd. engages in the manufacture and sale of men's and women's clothes and accessories in Japan. The company sells its products through department stores, specialty stores, and directly managed stores. Sanyo Shokai Ltd. was founded in 1942 and is headquartered in Tokyo, Japan.",
   "publicSince": "",
   "incorporated": "1943",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
