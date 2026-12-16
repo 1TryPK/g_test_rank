@@ -3,7 +3,7 @@
   "name": "Goodfellow Inc.",
   "currency": "CAD",
   "unitMultiplier": 1000000,
-  "price": 10.989999771118164,
+  "price": 11.0,
   "priceDate": "2026-12-16",
   "website": "",
   "description": "Goodfellow Inc. engages in the wholesale distribution of building materials and floor coverings in Canada, the United States, and the United Kingdom. The company offers decking products, such as accessories, composite, framing, and wood products for outdoor spaces; flooring products, including ceramic, engineered, hardwood, laminate, stone product composite, sub-floor and accessories, and vinyl and WPC flooring products; and insulation and soundproofing products. It also provides lumber products, including cedar, douglas fir, engineered wood, goodlam, hardwood, hemlock, lumber, mining, pine, and treated wood and plywood; panel products comprising construction plywood, door core, hardwood plywood, medium density fiberboard and HDF, melamine, and oriented strand board; and roofing shingles and other roofing products. In addition, the company offers siding, consisting of accessories, engineered wood siding, pressure treated wood siding, and real wood; ceiling, hardware, and solid surface products; and wall concept, comprising wood planks and decorative planks. Further, it is involved in the remanufacturing, distribution, and brokerage of lumber and wood products; and provides timber fabrication and transformation such as custom timber manufacturing, custom milling services; wood treatments services; and hardware and steel connection solutions. Additionally, the company offers technical support and value-added services for industrial and manufacturing projects; glulam and heavy timber fabrication services; product sourcing and private label products; loading of trucks and containers, and packaging solutions. It serves commercial and residential sectors, including lumber yard retailers, manufacturers, industrial and infrastructure project partners, and floor covering specialists. The company was formerly known as Goodfellow Lumber Ltd. and changed its name to Goodfellow Inc. in October 1984. Goodfellow Inc. was founded in 1898 and is headquartered in Delson, Canada.",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 0.6926215291023254,
+  "fxToUsd": 0.6904217600822449,
   "fxCurrToFill": 1.0,
   "fxUpdated": "2026-12-16"
 }

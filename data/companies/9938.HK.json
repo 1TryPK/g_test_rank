@@ -3,7 +3,7 @@
   "name": "Wah Wo Holdings Group Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": 0.17499999701976776,
+  "price": 0.1809999942779541,
   "priceDate": "2026-12-16",
   "website": "",
   "description": "Wah Wo Holdings Group Limited, an investment holding company, provides aluminium works and related services in Hong Kong and the People’s Republic of China. It operates through Construction and Ancillary Services, and Rental of Investment Properties segments. The company engages in façade works, such as windows, window wall system, curtain wall system, and other façade members; design and build services for new buildings and renovation services for built premises, including installation of windows and other façade components, including metal doors, louvres, balustrades, grilles, and canopy; and rental of investment properties. It also offers renovation services comprising repair, replacement, upgrade or maintenance of windows, metal doors, and other façade components. The company was founded in 2002 and is headquartered in Kwai Chung, Hong Kong. Wah Wo Holdings Group Limited operates as a subsidiary of Ornate Bright Limited.",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.1276756078004837,
+  "fxToUsd": 0.12763242423534393,
   "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }

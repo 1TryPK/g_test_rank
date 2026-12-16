@@ -3,7 +3,7 @@
   "name": "Royal Deluxe Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": 0.23000000417232513,
+  "price": 0.2409999966621399,
   "priceDate": "2026-12-16",
   "website": "",
   "description": "Royal Deluxe Holdings Limited, an investment holding company, provides formwork erection and related ancillary services in Hong Kong. The company undertakes formwork erection projects for building construction and civil engineering works. It also develops construction technology; trades and rents table form, as well as offers related services; and provides fit-out and engineering design services. In addition, the company involved in the property holding, rental, and investment activities. It serves contractors, government-related entities, public transport operators, housing and airport authorities, theme park and resort operators, and property developers. The company was founded in 1994 and is headquartered in Kwun Tong, Hong Kong. Royal Deluxe Holdings Limited is a subsidiary of Wang K M Limited.",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.1276756078004837,
+  "fxToUsd": 0.12763242423534393,
   "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }

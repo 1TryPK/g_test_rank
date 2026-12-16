@@ -3,8 +3,8 @@
   "name": "Santak Holdings Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": 0.02199999988079071,
-  "priceDate": "2026-12-10",
+  "price": 0.020999999716877937,
+  "priceDate": "2026-12-16",
   "website": "",
   "description": "Santak Holdings Limited, together with its subsidiaries, manufactures and trades in precision machined components and related products in Singapore, the United States, Thailand, Ireland, Malaysia, and internationally. It operates in three segments: Precision Engineering, Trading and Distribution, and Investment and Management Services. The company offers precision machined components and sub-assemblies used in hard-disk drives, oil and gas equipment, medical equipment, sensor devices, fibre-optics connectors, consumer electronic devices, optical instrument devices, connectors/contacts, computer peripherals, and automotives. It also sources and supplies custom-made electronic, electrical, and mechanical components, including electro-mechanical, mechanical assemblies, metal enclosures and sheet metal components/products, as well as security/access control systems, OEM assembly of card readers, contactless smartcards, die-cast and machined parts, stamped parts, heatsinks, solenoids, and coils. In addition, the company offers management, administrative, supervisory, and consultancy services. It serves companies and contract manufacturers. Santak Holdings Limited was founded in 1978 and is based in Singapore.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.7711883783340454,
+  "fxToUsd": 0.766442060470581,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-13"
+  "fxUpdated": "2026-12-16"
 }

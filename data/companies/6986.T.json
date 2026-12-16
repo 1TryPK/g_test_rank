@@ -3,7 +3,7 @@
   "name": "Futaba Corporation",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 567.0,
+  "price": 574.0,
   "priceDate": "2026-12-16",
   "website": "",
   "description": "Futaba Corporation, together with its subsidiaries, designs, develops, manufactures, and sells electronic equipment, radio control, and manufacturing equipment in Japan, the United States, Europe, rest of Asia, and internationally. It operates through Electronic Systems; and Machinery and Tooling segments. The Electronic Systems segment offers composite modules, radio control equipment for industrial and hobby, robotics products for drones and servos, organic light-emitting diode, touch panels, and VFDs, as well as industrial servos and transmitters. The Machinery and Tooling segment provides press die set components, mold base components, and precision plates, as well as equipment for automation and streamlining molding works. Further, it offers parts of robots, and radio control hobby. Futaba Corporation was incorporated in 1948 and is headquartered in Mobara, Japan.",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006175012327730656,
+  "fxToUsd": 0.0061646196991205215,
   "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }

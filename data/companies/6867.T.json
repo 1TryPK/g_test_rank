@@ -3,7 +3,7 @@
   "name": "Leader Electronics Corporation",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 355.0,
+  "price": 357.0,
   "priceDate": "2026-12-16",
   "website": "",
   "description": "Leader Electronics Corporation engages in the research and development, manufacturing, and sale of electronic measuring instruments in Japan and internationally. The company provides video and broadcast related products, such as waveform monitors, rasterizers, IP, handheld, SG, etc.; radio wave related products, including field tester and cloud data services; and accessories comprising rack mount adapters, blank panels, SFP transceivers, power supplies, and other related products. It also offers SFR-Fit, a software for measuring the modulation transfer function. The company was formerly known as Ohmatsu Denki Co., Ltd. and changed its name to Leader Electronics Corporation in 1966. Leader Electronics Corporation was incorporated in 1954 and is headquartered in Yokohama, Japan.",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006175012327730656,
+  "fxToUsd": 0.0061646196991205215,
   "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }

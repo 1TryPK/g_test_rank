@@ -3,7 +3,7 @@
   "name": "DGA Spólka Akcyjna",
   "currency": "PLN",
   "unitMultiplier": 1000000,
-  "price": 22.0,
+  "price": 21.0,
   "priceDate": "2026-12-16",
   "website": "",
   "description": "DGA Spólka Akcyjna provides advisory services in Poland. It offers project management; training, consulting, and organizational projects; projects related to the labor market; pilot and innovation projects; acceleration projects; research projects; project preparation; and project settlement and evaluation services. The company was founded in 1990 and is headquartered in Poznan, Poland.",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 0.24114397168159485,
+  "fxToUsd": 0.23877176642417908,
   "fxCurrToFill": 1.0,
   "fxUpdated": "2026-12-16"
 }

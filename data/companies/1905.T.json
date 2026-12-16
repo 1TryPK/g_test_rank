@@ -3,7 +3,7 @@
   "name": "Tenox Corporation",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 1423.0,
+  "price": 1472.0,
   "priceDate": "2026-12-16",
   "website": "",
   "description": "Tenox Corporation engages in the construction business in Japan. The company provides foundation works; and civil engineering and construction consulting services. It also sells concrete piles and steel pipe piles, as well as rents equipment. In addition, it offers contracting services for ground improvement work. Further, the company engages in real estate rental business. The company was incorporated in 1970 and is headquartered in Minato, Japan.",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006175012327730656,
+  "fxToUsd": 0.0061646196991205215,
   "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }

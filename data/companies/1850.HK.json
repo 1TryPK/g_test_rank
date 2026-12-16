@@ -3,8 +3,8 @@
   "name": "Beautiful Life Group Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": 0.3100000023841858,
-  "priceDate": "2026-12-13",
+  "price": 0.3199999928474426,
+  "priceDate": "2026-12-16",
   "website": "",
   "description": "Beautiful Life Group Holdings Limited, an investment holding company, operates as a fire service installation contractor in Hong Kong. It engages in the design, supply, and installation of fire safety systems and other engineering and construction related activities for buildings under construction or re-development. The company is also involved in the maintenance and repair of fire safety systems for built premises. In addition, it engages in trading of fire service accessories, including branded fire services equipment. The company was formerly known as HSC Resources Group Limited and changed its name to Beautiful Life Group Holdings Limited in April 2026. Beautiful Life Group Holdings Limited was founded in 1985 and is based in Kowloon Bay, Hong Kong.",
   "publicSince": "13/04/2017",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.1276756078004837,
+  "fxToUsd": 0.12763242423534393,
   "fxCurrToFill": 1.0,
   "fxUpdated": "2026-12-16"
 }

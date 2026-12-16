@@ -3,7 +3,7 @@
   "name": "Mitachi Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 1811.0,
+  "price": 1849.0,
   "priceDate": "2026-12-16",
   "website": "",
   "description": "Mitachi Co., Ltd. provides and sells semiconductors, electronic components, and electronics manufacturing services in Japan and internationally. It engages in the sale of semiconductors, LCDs, as well as electronics components and motors for various electronics industries, such as amusement, industrial, consumer, and communication equipment, as well as car electronics and other industries. The company also manufactures and sells electronic devices and modules; and assembly equipment for electronic devices, including SMT line and inspection systems. Mitachi Co., Ltd. was founded in 1972 and is headquartered in Nagoya, Japan.",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006175012327730656,
+  "fxToUsd": 0.0061646196991205215,
   "fxCurrToFill": 1.0,
   "fxUpdated": "2026-12-16"
 }

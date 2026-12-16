@@ -3,7 +3,7 @@
   "name": "ICO Group Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": 0.25,
+  "price": 0.22100000083446503,
   "priceDate": "2026-12-16",
   "website": "",
   "description": "ICO Group Limited, an investment holding company, provides IT application services to institutions and enterprises in Hong Kong and Malaysia. It operates through five segments: IT Application and Solution Development Services, IT Infrastructure Solutions Services, IT Secondment Services, IT Maintenance and Support Services, and Property Leasing. The company engages in the design and implementation of IT applications; and procurement of third-party hardware and software. It also provides IT infrastructure solutions; and sells IT infrastructure solution-related hardware and software. In addition, the company is involved in the provision of IT secondment, maintenance, and support services; development and sale of software; property holding and leasing; information technology services; and e-commerce business. It serves various industries, such as banking, finance and insurance, government departments, exchanges and regulatory bodies, telecommunication, distribution and retail, logistics and media, universities and schools, construction, manufacturing, and others. ICO Group Limited was founded in 1992 and is headquartered in Kowloon, Hong Kong.",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.1276756078004837,
+  "fxToUsd": 0.12763242423534393,
   "fxCurrToFill": 1.0,
   "fxUpdated": "2026-12-16"
 }

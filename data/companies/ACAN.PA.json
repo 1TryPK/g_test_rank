@@ -3,7 +3,7 @@
   "name": "Acanthe Développement",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": 0.1655000001192093,
+  "price": 0.164000004529953,
   "priceDate": "2026-12-16",
   "website": "",
   "description": "Acanthe Développement is a European Company, with a capital of 22,468,153 euros, whose registered office is located in Paris 8th, 55 rue Pierre Charron, and registered with the Paris Trade and Companies Register under number 735 620 205. ACANTHE DÉVELOPPEMENT shares are listed on Euronext Paris of NYSE Euronext (compartment C, ISIN FR 0000064602). Acanthe Développement was incorporrated in France.",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 1.0745755434036255,
+  "fxToUsd": 1.066894292831421,
   "fxCurrToFill": 1.0,
   "fxUpdated": "2026-12-16"
 }

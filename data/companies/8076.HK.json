@@ -3,8 +3,8 @@
   "name": "Sing Lee Software (Group) Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": 0.023000000044703484,
-  "priceDate": "2026-12-10",
+  "price": 0.019999999552965164,
+  "priceDate": "2026-12-16",
   "website": "",
   "description": "Sing Lee Software (Group) Limited, an investment holding company, together with its subsidiaries, develops and sells information and network technologies and services to the financial industry in the People’s Republic of China. It develops and sells software and hardware products, as well as provides technical support services. The company was founded in 1993 and is headquartered in Central, Hong Kong.",
   "publicSince": "",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 0.12771882116794586,
-  "fxCurrToFill": 0.8532000383046184,
-  "fxUpdated": "2026-12-13"
+  "fxToUsd": 0.12763242423534393,
+  "fxCurrToFill": 0.8551882448779415,
+  "fxUpdated": "2026-12-16"
 }

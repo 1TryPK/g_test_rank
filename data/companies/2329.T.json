@@ -3,7 +3,7 @@
   "name": "Tohokushinsha Film Corporation",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 446.0,
+  "price": 445.0,
   "priceDate": "2026-12-16",
   "website": "",
   "description": "Tohokushinsha Film Corporation engages in television distribution business in Japan. It operates through four segments: Advertising Production, Content Production, Media, and Properties. The company engages in creating a range of advertising videos, including TV commercials, web videos, music videos, social media advertisements, digital signage, and branding videos; promotion planning/production; feature films, television series, animations, and games; production of theatrical feature films and drama series; development and production of TV programming and video content; post-production services, such as video editing, audio editing, color grading, visual composition, and generation of subtitles; broadcasting and streaming; and licensing and merchandising, as well as acts as a creative agency that handles planning and development of marketing plans, and implements and conducts campaigns across all communication areas. It also sells video equipment; imports and sells fabrics for interior decoration; sells storage media for broadcast use; and manufactures and sells Japanese sake products. Tohokushinsha Film Corporation was founded in 1961 and is headquartered in Tokyo, Japan.",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006175012327730656,
+  "fxToUsd": 0.0061646196991205215,
   "fxCurrToFill": 1.0,
   "fxUpdated": "2026-12-16"
 }

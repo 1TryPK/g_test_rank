@@ -3,7 +3,7 @@
   "name": "Emperor Watch & Jewellery Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": 0.24199999868869781,
+  "price": 0.25,
   "priceDate": "2026-12-16",
   "website": "",
   "description": "Emperor Watch & Jewellery Limited, an investment holding company, engages in the sale of watches and jewelry products. It is involved in retailing European-made watches and jewelry products under the Emperor Jewellery brand name; and property investment activities. The company also offers jewelry products, including rings, necklaces, pendants, bangles, bracelets, earrings, and charms, as well as bridal jewelry products. The company sells its products through self-branded stores, watch boutiques, and multi-brand watch stores, as well as through an online shopping platform. It has operations in Hong Kong, Macau, Chinese Mainland, Singapore, and Malaysia. Emperor Watch & Jewellery Limited was founded in 1942 and is based in Wan Chai, Hong Kong. The company operates as a subsidiary of Emperor Watch & Jewellery Group Holdings Limited.",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 0.1276756078004837,
+  "fxToUsd": 0.12763242423534393,
   "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }

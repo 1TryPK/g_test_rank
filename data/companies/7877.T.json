@@ -3,7 +3,7 @@
   "name": "Eidai Kako Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 2112.0,
+  "price": 2057.0,
   "priceDate": "2026-12-16",
   "website": "",
   "description": "Eidai Kako Co.,Ltd. manufactures and sells plastic sheets in Japan. The company offers plastic profile extrusion molding products comprising interior and exterior components for electric appliances, interior and exterior materials for housing, interior and exterior components for office furniture, car floor mats, and bathtub covers. It also provides semiconductor-related parts, including stick magazines, storing IC devices, various electronic components, etc.; industrial parts that are used in the field of terminal block covers, LED lighting covers, and copy machine lens covers; sewer pipe rehabilitation materials; steel furniture components; and components for air conditioners, washing machines, and lighting equipment, as well as drying machine stands, hoses, and refrigerator packings. The company imports and exports its products. Eidai Kako Co.,Ltd. was founded in 1949 and is headquartered in Osaka, Japan.",
@@ -1093,7 +1093,7 @@
   "incorporated": "1956",
   "companyId": "4986593",
   "fillCurr": "JPY",
-  "fxToUsd": 0.006175012327730656,
+  "fxToUsd": 0.0061646196991205215,
   "fxCurrToFill": 1.0,
   "fxUpdated": "2026-12-16"
 }
