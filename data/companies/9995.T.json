@@ -5,7 +5,7 @@
   "unitMultiplier": 1000000,
   "price": null,
   "priceDate": null,
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMjc4NQ==",
   "description": "GLOSEL Co., Ltd. operates as a semiconductor trading company in Japan. The company provides integrated circuits, semiconductor devices, display devices, and other electric parts and instruments. It also offers storage products, printed wiring boards, sensors, communication devices, and optic products. In addition, the company develops semiconductor strain sensors under the STREAL brand. Further, it develops custom LSI, embedded software, and electronic manufacturing systems. The company was formerly known as RENESAS EASTON Co., Ltd. and changed its name to GLOSEL Co., Ltd. in July 2019. GLOSEL Co., Ltd. was incorporated in 1954 and is headquartered in Tokyo, Japan. As of February 28, 2024, GLOSEL Co., Ltd. operates as a subsidiary of Macnica, Inc..",
   "publicSince": "",
   "incorporated": "1954",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2025",
