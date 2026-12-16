@@ -3,9 +3,9 @@
   "name": "Nankai Tatsumura Construction Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 416.0,
+  "price": 416,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMDExOA==",
   "description": "Nankai Tatsumura Construction Co., Ltd. engages in the construction, design, and real estate businesses in Japan. The company is involved in structural and architectural design, construction management, and delivering of buildings, such as commercial, medical and welfare, public, educational and cultural facilities, and apartments; and home renovation business. It also engages in road, river, tunnel, and water and sewage facility construction; residential land development; land preparation work; redevelopment project; and maintenance work. In addition, the company is involved in track laying, signals and communications, electrical equipment, and seismic reinforcement; replacing rails and sleepers; fixing rail distortions; and seismic reinforcement. The company was founded in 1944 and is headquartered in Osaka, Japan. Nankai Tatsumura Construction Co., Ltd. is a subsidiary of Nankai Electric Railway Co., Ltd.",
   "publicSince": "",
   "incorporated": "1944",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
