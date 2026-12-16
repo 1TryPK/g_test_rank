@@ -3,9 +3,9 @@
   "name": "Sato Foods Industries Co., Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 1959.0,
+  "price": 1959,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMDQ4NA==",
   "description": "Sato Foods Industries Co., Ltd. engages in the food processing business in Japan. The company manufactures and sells tea extracts, plant extracts, natural flavorings, and powdered alcohol. Its powdered alcohol is used in snacks, premixes, drinks, soups, processed seafood and livestock food, prepared meals, pickles, food boiled in soy sauce, processed agricultural food, etc.; and plant extracts are used in fruit juice powders, vegetable powders, and coffee extracts. The company’s powdered tea extracts are used in instant teas, tea machines and cup vending machines, health food, cakes, and various types of general food processing; and naturally derived flavorings are used in noodle broths, sauces, soups, dressings, Chinese noodles, snacks, oden, pickles, and prepared dishes. Sato Foods Industries Co., Ltd. was founded in 1950 and is headquartered in Komaki, Japan.",
   "publicSince": "",
   "incorporated": "1962",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
