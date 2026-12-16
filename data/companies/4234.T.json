@@ -3,9 +3,9 @@
   "name": "Sun A.Kaken Company,Limited",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 1187.0,
+  "price": 1187,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMTA1Mg==",
   "description": "Sun A.Kaken Company,Limited manufactures and sells packaging materials and related products in Japan. It operates through Light Packaging Materials, Industrial Materials, and Functional Materials segments. The company offers sealed bag for microwave cooking, easy peel open film lid, easy to open packaging material, PTP packaging sheets for medical products, air cushioning packaging material, emergency air mattress, and contents-resistant pack aging material; substrate material for adhesive tape, release paper, and other special tapes; surface protective film, antibacterial and anti-viral, clean room use and adhesive, and other functional products; and environmentally friendly products. Sun A.Kaken Company,Limited was incorporated in 1942 and is headquartered in Chuo, Japan.",
   "publicSince": "",
   "incorporated": "1942",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
