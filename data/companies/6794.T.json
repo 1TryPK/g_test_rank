@@ -3,9 +3,9 @@
   "name": "Foster Electric Company, Limited",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 4460.0,
+  "price": 4460,
   "priceDate": "2026-12-16",
-  "website": "",
+  "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMTc5Nw==",
   "description": "Foster Electric Company, Limited, together with its subsidiaries, manufactures and sells loudspeakers, audio equipment, and electronical equipment in Japan, China, the United States, rest of Asia, Europe, and internationally. It operates in three segments: Speaker, Mobile Audio, and Other. The company offers various speaker products, including automotive, USB, general, flat-screen TVs, and 2 in 1 vibration, as well as speaker systems. It also provides mobile audio products, such as mobile phone headsets, headphones, earphones, Bluetooth headsets, and earphone drivers, as well as vibration actuators. In addition, the company offers automotive components and products comprising alarm, eCall, audio, and acoustic vehicle alerting system speakers, as well as actuators, headphones, and alarm buzzers; small acoustic components, such as magnetics buzzers and sounders for alarm sounds; products under the Fostex brand; and logistics services. Foster Electric Company, Limited was incorporated in 1948 and is headquartered in Akishima, Japan.",
   "publicSince": "",
   "incorporated": "1948",
@@ -13,7 +13,7 @@
   "fillCurr": "JPY",
   "posTotal": "",
   "posMarket": "",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-16",
   "periods": [
     "LTM",
     "FY2026",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 0.0061646196991205215,
-  "fxCurrToFill": 1.0,
+  "fxCurrToFill": 1,
   "fxUpdated": "2026-12-16"
 }
