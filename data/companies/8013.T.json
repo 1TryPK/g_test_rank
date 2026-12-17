@@ -3,8 +3,8 @@
   "name": "Naigai Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 312,
-  "priceDate": "2026-12-16",
+  "price": 319.0,
+  "priceDate": "2026-12-17",
   "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMDU3MQ==",
   "description": "Naigai Co.,Ltd. engages in planning, manufacture, wholesale, import, and export of textile products in Japan and internationally. It offers men's, ladies’, children's socks and panty stockings, etc. through retail and wholesale channels. The company was founded in 1920 and is headquartered in Tokyo, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.0061646196991205215,
+  "fxToUsd": 0.006192679051309824,
   "fxCurrToFill": 1,
-  "fxUpdated": "2026-12-16"
+  "fxUpdated": "2026-12-17"
 }

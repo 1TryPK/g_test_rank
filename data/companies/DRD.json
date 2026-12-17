@@ -3,8 +3,8 @@
   "name": "DRDGOLD Limited",
   "currency": "USD",
   "unitMultiplier": 1000000,
-  "price": 21.764999389648438,
-  "priceDate": "2026-12-16",
+  "price": 22.030000686645508,
+  "priceDate": "2026-12-17",
   "website": "",
   "description": "DRDGOLD Limited, a gold mining company, engages in the extraction of gold from the retreatment of surface mine tailings in South Africa. The company was formerly known as Durban Roodepoort Deep Limited and changed its name to DRDGOLD Limited in 2004. The company was incorporated in 1895 and is headquartered in Johannesburg, South Africa. DRDGOLD Limited is a subsidiary of Sibanye Gold Proprietary Limited.",
   "publicSince": "",
@@ -1097,6 +1097,6 @@
     ]
   },
   "fxToUsd": 1.0,
-  "fxCurrToFill": 17.75510034539824,
-  "fxUpdated": "2026-12-16"
+  "fxCurrToFill": 17.743690419580208,
+  "fxUpdated": "2026-12-17"
 }

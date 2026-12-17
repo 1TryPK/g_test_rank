@@ -3,8 +3,8 @@
   "name": "A-Sonic Aerospace Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": 0.5049999952316284,
-  "priceDate": "2026-12-10",
+  "price": 0.5,
+  "priceDate": "2026-12-17",
   "website": "",
   "description": "A-Sonic Aerospace Limited, an investment holding company, engages in the aviation and logistics business in People’s Republic of China, Hong Kong, Australia, Singapore, the United States, and internationally. The company purchases, owns, leases, and sells aircraft, aircraft engines and components. It also provides logistic solutions, including international and domestic multi-modal transportation, warehousing, distribution, customs clearance, and airport ground services; freight forwarding; supply chain management services; and retrofit solutions, as well as supply of aircraft systems and aerospace components. A-Sonic Aerospace Limited was incorporated in 2003 and is based in Singapore.",
   "publicSince": "",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 0.766442060470581,
-  "fxCurrToFill": 0.766442060470581,
-  "fxUpdated": "2026-12-16"
+  "fxToUsd": 0.7672712206840515,
+  "fxCurrToFill": 0.7672712206840515,
+  "fxUpdated": "2026-12-17"
 }

@@ -3,8 +3,8 @@
   "name": "Three F Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 538,
-  "priceDate": "2026-12-16",
+  "price": 531.0,
+  "priceDate": "2026-12-17",
   "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMzI4Ng==",
   "description": "Three F Co.,Ltd. manages and operates convenience, franchise, and managed stores in Japan. The company offers yakitori, chilled bento and sushi, prepared foods, and mochiponyo through its stores. It operates its stores under the Lawson and gooz names. The company was founded in 1979 and is headquartered in Yokohama, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.0061646196991205215,
+  "fxToUsd": 0.006192679051309824,
   "fxCurrToFill": 1,
-  "fxUpdated": "2026-12-16"
+  "fxUpdated": "2026-12-17"
 }

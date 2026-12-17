@@ -3,8 +3,8 @@
   "name": "Graines Voltz S.A.",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": 12.600000381469727,
-  "priceDate": "2026-12-16",
+  "price": 12.199999809265137,
+  "priceDate": "2026-12-17",
   "website": "",
   "description": "Graines Voltz S.A. distributes flower and vegetable seeds in France and internationally. The company also offers vegetables, aromatics, and herbs. It serves professionals, market gardeners, nursery, and horticulturists, as well as local authorities and private individuals. Graines Voltz S.A. was incorporated in 1985 and is headquartered in Colmar, France.",
   "publicSince": "",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 1.066894292831421,
+  "fxToUsd": 1.0694043636322021,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-16"
+  "fxUpdated": "2026-12-17"
 }

@@ -3,8 +3,8 @@
   "name": "UG Healthcare Corporation Limited",
   "currency": "SGD",
   "unitMultiplier": 1000000,
-  "price": 0.061000000685453415,
-  "priceDate": "2026-12-16",
+  "price": 0.06400000303983688,
+  "priceDate": "2026-12-17",
   "website": "",
   "description": "UG Healthcare Corporation Limited, an investment holding company, manufactures and sells disposable gloves. It operates through Latex Examination Gloves, Nitrile Examination Gloves, and Other Ancillary Products segments. The company distributes ancillary products, including disposable examination gloves, reusable gloves, and other medical disposables, as well as non-glove hygiene and healthcare ancillary products. It serves customers under the Unigloves brand name in Europe, North America, South America, Africa, Asia, and internationally. UG Healthcare Corporation Limited was founded in 1989 and is based in Singapore.",
   "publicSince": "05/12/2014",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.766442060470581,
+  "fxToUsd": 0.7672712206840515,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-16"
+  "fxUpdated": "2026-12-17"
 }

@@ -3,8 +3,8 @@
   "name": "The Kaneshita Construction Co.,Ltd.",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 3370,
-  "priceDate": "2026-12-16",
+  "price": 3400.0,
+  "priceDate": "2026-12-17",
   "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMDEzMw==",
   "description": "The Kaneshita Construction Co.,Ltd. provides design, planning, survey, supervision, investigation, and construction civil engineering and architectural works in Japan. The company undertakes civil engineering works, including roads, tunnels, bridges, rivers, and water and sewage facilities, as well as road pavement, erosion control, port construction, and landscaping and construction works. It also engages in the management of buildings; and provision of regular inspection, repair, cleaning, and maintenance management services, as well as disaster recovery services. In addition, the company manufactures and sells recycled mixtures as a recycled resource, as well as paving materials; and recycles industrial waste. Further, it is involved in the food and beverage business. The Kaneshita Construction Co.,Ltd. was founded in 1935 and is headquartered in Miyazu, Japan.",
   "publicSince": "",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 0.0061646196991205215,
+  "fxToUsd": 0.006192679051309824,
   "fxCurrToFill": 1,
-  "fxUpdated": "2026-12-16"
+  "fxUpdated": "2026-12-17"
 }
