@@ -3,8 +3,8 @@
   "name": "Design Capital Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": 0.17599999904632568,
-  "priceDate": "2026-12-16",
+  "price": 0.1770000010728836,
+  "priceDate": "2026-12-18",
   "website": "",
   "description": "Design Capital Limited, an investment holding company, engages in the furniture business across Singapore, the United States, and Malaysia. It operates through Interior Design, Furniture Sales, and U.S. Furniture Sales segments. The Interior Design segment provides interior design and fitting-out services for homes, offices, and commercial projects, as well as supplies and installs custom-made furniture. Its Furniture Sales segment focuses on the sale of furniture and managing projects; operation of furniture retail shops under the Marquis, Lifestorey, and OM brand names in Singapore; and supply of furniture to both individual and corporate customers. The U.S. Furniture Sales segment engages in the online sale of furniture in the U.S. market featuring brands, such as Target Marketing Systems, TMS, Simple Living, and Lifestorey. The company also procures furniture. Design Capital Limited was founded in 1981 and is headquartered in Singapore.",
   "publicSince": "24/04/2019",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 0.12764187157154083,
-  "fxCurrToFill": 0.16635821614388618,
-  "fxUpdated": "2026-12-17"
+  "fxToUsd": 0.12762264907360077,
+  "fxCurrToFill": 0.16627699973821589,
+  "fxUpdated": "2026-12-18"
 }

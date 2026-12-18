@@ -3,8 +3,8 @@
   "name": "SOMAR Corporation",
   "currency": "JPY",
   "unitMultiplier": 1000000,
-  "price": 6540.0,
-  "priceDate": "2026-12-17",
+  "price": 6570.0,
+  "priceDate": "2026-12-18",
   "website": "https://disclosure2.edinet-fsa.go.jp/WEEE0040.aspx?bXVsPUUwMjY3Mw==",
   "description": "SOMAR Corporation engages in materials, environmental and food materials, and other businesses in Japan and internationally. The company offers films used in production processes, weak adhesive films, thermal expansion releasing adhesive films, UV curable adhesive films, and cooling releasing films; SMD/sealing matelials; electric and electronic parts, such as outer protection/moisture-proof materials and related materials; optical instruments, including high light-shading /non-light reflection films; insulation materials for motors; sealing materials for electronic control devices; ink-jet printing films; large copy machine printing films; slime control agents; preservative; rheology modifiers; and food ingredients comprising thickener or stabilizer, and dehydrated vegetables. SOMAR Corporation was formerly known as Marusho Industrial Co., Ltd. and changed its name to SOMAR Corporation in 1984. The company was incorporated in 1948 and is headquartered in Tokyo, Japan.",
   "publicSince": "",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.006192679051309824,
+  "fxToUsd": 0.006184789352118969,
   "fxCurrToFill": 1,
-  "fxUpdated": "2026-12-17"
+  "fxUpdated": "2026-12-18"
 }

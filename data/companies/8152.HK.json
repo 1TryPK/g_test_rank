@@ -3,8 +3,8 @@
   "name": "M&L Holdings Group Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": 0.0949999988079071,
-  "priceDate": "2026-12-16",
+  "price": 0.10199999809265137,
+  "priceDate": "2026-12-18",
   "website": "",
   "description": "M&L Holdings Group Limited, an investment holding company, engages in the trading and leasing of construction machinery and spare parts in the People's Republic of China, Hong Kong, Vietnam, other Asia Pacific countries, the United States, Australia, and internationally. It operates through Tunnelling and Foundation segments. The company provides specialized cutting tools and parts for construction equipment, including disc cutters, which are used in conjunction with tunnel boring machines; and microtunnelling equipment. It also offers fabricated construction steel works and equipment, as well as repair and maintenance services. In addition, the company is involved in the property investment business. The company was founded in 1994 and is headquartered in Tsim Sha Tsui, Hong Kong. M&L Holdings Group Limited operates as a subsidiary of JAT United Company Limited.",
   "publicSince": "20/07/2017",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 0.12764187157154083,
+  "fxToUsd": 0.12762264907360077,
   "fxCurrToFill": 1,
-  "fxUpdated": "2026-12-17"
+  "fxUpdated": "2026-12-18"
 }

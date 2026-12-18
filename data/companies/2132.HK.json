@@ -3,8 +3,8 @@
   "name": "Landrich Holding Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": 0.1679999977350235,
-  "priceDate": "2026-12-17",
+  "price": 0.17000000178813934,
+  "priceDate": "2026-12-18",
   "website": "",
   "description": "Landrich Holding Limited, an investment holding company, engages in the construction engineering works in Hong Kong. The company undertakes civil engineering works as either a main contractor or a subcontractor. It is involved in the construction of roads and drainage works; site formation works; and building works. The company was founded in 1993 and is headquartered in Tsuen Wan, Hong Kong. Landrich Holding Limited is a subsidiary of New Brilliance Enterprises Limited.",
   "publicSince": "19/10/2020",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.12764187157154083,
+  "fxToUsd": 0.12762264907360077,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-17"
+  "fxUpdated": "2026-12-18"
 }

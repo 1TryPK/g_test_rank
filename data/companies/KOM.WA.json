@@ -3,8 +3,8 @@
   "name": "Komputronik S.A.",
   "currency": "PLN",
   "unitMultiplier": 1000000,
-  "price": 5.360000133514404,
-  "priceDate": "2026-12-17",
+  "price": 5.5,
+  "priceDate": "2026-12-18",
   "website": "",
   "description": "Komputronik S.A. distributes IT equipment, consumer electronics, household appliances, and software under the Komputronik brand name in Poland. The company offers smartphones, laptops, gaming accessories, smartwatches and accessories, small household appliances, smart home, and seasonal products. It also provides home and garden products. In addition, the company offers computer hardware and peripherals and IT and implementation services. Komputronik S.A. was founded in 1996 and is headquartered in Poznan, Poland.",
   "publicSince": "06/07/2007",
@@ -1096,7 +1096,7 @@
       0
     ]
   },
-  "fxToUsd": 0.23975354433059692,
+  "fxToUsd": 0.24086518585681915,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-17"
+  "fxUpdated": "2026-12-18"
 }

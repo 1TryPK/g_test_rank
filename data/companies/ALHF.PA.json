@@ -3,8 +3,8 @@
   "name": "HF Company SA",
   "currency": "EUR",
   "unitMultiplier": 1000000,
-  "price": 3.7699999809265137,
-  "priceDate": "2026-12-17",
+  "price": 3.740000009536743,
+  "priceDate": "2026-12-18",
   "website": "",
   "description": "HF Company SA operates as a holding company focused on financial and industrial investments in Asia, France, and the United States. The company also designs and markets network equipment and services for the television, telecommunications, and energy markets, including network access products (FTTC, xDSL) such as splitters, filters, baluns, line protection, powerline kits, switches, power supplies for network equipment, and engineering services. HF Company SA was founded in 1988 and is headquartered in Tours, France.",
   "publicSince": "",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 1.0694043636322021,
+  "fxToUsd": 1.068376064300537,
   "fxCurrToFill": 1,
-  "fxUpdated": "2026-12-17"
+  "fxUpdated": "2026-12-18"
 }

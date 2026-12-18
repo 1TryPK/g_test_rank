@@ -3,8 +3,8 @@
   "name": "Kin Pang Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": 0.10199999809265137,
-  "priceDate": "2026-12-17",
+  "price": 0.10300000011920929,
+  "priceDate": "2026-12-18",
   "website": "",
   "description": "Kin Pang Holdings Limited, an investment holding company, provides building and ancillary services in Macau and Hong Kong. It is involved in the foundation associated works, hard landscaping, alteration and addition works, road works, water pipe works, electrical and mechanical work, and other ancillary building works. The company also engages in the civil engineering business and management of machineries. It provides its services to hotel and casino resorts, property developers, infrastructures of water supply, and public amenities and utilities, such as carriageways, footpaths, drains and sewers. The company was founded in 2006 and is headquartered in Macau. Kin Pang Holdings Limited operates as a subsidiary of Fortunate Year Investments Limited.",
   "publicSince": "14/12/2017",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 0.12764187157154083,
-  "fxCurrToFill": 1.0299550733118013,
-  "fxUpdated": "2026-12-17"
+  "fxToUsd": 0.12762264907360077,
+  "fxCurrToFill": 1.029953093817776,
+  "fxUpdated": "2026-12-18"
 }

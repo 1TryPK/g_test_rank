@@ -3,8 +3,8 @@
   "name": "Win Hanverky Holdings Limited",
   "currency": "HKD",
   "unitMultiplier": 1000000,
-  "price": 0.2800000011920929,
-  "priceDate": "2026-12-13",
+  "price": 0.26499998569488525,
+  "priceDate": "2026-12-18",
   "website": "",
   "description": "Win Hanverky Holdings Limited, together with its subsidiaries, manufactures, retails, and sells sports, fashion and outdoor brands in Mainland China, Europe, Other Asian countries, the United States, Hong Kong, Canada, and internationally. It operates through Sportswear Manufacturing Business and High-end Functional Outerwear Manufacturing Business segments. The company offers sportswear, functional outerwear, fashion apparel, and related accessories. It also engages in property holding business; and manufacturing and trading of garment products. Win Hanverky Holdings Limited was incorporated in 2005 and is headquartered in Kowloon, Hong Kong. Win Hanverky Holdings Limited is a subsidiary of Quinta Asia Limited.",
   "publicSince": "05/09/2006",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 0.12771882116794586,
+  "fxToUsd": 0.12762264907360077,
   "fxCurrToFill": 1,
-  "fxUpdated": "2026-12-13"
+  "fxUpdated": "2026-12-18"
 }

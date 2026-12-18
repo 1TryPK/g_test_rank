@@ -3,8 +3,8 @@
   "name": "Bowim S.A.",
   "currency": "PLN",
   "unitMultiplier": 1000000,
-  "price": 7.300000190734863,
-  "priceDate": "2026-12-17",
+  "price": 7.320000171661377,
+  "priceDate": "2026-12-18",
   "website": "",
   "description": "Bowim S.A. engages in distribution of carbon steel products in Poland, rest of the European Union, and internationally. The company offers steel products, including hot rolled plates and sheets, cold rolled, and galvanized coils and sheets; reinforcement steel, such as rebars and round bars, as well as round, square and flat bars; wire rods, ribbed wires, welded wires, and welded reinforcement mesh made of ribbed wire; conduit, structural, boiler, and general purpose tubes; precision tubes; welded tubes; cold bent and hot rolled section products, including equal and unequal angles, U-channels, half-closed channels, square and rectangular hollow sections, economical U-channels, H-beams, and wide-flange beams; and reinforcing prefabricated products. It also provides black and insulated pipes; and pipe fittings for pipelines. In addition, the company offers steel services comprising shearing cold rolled galvanized/aluminum-zinc coated/electrogalvanized steel sheets and strips, and hot rolled pickled and oiled steel sheets and strips; production of open steel profiles; and slitting and rewinding of cold rolled galvanized/aluminum-zinc electrogalvanized steel coils. Further, it operates a rebar shop and a laboratory for testing; and provides transport services. The company serves gas engineering, petroleum chemistry, water pipes, and power engineering markets. Bowim S.A. was founded in 1995 and is headquartered in Sosnowiec, Poland.",
   "publicSince": "24/01/2012",
@@ -1060,7 +1060,7 @@
       0
     ]
   },
-  "fxToUsd": 0.23975354433059692,
+  "fxToUsd": 0.24086518585681915,
   "fxCurrToFill": 1.0,
-  "fxUpdated": "2026-12-17"
+  "fxUpdated": "2026-12-18"
 }
